@@ -130,7 +130,7 @@
       });
     });
 
-    document.querySelectorAll(".banner .dismiss").forEach(button => {
+    document.querySelectorAll(".banner .dismiss:not(#close-toast)").forEach(button => {
       button.addEventListener("click", () => button.closest(".banner").remove());
     });
 
@@ -259,12 +259,14 @@
 
     const toast = document.querySelector("#toast");
     let toastTimer;
-    document.querySelector("#show-toast").addEventListener("click", showToast);
+    document.querySelectorAll("#show-toast, [data-show-toast]").forEach(b => b.addEventListener("click", showToast));
     document.querySelector("#close-toast").addEventListener("click", () => toast.hidden = true);
     function showToast() {
       clearTimeout(toastTimer);
+      toast.hidden = true;
+      void toast.offsetWidth; // restart the slide-up when pressed again
       toast.hidden = false;
-      toastTimer = setTimeout(() => toast.hidden = true, 5000);
+      toastTimer = setTimeout(() => toast.hidden = true, 3000); // Figma: auto-dismiss after 3 seconds when appropriate
     }
 
     const sections = [...document.querySelectorAll("main section[id]")];

@@ -9,11 +9,11 @@ Node ids in parentheses are Figma node ids. "(screenshot only)" = read visually,
 | Figma page | Site status | Size of work |
 |---|---|---|
 | Atoms | ✅ Done 2026-11-23 | Illustration container added; Icon container + Divider specs and guidance |
-| Avatar | Present | Small – photo border rule, badge sizes, copy |
-| Dot | Only inside Avatar | Small – standalone 24px mark |
-| Badges | Present | Medium – Custom brand, borderless, avatar sizes |
-| Banners | Present | Medium – colors, icons, toast styles, guidance |
-| Buttons | Present | Large – Small size, disabled, icon button model, 5 missing components |
+| Avatar | ✅ Done 2026-11-30 | Rebuilt as Type × size grid, showBadge demo, Figma guidance |
+| Dot | ✅ Done 2026-11-30 | Standalone 24px mark added under Avatar (guidance drafted, no Figma spec) |
+| Badges | ✅ Done 2026-11-30 | Full Badge Verified set (IH/Custom/DOD × 6 sizes × border), Notification variants, Figma guidance |
+| Banners | ✅ Done 2026-11-30 | Page banner (3 platforms), Inline banner, new Toast, Which-banner table, Figma guidance |
+| Buttons | ✅ Done 2026-11-30 | All 7 components (adds Button stack, Menu button), full state grids, Figma guidance |
 | Cards | Present | Large – Action Center card, card base, states, inner buttons |
 | Chips | **Missing** | Large – new section (Static, Interactive, Appointment, Row) |
 | Data viz | **Missing** | Medium – Accumulator, Cost estimator |

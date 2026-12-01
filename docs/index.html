@@ -4,7 +4,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Included Health Anatomy component library reference.">
   <title>Anatomy Components — Included Health Design System</title>
-    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/components.css?v=20261130">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to components</a>
@@ -57,11 +57,8 @@
             <button class="nav-toggle" type="button" aria-expanded="true" aria-controls="nav-subs-avatar" data-od-id="nav-toggle-avatar"><span class="nav-chevron" aria-hidden="true"></span><span class="visually-hidden">Toggle Avatar subsections</span></button>
           </div>
           <div class="nav-subs" id="nav-subs-avatar">
-            <a class="sub" href="#avatar-photo">Photo</a>
-            <a class="sub" href="#avatar-initials">Initials</a>
-            <a class="sub" href="#avatar-clinic">Clinic fallback</a>
-            <a class="sub" href="#avatar-dot">Dot</a>
-            <a class="sub" href="#avatar-provider">Provider fallback</a>
+            <a class="sub" href="#avatar-types">Avatar</a>
+            <a class="sub" href="#dot-mark">Dot</a>
           </div>
         </div>
         <div class="nav-group" data-nav-group="badges">
@@ -80,9 +77,12 @@
             <button class="nav-toggle" type="button" aria-expanded="true" aria-controls="nav-subs-buttons" data-od-id="nav-toggle-buttons"><span class="nav-chevron" aria-hidden="true"></span><span class="visually-hidden">Toggle Buttons subsections</span></button>
           </div>
           <div class="nav-subs" id="nav-subs-buttons">
-            <a class="sub" href="#button-groups">Button groups</a>
-            <a class="sub" href="#icon-buttons">Icon buttons</a>
-            <a class="sub" href="#text-links">Text links</a>
+            <a class="sub" href="#button">Button</a>
+            <a class="sub" href="#button-groups">Button group</a>
+            <a class="sub" href="#button-stack">Button stack</a>
+            <a class="sub" href="#icon-buttons">Icon button</a>
+            <a class="sub" href="#text-links">Text link</a>
+            <a class="sub" href="#menu-button">Menu button</a>
             <a class="sub" href="#segmented-control">Segmented control</a>
           </div>
         </div>
@@ -92,9 +92,10 @@
             <button class="nav-toggle" type="button" aria-expanded="true" aria-controls="nav-subs-feedback" data-od-id="nav-toggle-banners"><span class="nav-chevron" aria-hidden="true"></span><span class="visually-hidden">Toggle Banners subsections</span></button>
           </div>
           <div class="nav-subs" id="nav-subs-feedback">
-            <a class="sub" href="#page-banners">Page banners</a>
-            <a class="sub" href="#inline-banners">Inline banners</a>
-            <a class="sub" href="#banner-guidance">Usage guidance</a>
+            <a class="sub" href="#page-banners">Page banner</a>
+            <a class="sub" href="#inline-banners">Inline banner</a>
+            <a class="sub" href="#toasts">Toast</a>
+            <a class="sub" href="#banner-guidance">Which banner to use</a>
           </div>
         </div>
         <div class="nav-group" data-nav-group="forms">
@@ -278,13 +279,13 @@
         </section>
 
         <section class="card-subsection" id="divider" data-od-id="divider-subsection">
-          <div class="sub-head"><h4>Divider</h4><p>Separates related items or distinct content. Type=content is a single line between related regions that are not a choice. Type=or places the label OR between two lines when the member is choosing between what is above and what is below.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=47624-55843" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="sub-head"><h4>Divider</h4><p>Separates related items or distinct content. Type=Content is a single line between related regions that are not a choice. Type=Or places the label OR between two lines when the member is choosing between what is above and what is below.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=47624-55843" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
           <div class="demo">
             <div class="demo-label">Variants</div>
             <div class="stage">
               <div class="divider-stack" data-od-id="divider-types">
-                <div class="variant"><p class="variant-label">Content</p><div class="divider-content" role="separator"></div></div>
-                <div class="variant"><p class="variant-label">Or</p><div class="divider-or" role="separator"><span>OR</span></div></div>
+                <div class="variant"><p class="variant-label">Type=Content</p><div class="divider-content" role="separator"></div></div>
+                <div class="variant"><p class="variant-label">Type=Or</p><div class="divider-or" role="separator"><span>OR</span></div></div>
               </div>
             </div>
           </div>
@@ -333,427 +334,753 @@
 
       <section class="component-section" id="avatar" data-od-id="avatar-section">
         <div class="section-head">
-          <div><h3>Avatar</h3><p>Circular identity for a member, provider, clinic, or the Dot assistant. Prefer a photo. Initials are the next fallback. Clinic and provider glyphs are for those roles when a photo is not available. Dot is reserved for the Included Health assistant.</p></div>
+          <div><h3>Avatar</h3><p>Represents a person, location, or AI entity visually, so the member can see at a glance who or what they are interacting with or viewing. Use it wherever a visual identity marker is needed to tell people, places, and AI apart.</p></div>
           <span class="count">02 / 13</span>
         </div>
 
-        <section class="card-subsection" id="avatar-photo" data-od-id="avatar-photo-subsection">
-          <div class="sub-head"><h4>Photo</h4><p>Crop a real photograph into the circle. 24 through 160. A verified badge may sit on 48 and up, bottom-right.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=46757-15599" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+        <section class="card-subsection" id="avatar-types" data-od-id="avatar-types-subsection">
+          <div class="sub-head"><h4>Avatar</h4><p>Five types: a photo, initials when no photo is available, a location pin for clinics, the Dot mark for the AI assistant, and a person-medical glyph for a provider with no photo or initials. Sizes run from XXS (24px) to XL (160px); clinic fallback starts at XS (32px). From S (48px) up, photo, initials, and provider fallback can show the IH verified badge.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=51166-22250" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
           <div class="demo">
-            <div class="demo-label">Sizes with optional verification</div>
+            <div class="demo-label">Type × size</div>
             <div class="stage avatar-scroll">
-              <div class="badge-row" data-od-id="avatar-photo-sizes">
-                <span class="avatar av-24" aria-label="Member photo, 24"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span></span>
-                <span class="avatar av-32" aria-label="Member photo, 32"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span></span>
-                <span class="avatar av-48" aria-label="Verified member photo, 48"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span><span class="badge-verified ih"><img class="seal" src="assets/images/7be78b848c.svg" alt=""><img class="mark" src="assets/images/59b0f4cf8b.svg" alt=""></span></span>
-                <span class="avatar av-64" aria-label="Verified member photo, 64"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span><span class="badge-verified ih"><img class="seal" src="assets/images/7be78b848c.svg" alt=""><img class="mark" src="assets/images/59b0f4cf8b.svg" alt=""></span></span>
-                <span class="avatar av-80" aria-label="Verified member photo, 80"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span><span class="badge-verified ih"><img class="seal" src="assets/images/dbe80f9746.svg" alt=""><img class="mark" src="assets/images/59b0f4cf8b.svg" alt=""></span></span>
-                <span class="avatar av-160" aria-label="Verified member photo, 160"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span><span class="badge-verified ih"><img class="seal" src="assets/images/dbe80f9746.svg" alt=""><img class="mark" src="assets/images/59b0f4cf8b.svg" alt=""></span></span>
+              <div class="avatar-matrix" data-od-id="avatar-matrix">
+                <span></span>
+                <p class="col-label">XXS (24px)</p>
+                <p class="col-label">XS (32px)</p>
+                <p class="col-label">S (48px)</p>
+                <p class="col-label">M (64px)</p>
+                <p class="col-label">L (80px)</p>
+                <p class="col-label">XL (160px)</p>
+                <p class="row-label">Photo</p>
+                <span class="avatar photo av-24" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span></span>
+                <span class="avatar photo av-32" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span></span>
+                <span class="avatar photo av-48" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-xs-border.svg" alt=""></span>
+                <span class="avatar photo av-64" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-s-border.svg" alt=""></span>
+                <span class="avatar photo av-80" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-m-border.svg" alt=""></span>
+                <span class="avatar photo av-160" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-l-border.svg" alt=""></span>
+                <p class="row-label">Initials</p>
+                <span class="avatar initials av-24" aria-hidden="true">AL</span>
+                <span class="avatar initials av-32" aria-hidden="true">AL</span>
+                <span class="avatar initials av-48" aria-hidden="true">AL<img class="avatar-badge" src="assets/images/badges/ih-xs-border.svg" alt=""></span>
+                <span class="avatar initials av-64" aria-hidden="true">AL<img class="avatar-badge" src="assets/images/badges/ih-s-border.svg" alt=""></span>
+                <span class="avatar initials av-80" aria-hidden="true">AL<img class="avatar-badge" src="assets/images/badges/ih-m-border.svg" alt=""></span>
+                <span class="avatar initials av-160" aria-hidden="true">AL<img class="avatar-badge" src="assets/images/badges/ih-l-border.svg" alt=""></span>
+                <p class="row-label">Clinic fallback</p>
+                <span class="matrix-empty" aria-hidden="true">—</span>
+                <span class="avatar fallback av-32" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d7c7b23444.svg" alt=""></span></span>
+                <span class="avatar fallback av-48" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d7c7b23444.svg" alt=""></span></span>
+                <span class="avatar fallback av-64" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d7c7b23444.svg" alt=""></span></span>
+                <span class="avatar fallback av-80" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d7c7b23444.svg" alt=""></span></span>
+                <span class="avatar fallback av-160" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d7c7b23444.svg" alt=""></span></span>
+                <p class="row-label">Dot</p>
+                <span class="avatar fallback av-24" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d34dd6b36f.svg" alt=""></span></span>
+                <span class="avatar fallback av-32" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d34dd6b36f.svg" alt=""></span></span>
+                <span class="avatar fallback av-48" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d34dd6b36f.svg" alt=""></span></span>
+                <span class="avatar fallback av-64" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d34dd6b36f.svg" alt=""></span></span>
+                <span class="avatar fallback av-80" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d34dd6b36f.svg" alt=""></span></span>
+                <span class="avatar fallback av-160" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d34dd6b36f.svg" alt=""></span></span>
+                <p class="row-label">Provider fallback</p>
+                <span class="avatar fallback av-24" aria-hidden="true"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span></span>
+                <span class="avatar fallback av-32" aria-hidden="true"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span></span>
+                <span class="avatar fallback av-48" aria-hidden="true"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-xs-border.svg" alt=""></span>
+                <span class="avatar fallback av-64" aria-hidden="true"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-s-border.svg" alt=""></span>
+                <span class="avatar fallback av-80" aria-hidden="true"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-m-border.svg" alt=""></span>
+                <span class="avatar fallback av-160" aria-hidden="true"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-l-border.svg" alt=""></span>
               </div>
             </div>
           </div>
-        </section>
-
-        <section class="card-subsection" id="avatar-initials" data-od-id="avatar-initials-subsection">
-          <div class="sub-head"><h4>Initials</h4><p>Use two letters when no photo is available. Neutral weak fill, black Figtree Bold. Type tracks the named scale: Caption at 24, Body 2 at 32, Title 3 at 48, Title 2 at 64, Title 1 at 80, Display 1 at 160.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=46757-15599" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
-          <div class="demo">
-            <div class="demo-label">AL across sizes</div>
-            <div class="stage avatar-scroll">
-              <div class="badge-row" data-od-id="avatar-initials-sizes">
-                <span class="avatar initials av-24" aria-label="Initials AL, 24">AL</span>
-                <span class="avatar initials av-32" aria-label="Initials AL, 32">AL</span>
-                <span class="avatar initials av-48" aria-label="Verified initials AL, 48">AL<span class="badge-verified ih"><img class="seal" src="assets/images/7be78b848c.svg" alt=""><img class="mark" src="assets/images/59b0f4cf8b.svg" alt=""></span></span>
-                <span class="avatar initials av-64" aria-label="Verified initials AL, 64">AL<span class="badge-verified ih"><img class="seal" src="assets/images/7be78b848c.svg" alt=""><img class="mark" src="assets/images/59b0f4cf8b.svg" alt=""></span></span>
-                <span class="avatar initials av-80" aria-label="Verified initials AL, 80">AL<span class="badge-verified ih"><img class="seal" src="assets/images/dbe80f9746.svg" alt=""><img class="mark" src="assets/images/59b0f4cf8b.svg" alt=""></span></span>
-                <span class="avatar initials av-160" aria-label="Verified initials AL, 160">AL<span class="badge-verified ih"><img class="seal" src="assets/images/dbe80f9746.svg" alt=""><img class="mark" src="assets/images/59b0f4cf8b.svg" alt=""></span></span>
+          <div class="demo" style="margin-top: var(--s4)">
+            <div class="demo-label">Badge</div>
+            <div class="stage">
+              <div class="variant-stack" data-od-id="avatar-badge-toggle">
+                <div class="variant"><p class="variant-label">showBadge=True</p><div class="badge-row"><span class="avatar photo av-48" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-xs-border.svg" alt=""></span><span class="avatar initials av-48" aria-hidden="true">AL<img class="avatar-badge" src="assets/images/badges/ih-xs-border.svg" alt=""></span><span class="avatar fallback av-48" aria-hidden="true"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-xs-border.svg" alt=""></span></div></div>
+                <div class="variant"><p class="variant-label">showBadge=False</p><div class="badge-row"><span class="avatar photo av-48" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span></span><span class="avatar initials av-48" aria-hidden="true">AL</span><span class="avatar fallback av-48" aria-hidden="true"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span></span></div></div>
               </div>
             </div>
           </div>
-        </section>
-
-        <section class="card-subsection" id="avatar-clinic" data-od-id="avatar-clinic-subsection">
-          <div class="sub-head"><h4>Clinic fallback</h4><p>Location glyph on a neutral plate when the subject is a clinic or site, not a person. No verified badge. Sizes start at 32 — there is no 24 in the Figma set.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=46757-15599" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
-          <div class="demo">
-            <div class="demo-label">32 to 160</div>
-            <div class="stage avatar-scroll">
-              <div class="badge-row" data-od-id="avatar-clinic-sizes">
-                <span class="avatar fallback av-32" aria-label="Clinic, 32"><span class="avatar-media"><img src="assets/images/d7c7b23444.svg" alt=""></span></span>
-                <span class="avatar fallback av-48" aria-label="Clinic, 48"><span class="avatar-media"><img src="assets/images/d7c7b23444.svg" alt=""></span></span>
-                <span class="avatar fallback av-64" aria-label="Clinic, 64"><span class="avatar-media"><img src="assets/images/d7c7b23444.svg" alt=""></span></span>
-                <span class="avatar fallback av-80" aria-label="Clinic, 80"><span class="avatar-media"><img src="assets/images/d7c7b23444.svg" alt=""></span></span>
-                <span class="avatar fallback av-160" aria-label="Clinic, 160"><span class="avatar-media"><img src="assets/images/d7c7b23444.svg" alt=""></span></span>
-              </div>
-            </div>
+          <div class="guide" data-od-id="avatar-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Provider and member photos on profile and detail pages, cards (saved provider, care team), and care team members in messaging</li><li>Initials when no photo is available: two uppercase letters, first and last initial; one letter only if one name exists; with two last names, use the first letter of the first last name</li><li>Clinics and location cards, with the location pin until clinic images are available</li><li>Dot, the AI assistant, with the Dot mark only</li><li>The IH badge to mark an Included Health or DOD provider (toggle with showBadge)</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>Decorative imagery, or icons that don't represent a specific entity</li><li>A general-purpose image container</li><li>A placeholder photo or illustration in production</li><li>A tap target of its own; tapping is owned by the parent, such as a profile card or care team list item, and the avatar is part of that target</li><li>A photo or initials standing in for Dot</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Photo</dt><dd><p>Provide alt text only when the person's name is not in adjacent text. If the name appears next to the avatar, mark the photo as decorative (aria-hidden).</p></dd>
+              <dt>Initials</dt><dd><p>Mark as decorative (aria-hidden). Initials are a visual fallback, not a label, so the person's name must be in adjacent text or the parent component's label.</p></dd>
+              <dt>Location pin</dt><dd><p>Mark as decorative. The clinic or location name should be in adjacent text.</p></dd>
+              <dt>Dot</dt><dd><p>Mark as decorative when a "Dot" label is adjacent. Used standalone, give it the alt text "Dot".</p></dd>
+              <dt>IH/DOD badge</dt><dd><p>Announce what the badge means, for example "Included Health provider".</p></dd>
+            </dl></section>
           </div>
         </section>
 
-        <section class="card-subsection" id="avatar-dot" data-od-id="avatar-dot-subsection">
-          <div class="sub-head"><h4>Dot</h4><p>The Included Health assistant mark on white with a weakest border. Do not substitute a member photo or initials for Dot.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=46757-12799" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+        <section class="card-subsection" id="dot-mark" data-od-id="dot-mark-subsection">
+          <div class="sub-head"><h4>Dot</h4><p>The Dot mark on its own, at 24px, with no avatar container. Use it inline where Dot, the AI assistant, is named or speaking; use the Dot avatar type when it needs the circular container.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=31097-12251" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
           <div class="demo">
-            <div class="demo-label">24 to 160</div>
-            <div class="stage avatar-scroll">
-              <div class="badge-row" data-od-id="avatar-dot-sizes">
-                <span class="avatar fallback av-24" aria-label="Dot, 24"><span class="avatar-media"><img src="assets/images/d34dd6b36f.svg" alt=""></span></span>
-                <span class="avatar fallback av-32" aria-label="Dot, 32"><span class="avatar-media"><img src="assets/images/d34dd6b36f.svg" alt=""></span></span>
-                <span class="avatar fallback av-48" aria-label="Dot, 48"><span class="avatar-media"><img src="assets/images/d34dd6b36f.svg" alt=""></span></span>
-                <span class="avatar fallback av-64" aria-label="Dot, 64"><span class="avatar-media"><img src="assets/images/d34dd6b36f.svg" alt=""></span></span>
-                <span class="avatar fallback av-80" aria-label="Dot, 80"><span class="avatar-media"><img src="assets/images/d34dd6b36f.svg" alt=""></span></span>
-                <span class="avatar fallback av-160" aria-label="Dot, 160"><span class="avatar-media"><img src="assets/images/d34dd6b36f.svg" alt=""></span></span>
-              </div>
+            <div class="demo-label">Default (24px)</div>
+            <div class="stage">
+              <div class="badge-row" data-od-id="dot-mark-demo"><img class="dot-mark" src="assets/images/dot-mark.svg" alt="Dot"></div>
             </div>
           </div>
-        </section>
-
-        <section class="card-subsection" id="avatar-provider" data-od-id="avatar-provider-subsection">
-          <div class="sub-head"><h4>Provider fallback</h4><p>Use when initials are not available for a clinician. Neutral plate plus the exported person-medical glyph. Verified badge may appear from 48 up, as in the Figma matrix.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=46757-15599" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
-          <div class="demo">
-            <div class="demo-label">24 to 160</div>
-            <div class="stage avatar-scroll">
-              <div class="badge-row" data-od-id="avatar-provider-sizes">
-                <span class="avatar fallback av-24" aria-label="Provider, 24"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span></span>
-                <span class="avatar fallback av-32" aria-label="Provider, 32"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span></span>
-                <span class="avatar fallback av-48" aria-label="Verified provider, 48"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span><span class="badge-verified ih"><img class="seal" src="assets/images/7be78b848c.svg" alt=""><img class="mark" src="assets/images/59b0f4cf8b.svg" alt=""></span></span>
-                <span class="avatar fallback av-64" aria-label="Verified provider, 64"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span><span class="badge-verified ih"><img class="seal" src="assets/images/7be78b848c.svg" alt=""><img class="mark" src="assets/images/59b0f4cf8b.svg" alt=""></span></span>
-                <span class="avatar fallback av-80" aria-label="Verified provider, 80"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span><span class="badge-verified ih"><img class="seal" src="assets/images/dbe80f9746.svg" alt=""><img class="mark" src="assets/images/59b0f4cf8b.svg" alt=""></span></span>
-                <span class="avatar fallback av-160" aria-label="Verified provider, 160"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span><span class="badge-verified ih"><img class="seal" src="assets/images/dbe80f9746.svg" alt=""><img class="mark" src="assets/images/59b0f4cf8b.svg" alt=""></span></span>
-              </div>
-            </div>
+          <div class="guide" data-od-id="dot-mark-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Marking Dot, the AI assistant, beside its name or message</li><li>Places too small or inline for the Dot avatar</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>A person, provider, or location (use Avatar)</li><li>Decoration or a loading indicator</li><li>Recoloring, resizing beyond 24px, or rearranging the dots</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Dot mark</dt><dd><p>Mark as decorative when a "Dot" label is adjacent. Used standalone, give it the alt text "Dot".</p></dd>
+            </dl></section>
           </div>
         </section>
       </section>
 
       <section class="component-section" id="badges" data-od-id="badges-section">
         <div class="section-head">
-          <div><h3>Badges</h3><p>Two families: a verified seal for Included Health or Doctor On Demand, and a notification mark for unread or unseen activity. Do not invent a third badge shape.</p></div>
+          <div><h3>Badges</h3><p>Two badges: Badge Verified marks a provider who is part of the Included Health or Doctor On Demand network, and Badge Notification signals new or unread activity the member hasn't seen yet.</p></div>
           <span class="count">03 / 13</span>
         </div>
 
         <section class="card-subsection" id="badge-verified" data-od-id="badge-verified-subsection">
-          <div class="sub-head"><h4>Badge Verified</h4><p>Scalloped Included blue seal. Small is 32px; large is 44px. IH uses the knockout logomark. DOD uses the dr+ mark. Place on an avatar’s bottom-right — never as a standalone brand logo.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=46757-12798" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="sub-head"><h4>Badge Verified</h4><p>A small overlay on a provider's avatar that shows the provider is part of the Included Health / Doctor On Demand network, so the member can quickly tell IH/DOD providers from non-IH providers. A custom badge is supported when the member needs to know something unique about the provider. XS, S, M, and L are the sizes used in avatars; Small and Large are the default sizes.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-13361" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
           <div class="demo">
-            <div class="demo-label">IH and DOD · small and large</div>
-            <div class="stage">
-              <div class="badge-row" data-od-id="badge-verified-variants">
-                <div class="badge-pair"><span class="badge-verified ih" role="img" aria-label="Included Health verified, small"><img class="seal" src="assets/images/7be78b848c.svg" alt=""><img class="mark" src="assets/images/59b0f4cf8b.svg" alt=""></span><span>IH · 32</span></div>
-                <div class="badge-pair"><span class="badge-verified ih large" role="img" aria-label="Included Health verified, large"><img class="seal" src="assets/images/dbe80f9746.svg" alt=""><img class="mark" src="assets/images/59b0f4cf8b.svg" alt=""></span><span>IH · 44</span></div>
-                <div class="badge-pair"><span class="badge-verified dod" role="img" aria-label="Doctor On Demand verified, small"><img class="seal" src="assets/images/7be78b848c.svg" alt=""><img class="mark" src="assets/images/dce26874c5.png" alt=""></span><span>DOD · 32</span></div>
-                <div class="badge-pair"><span class="badge-verified dod large" role="img" aria-label="Doctor On Demand verified, large"><img class="seal" src="assets/images/b4c6f0a11e.svg" alt=""><img class="mark" src="assets/images/dce26874c5.png" alt=""></span><span>DOD · 44</span></div>
+            <div class="demo-label">Brand × size</div>
+            <div class="stage avatar-scroll bv-stage">
+              <div class="variant-stack" data-od-id="badge-verified-matrix">
+                <div class="variant"><p class="variant-label">White Border=True</p>
+                <div class="atom-matrix bv-matrix">
+                  <span></span>
+                  <p class="col-label">XS (16px)</p>
+                  <p class="col-label">S (22px)</p>
+                  <p class="col-label">M (28px)</p>
+                  <p class="col-label">L (46px)</p>
+                  <p class="col-label">Small (32px)</p>
+                  <p class="col-label">Large (44px)</p>
+                  <p class="row-label">IH</p>
+                  <img class="bv bv-16" src="assets/images/badges/ih-xs-border.svg" alt="">
+                  <img class="bv bv-22" src="assets/images/badges/ih-s-border.svg" alt="">
+                  <img class="bv bv-28" src="assets/images/badges/ih-m-border.svg" alt="">
+                  <img class="bv bv-46" src="assets/images/badges/ih-l-border.svg" alt="">
+                  <img class="bv bv-32" src="assets/images/badges/ih-small-border.svg" alt="">
+                  <img class="bv bv-44" src="assets/images/badges/ih-large-border.svg" alt="">
+                  <p class="row-label">Custom</p>
+                  <img class="bv bv-16" src="assets/images/badges/custom-xs-border.svg" alt="">
+                  <img class="bv bv-22" src="assets/images/badges/custom-s-border.svg" alt="">
+                  <img class="bv bv-28" src="assets/images/badges/custom-m-border.svg" alt="">
+                  <img class="bv bv-46" src="assets/images/badges/custom-l-border.svg" alt="">
+                  <img class="bv bv-32" src="assets/images/badges/custom-small-border.svg" alt="">
+                  <img class="bv bv-44" src="assets/images/badges/custom-large-border.svg" alt="">
+                  <p class="row-label">DOD</p>
+                  <img class="bv bv-16" src="assets/images/badges/dod-xs-border.svg" alt="">
+                  <img class="bv bv-22" src="assets/images/badges/dod-s-border.svg" alt="">
+                  <img class="bv bv-28" src="assets/images/badges/dod-m-border.svg" alt="">
+                  <img class="bv bv-46" src="assets/images/badges/dod-l-border.svg" alt="">
+                  <img class="bv bv-32" src="assets/images/badges/dod-small-border.svg" alt="">
+                  <img class="bv bv-44" src="assets/images/badges/dod-large-border.svg" alt="">
+                </div></div>
+                <div class="variant"><p class="variant-label">White Border=False</p>
+                <div class="atom-matrix bv-matrix">
+                  <span></span>
+                  <p class="col-label">XS (16px)</p>
+                  <p class="col-label">S (22px)</p>
+                  <p class="col-label">M (28px)</p>
+                  <p class="col-label">L (46px)</p>
+                  <p class="col-label">Small (32px)</p>
+                  <p class="col-label">Large (44px)</p>
+                  <p class="row-label">IH</p>
+                  <img class="bv bv-16" src="assets/images/badges/ih-xs-borderless.svg" alt="">
+                  <img class="bv bv-22" src="assets/images/badges/ih-s-borderless.svg" alt="">
+                  <img class="bv bv-28" src="assets/images/badges/ih-m-borderless.svg" alt="">
+                  <img class="bv bv-46" src="assets/images/badges/ih-l-borderless.svg" alt="">
+                  <img class="bv bv-32" src="assets/images/badges/ih-small-borderless.svg" alt="">
+                  <img class="bv bv-44" src="assets/images/badges/ih-large-borderless.svg" alt="">
+                  <p class="row-label">Custom</p>
+                  <img class="bv bv-16" src="assets/images/badges/custom-xs-borderless.svg" alt="">
+                  <img class="bv bv-22" src="assets/images/badges/custom-s-borderless.svg" alt="">
+                  <img class="bv bv-28" src="assets/images/badges/custom-m-borderless.svg" alt="">
+                  <img class="bv bv-46" src="assets/images/badges/custom-l-borderless.svg" alt="">
+                  <img class="bv bv-32" src="assets/images/badges/custom-small-borderless.svg" alt="">
+                  <img class="bv bv-44" src="assets/images/badges/custom-large-borderless.svg" alt="">
+                  <p class="row-label">DOD</p>
+                  <img class="bv bv-16" src="assets/images/badges/dod-xs-borderless.svg" alt="">
+                  <img class="bv bv-22" src="assets/images/badges/dod-s-borderless.svg" alt="">
+                  <img class="bv bv-28" src="assets/images/badges/dod-m-borderless.svg" alt="">
+                  <img class="bv bv-46" src="assets/images/badges/dod-l-borderless.svg" alt="">
+                  <img class="bv bv-32" src="assets/images/badges/dod-small-borderless.svg" alt="">
+                  <img class="bv bv-44" src="assets/images/badges/dod-large-borderless.svg" alt="">
+                </div></div>
               </div>
             </div>
+          </div>
+          <div class="guide" data-od-id="badge-verified-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Provider avatars on profile pages, cards, care team lists, and search results</li><li>IH or DOD to mark a provider in the Included Health / Doctor On Demand network</li><li>Custom when the member needs to know something unique about the provider</li><li>XS, S, M, or L on an avatar (16 / 22 / 28 / 46 on 48 / 64 / 80 / 160)</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>Standalone use without an avatar</li><li>A general-purpose status indicator</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Badge</dt><dd><p>Announce "Included Health provider" or "Doctor On Demand provider" when the avatar is not decorative. When the avatar is decorative (the name is in adjacent text), include the IH/DOD designation in the parent component's accessible label instead. Make sure any custom label can be announced.</p></dd>
+            </dl></section>
           </div>
         </section>
 
         <section class="card-subsection" id="badge-notification" data-od-id="badge-notification-subsection">
-          <div class="sub-head"><h4>Badge Notification</h4><p>Brand style only in this production set. Minimized is an 8px dot. Emphasized is a 20px count with Caption Bold and a 2px white stroke so it stays visible on a photo or icon.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=46757-12798" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="sub-head"><h4>Badge Notification</h4><p>Signals new or unread activity the member hasn't seen yet. Use it when the member needs to know something is new, or has a count of unseen items. Minimized is an 8px dot; emphasized is a 20px count. Both are brand blue with a 2px white stroke.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-8629" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
           <div class="demo">
-            <div class="demo-label">Minimized and emphasized</div>
+            <div class="demo-label">Variants</div>
             <div class="stage">
-              <div class="badge-row" data-od-id="badge-notification-variants">
-                <div class="notice-stack">
-                  <span class="badge-dot" aria-label="Unread"></span>
-                  <span class="badge-count" aria-label="1 unread">1</span>
-                </div>
-                <div class="notice-on-photo">
-                  <span class="host"><img src="assets/images/d9ade7fcec.png" alt=""></span>
-                  <span class="badge-dot" aria-hidden="true"></span>
-                </div>
-                <div class="notice-on-photo">
-                  <span class="host"><img src="assets/images/d9ade7fcec.png" alt=""></span>
-                  <span class="badge-count">1</span>
-                </div>
+              <div class="badge-row bn-row" data-od-id="badge-notification-variants">
+                <div class="variant"><p class="variant-label">Type=Minimized</p><span class="badge-dot" aria-hidden="true"></span></div>
+                <div class="variant"><p class="variant-label">Type=Emphasized</p><span class="badge-count" aria-hidden="true">1</span></div>
               </div>
             </div>
+          </div>
+          <div class="demo" style="margin-top: var(--s4)">
+            <div class="demo-label">On an avatar</div>
+            <div class="stage">
+              <div class="badge-row" data-od-id="badge-notification-context">
+                <div class="notice-on-photo"><span class="host"><img src="assets/images/d9ade7fcec.png" alt=""></span><span class="badge-dot" aria-hidden="true"></span></div>
+                <div class="notice-on-photo"><span class="host"><img src="assets/images/d9ade7fcec.png" alt=""></span><span class="badge-count" aria-hidden="true">1</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="guide" data-od-id="badge-notification-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Emphasized (count): the unread or incomplete count on navigation tabs; cap at "99+" above 99</li><li>Minimized (dot): an unread or new indicator on individual list items</li><li>Incomplete action items</li><li>The count goes down as the member views or completes items, and the badge disappears at zero</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>Communicating severity or status (use semantic banner styles)</li><li>Decorative emphasis or visual weight</li><li>A tap target; the badge is non-interactive and the parent tab or list item owns the tap</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Count badge</dt><dd><p>Include the count in the parent element's accessible label (for example, "My To Dos, 3 incomplete"). Don't announce the badge separately from its parent.</p></dd>
+              <dt>Count badge (99+)</dt><dd><p>Announce as "99 or more", not "99 plus".</p></dd>
+              <dt>Dot badge</dt><dd><p>Include "new" or "unread" in the parent list item's accessible label.</p></dd>
+              <dt>Count change</dt><dd><p>When the count changes, update the parent's accessible label. Use a live region only when the count changes without a page reload, such as a new message arriving while the member is on the tab.</p></dd>
+            </dl></section>
           </div>
         </section>
       </section>
 
       <section class="component-section" id="buttons" data-od-id="buttons-section">
         <div class="section-head">
-          <div><h3>Buttons</h3><p>Use one primary action per task. The family covers three hierarchy levels, two sizes, fixed or content-fit widths, destructive actions, and six interaction states, plus groups, icon buttons, text links, and the segmented control. Medium button labels use <strong>Body 1</strong> (Figtree Medium 500, 16&nbsp;/&nbsp;24); Small buttons use <strong>Body 2</strong> (14&nbsp;/&nbsp;20).</p></div>
+          <div><h3>Buttons</h3><p>Controls that take an action, open a menu, link to more information, or switch a view: Button, Button group, Button stack, Icon button, Text link, Menu button, and Segmented control.</p></div>
           <span class="count">04 / 13</span>
         </div>
-        <div class="demo">
-          <div class="demo-label">Measured anatomy</div>
-          <div class="button-specs" data-od-id="button-specifications">
-            <div class="button-spec"><strong>Medium</strong><span>48px high · 12px / 16px padding</span></div>
-            <div class="button-spec"><strong>Small</strong><span>36px high · 8px / 12px padding · 44px tap region</span></div>
-            <div class="button-spec"><strong>Shape</strong><span>24px radius · 6px item gap</span></div>
-            <div class="button-spec"><strong>Label</strong><span>Medium: Body 1 · 16 / 24<br>Small: Body 2 · 14 / 20</span></div>
-          </div>
-          <div class="stage">
-            <div class="hierarchy-row">
-              <div class="state-sample">
-                <span>Primary</span>
-                <button class="btn fixed" type="button" data-od-id="button-primary">Find care</button>
-              </div>
-              <div class="state-sample">
-                <span>Secondary</span>
-                <button class="btn secondary fixed" type="button" data-od-id="button-secondary">View benefits</button>
-              </div>
-              <div class="state-sample">
-                <span>Tertiary</span>
-                <button class="btn tertiary fixed" type="button" data-od-id="button-tertiary">Learn more</button>
-              </div>
-            </div>
-          </div>
-          <div class="demo-label">Primary states</div>
-          <div class="stage state-grid" data-od-id="button-state-grid">
-            <div class="state-sample"><span>Default</span><button class="btn fixed" type="button">Find care</button></div>
-            <div class="state-sample"><span>Hover</span><button class="btn fixed is-hovered" type="button">Find care</button></div>
-            <div class="state-sample"><span>Focus</span><button class="btn fixed is-focused" type="button">Find care</button></div>
-            <div class="state-sample"><span>Pressed</span><button class="btn fixed is-pressed" type="button">Find care</button></div>
-            <div class="state-sample"><span>Loading</span><button class="btn fixed is-loading" type="button" aria-busy="true"><span class="button-label">Finding care</span><span class="spinner" aria-hidden="true"></span></button></div>
-            <div class="state-sample"><span>Disabled</span><button class="btn fixed" type="button" disabled="">Unavailable</button></div>
-          </div>
-          <div class="demo-label">Size, width, and intent</div>
-          <div class="stage row">
-            <button class="btn small fixed" type="button" data-od-id="button-small-fixed">Small fixed</button>
-            <button class="btn small" type="button" data-od-id="button-small-hug">Small hug</button>
-            <button class="btn" type="button" data-od-id="button-medium-hug">Medium hug</button>
-            <button class="btn destructive fixed" type="button" data-od-id="button-destructive">Cancel visit</button>
-          </div>
-        </div>
 
-        <div class="sub-head" id="button-groups" data-od-id="button-groups-head">
-          <h4>Button groups</h4>
-          <p>Groups keep related actions on one decision. Stack vertically when both labels are long or the surface is narrow; pair horizontally when the two labels are short. The group holds one primary and one secondary — never two solid buttons.</p>
-        </div>
-        <div class="demo" data-od-id="button-groups-demo">
-          <div class="demo-label">Vertical, horizontal, and appointment groups</div>
-          <div class="stage group-row">
-            <div>
-              <p class="group-caption">Vertical · 8px gap</p>
-              <div class="button-group" data-od-id="button-group-vertical">
-                <button class="btn" type="button">Schedule a visit</button>
-                <button class="btn secondary" type="button">Message my care team</button>
-              </div>
-            </div>
-            <div>
-              <p class="group-caption">Horizontal · secondary leads</p>
-              <div class="button-group horizontal" data-od-id="button-group-horizontal">
-                <button class="btn secondary" type="button">Not now</button>
-                <button class="btn" type="button">Confirm</button>
-              </div>
-            </div>
-            <div>
-              <p class="group-caption">Appointment times and CTA</p>
-              <div class="button-group" data-od-id="button-group-appointments">
-                <div class="appointment-grid" role="radiogroup" aria-label="Appointment time" data-choice-group="">
-                  <button class="appt-chip" type="button" role="radio" aria-checked="true"><strong>12:00 PM</strong><span>Thu, Nov 13</span></button>
-                  <button class="appt-chip" type="button" role="radio" aria-checked="false"><strong>2:30 PM</strong><span>Thu, Nov 13</span></button>
-                  <button class="appt-chip" type="button" role="radio" aria-checked="false"><strong>9:15 AM</strong><span>Fri, Nov 14</span></button>
-                  <button class="appt-chip" type="button" role="radio" aria-checked="false"><strong>4:45 PM</strong><span>Fri, Nov 14</span></button>
-                </div>
-                <button class="btn secondary" type="button">See more times</button>
+        <section class="card-subsection" id="button" data-od-id="button-subsection">
+          <div class="sub-head"><h4>Button</h4><p>Takes an action: starts a process, submits a form, changes the view of some data, or deletes something. Three hierarchies (Primary, Secondary, Tertiary), each with a Destructive version; two sizes, Medium (48px, Body 1) and Small (36px, Body 2, with a 48px touch target); and Fixed or Hug width. The focus ring sits outside the button edge, and Loading replaces the label with a spinner.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=38061-12501" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Hierarchy × state</div>
+            <div class="stage avatar-scroll">
+              <div class="variant-stack" data-od-id="button-state-matrix">
+                <div class="variant"><p class="variant-label">Destructive=False</p>
+                <div class="atom-matrix btn-matrix">
+                  <span></span>
+                  <p class="col-label">Primary</p>
+                  <p class="col-label">Secondary</p>
+                  <p class="col-label">Tertiary</p>
+                  <p class="row-label">Default</p>
+                  <button class="btn fixed" type="button">Find care</button>
+                  <button class="btn fixed secondary" type="button">Find care</button>
+                  <button class="btn fixed tertiary" type="button">Find care</button>
+                  <p class="row-label">Hover</p>
+                  <button class="btn fixed is-hovered" type="button">Find care</button>
+                  <button class="btn fixed secondary is-hovered" type="button">Find care</button>
+                  <button class="btn fixed tertiary is-hovered" type="button">Find care</button>
+                  <p class="row-label">Focus</p>
+                  <button class="btn fixed is-focused" type="button">Find care</button>
+                  <button class="btn fixed secondary is-focused" type="button">Find care</button>
+                  <button class="btn fixed tertiary is-focused" type="button">Find care</button>
+                  <p class="row-label">Pressed</p>
+                  <button class="btn fixed is-pressed" type="button">Find care</button>
+                  <button class="btn fixed secondary is-pressed" type="button">Find care</button>
+                  <button class="btn fixed tertiary is-pressed" type="button">Find care</button>
+                  <p class="row-label">Loading</p>
+                  <button class="btn fixed is-loading" type="button" aria-busy="true"><span class="button-label">Find care, loading</span><span class="spinner" aria-hidden="true"></span></button>
+                  <button class="btn fixed secondary is-loading" type="button" aria-busy="true"><span class="button-label">Find care, loading</span><span class="spinner" aria-hidden="true"></span></button>
+                  <button class="btn fixed tertiary is-loading" type="button" aria-busy="true"><span class="button-label">Find care, loading</span><span class="spinner" aria-hidden="true"></span></button>
+                  <p class="row-label">Disabled</p>
+                  <button class="btn fixed" type="button" disabled="">Find care</button>
+                  <button class="btn fixed secondary" type="button" disabled="">Find care</button>
+                  <button class="btn fixed tertiary" type="button" disabled="">Find care</button>
+                </div></div>
+                <div class="variant"><p class="variant-label">Destructive=True</p>
+                <div class="atom-matrix btn-matrix">
+                  <span></span>
+                  <p class="col-label">Primary</p>
+                  <p class="col-label">Secondary</p>
+                  <p class="col-label">Tertiary</p>
+                  <p class="row-label">Default</p>
+                  <button class="btn fixed destructive" type="button">Delete allergy</button>
+                  <button class="btn fixed secondary destructive" type="button">Delete allergy</button>
+                  <button class="btn fixed tertiary destructive" type="button">Delete allergy</button>
+                  <p class="row-label">Hover</p>
+                  <button class="btn fixed destructive is-hovered" type="button">Delete allergy</button>
+                  <button class="btn fixed secondary destructive is-hovered" type="button">Delete allergy</button>
+                  <button class="btn fixed tertiary destructive is-hovered" type="button">Delete allergy</button>
+                  <p class="row-label">Focus</p>
+                  <button class="btn fixed destructive is-focused" type="button">Delete allergy</button>
+                  <button class="btn fixed secondary destructive is-focused" type="button">Delete allergy</button>
+                  <button class="btn fixed tertiary destructive is-focused" type="button">Delete allergy</button>
+                  <p class="row-label">Pressed</p>
+                  <button class="btn fixed destructive is-pressed" type="button">Delete allergy</button>
+                  <button class="btn fixed secondary destructive is-pressed" type="button">Delete allergy</button>
+                  <button class="btn fixed tertiary destructive is-pressed" type="button">Delete allergy</button>
+                  <p class="row-label">Loading</p>
+                  <button class="btn fixed destructive is-loading" type="button" aria-busy="true"><span class="button-label">Delete allergy, loading</span><span class="spinner" aria-hidden="true"></span></button>
+                  <button class="btn fixed secondary destructive is-loading" type="button" aria-busy="true"><span class="button-label">Delete allergy, loading</span><span class="spinner" aria-hidden="true"></span></button>
+                  <button class="btn fixed tertiary destructive is-loading" type="button" aria-busy="true"><span class="button-label">Delete allergy, loading</span><span class="spinner" aria-hidden="true"></span></button>
+                  <p class="row-label">Disabled</p>
+                  <button class="btn fixed destructive" type="button" disabled="">Delete allergy</button>
+                  <button class="btn fixed secondary destructive" type="button" disabled="">Delete allergy</button>
+                  <button class="btn fixed tertiary destructive" type="button" disabled="">Delete allergy</button>
+                </div></div>
               </div>
             </div>
           </div>
-          <div class="stage">
-            <p class="stage-note">Chips carry a Caption Bold time over a Footer date, sit at a 44px minimum height, and behave as a single-select radio group. The group's own action stays secondary so the chips remain the primary decision.</p>
-          </div>
-        </div>
-
-        <div class="sub-head" id="icon-buttons" data-od-id="icon-buttons-head">
-          <h4>Icon buttons</h4>
-          <p>Use an icon button only when the action is already obvious in context — dismiss, expand, more. Small is 32px with a 16px glyph, medium is 40px with a 20px glyph, and both keep a 48px tap region. Always supply an accessible name.</p>
-        </div>
-        <div class="demo" data-od-id="icon-buttons-demo">
-          <div class="demo-label">Colors and states · small, filled</div>
-          <div class="stage">
-            <div class="icon-matrix" data-od-id="icon-button-matrix">
-              <span></span>
-              <span class="col-head">Brand</span>
-              <span class="col-head">Neutral</span>
-              <span class="col-head">Destructive</span>
-
-              <span class="row-head">Default</span>
-              <span><button class="icon-btn filled" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button></span>
-              <span><button class="icon-btn filled neutral" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button></span>
-              <span><button class="icon-btn filled destructive" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button></span>
-
-              <span class="row-head">Hover</span>
-              <span><button class="icon-btn filled is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button></span>
-              <span><button class="icon-btn filled neutral is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button></span>
-              <span><button class="icon-btn filled destructive is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button></span>
-
-              <span class="row-head">Focus</span>
-              <span><button class="icon-btn filled is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button></span>
-              <span><button class="icon-btn filled neutral is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button></span>
-              <span><button class="icon-btn filled destructive is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button></span>
-
-              <span class="row-head">Pressed</span>
-              <span><button class="icon-btn filled is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button></span>
-              <span><button class="icon-btn filled neutral is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button></span>
-              <span><button class="icon-btn filled destructive is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button></span>
-
-              <span class="row-head">Disabled</span>
-              <span><button class="icon-btn filled" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button></span>
-              <span><button class="icon-btn filled neutral" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button></span>
-              <span><button class="icon-btn filled destructive" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button></span>
+          <div class="demo" style="margin-top: var(--s4)">
+            <div class="demo-label">Size × width type</div>
+            <div class="stage">
+              <div class="atom-matrix btn-matrix size-matrix" data-od-id="button-size-matrix">
+                  <span></span>
+                  <p class="col-label">Fixed</p>
+                  <p class="col-label">Hug</p>
+                  <p class="row-label">Medium (48px)</p>
+                  <button class="btn fixed" type="button">Find care</button>
+                  <button class="btn" type="button">Find care</button>
+                  <p class="row-label">Small (36px)</p>
+                  <button class="btn small fixed" type="button">Find care</button>
+                  <button class="btn small" type="button">Find care</button>
+              </div>
             </div>
           </div>
-          <div class="demo-label">Size and background</div>
-          <div class="stage row">
-            <button class="icon-btn" type="button" aria-label="Show plan details" data-od-id="icon-button-small-plain"><span class="glyph glyph-arrow" aria-hidden="true"></span></button>
-            <button class="icon-btn filled" type="button" aria-label="Show plan details" data-od-id="icon-button-small-filled"><span class="glyph glyph-arrow" aria-hidden="true"></span></button>
-            <button class="icon-btn medium" type="button" aria-label="Show plan details" data-od-id="icon-button-medium-plain"><span class="glyph glyph-arrow" aria-hidden="true"></span></button>
-            <button class="icon-btn medium filled" type="button" aria-label="Show plan details" data-od-id="icon-button-medium-filled"><span class="glyph glyph-arrow" aria-hidden="true"></span></button>
-            <p class="stage-note">32px and 40px, each with and without the neutral background field.</p>
+          <div class="guide" data-od-id="button-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Taking an action: submitting a form, navigating a process, changing data, or deleting something</li><li>Primary: the most important action in a series, or the one that completes a task; one per section of a screen</li><li>Secondary: the default style</li><li>Tertiary: low-importance and dismissive actions, such as cancel, dismiss, or skip</li><li>Destructive: actions that cause irreversible data loss, such as deleting an allergy</li><li>Medium as the default size; Small only in dense areas where space is limited</li><li>Fixed (192px Medium, 144px Small) or Hug; on a tablet-size parent or larger, hug the label instead of filling</li><li>Labels of 1 to 3 words (4 max) in sentence case, with short words such as "book" instead of "schedule"</li><li>A leading icon that conveys the meaning of the action; a trailing icon for the dropdown arrow only</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>A suggested action, filtering, multiple choice selection, or inputting data (use Chip)</li><li>A self-contained group of related content (use Card)</li><li>Two buttons with the same label on one screen</li><li>Truncating a label with an ellipsis; explain longer actions in the copy before or after the button</li><li>Title case, all caps, or punctuation such as periods, commas, and exclamation marks</li><li>A trailing &gt; icon</li><li>The disabled state without showing the member why; avoid it, or place the reason next to the button</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Leading and trailing icons</dt><dd><p>Hide the icons from assistive technology. The label already names the action.</p></dd>
+              <dt>Label text</dt><dd><p>The visible label must be the accessible name. Add a specific accessible name when the label is not descriptive or repeats on the screen, for example Remove Zoloft.</p></dd>
+              <dt>Spinner</dt><dd><p>The accessible label must change to loading while the action runs, so the member knows something is happening.</p></dd>
+              <dt>Focus ring</dt><dd><p>The focus ring must be visible on keyboard focus, at least 3:1 against the background.</p></dd>
+              <dt>Touch target</dt><dd><p>Every button, including Small, must keep a touch target 48px tall. Targets should have at least 6px between them.</p></dd>
+              <dt>Button</dt><dd><p>It must have a button role and be operable by keyboard. A disabled button must be announced as disabled.</p></dd>
+            </dl></section>
           </div>
-        </div>
+        </section>
 
-        <div class="sub-head" id="text-links" data-od-id="text-links-head">
-          <h4>Text links</h4>
-          <p>Text links carry navigation inside a sentence or beneath a form — policy pages, benefit details, help articles. They share the button label style, Body 1 in Figtree Medium, and stay underlined so they read as links without relying on color alone.</p>
-        </div>
-        <div class="demo" data-od-id="text-links-demo">
-          <div class="demo-label">States</div>
-          <div class="stage link-states">
-            <p class="link-state"><span>Default</span><a class="text-link" href="#text-links" data-od-id="text-link-default">Terms of Service</a></p>
-            <p class="link-state"><span>Hover</span><a class="text-link is-hovered" href="#text-links">Terms of Service</a></p>
-            <p class="link-state"><span>Focus</span><a class="text-link is-focused" href="#text-links">Terms of Service</a></p>
-            <p class="link-state"><span>Pressed</span><a class="text-link is-pressed" href="#text-links">Terms of Service</a></p>
-            <p class="link-state"><span>Disabled</span><span class="text-link is-disabled" aria-disabled="true">Terms of Service</span></p>
+        <section class="card-subsection" id="button-groups" data-od-id="button-groups-subsection">
+          <div class="sub-head"><h4>Button group</h4><p>Groups related button actions or appointment options into one fixed lockup, so members see them as one set. The width follows the parent container.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=47391-27619" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Variants</div>
+            <div class="stage">
+              <div class="variant-grid" data-od-id="button-group-variants">
+                <div class="variant"><p class="variant-label">Type=Default</p><div class="button-group"><button class="btn" type="button">Book visit</button><button class="btn secondary" type="button">View profile</button></div></div>
+                <div class="variant"><p class="variant-label">Type=Horizontal</p><div class="button-group horizontal"><button class="btn secondary" type="button">View profile</button><button class="btn" type="button">Book visit</button></div></div>
+                <div class="variant"><p class="variant-label">Type=Appointment and CTA</p><div class="button-group"><div class="appointment-grid" role="radiogroup" aria-label="Appointment time" data-choice-group=""><button class="appt-chip" type="button" role="radio" aria-checked="true"><strong>12:00 PM</strong><span>Thu, Nov 13</span></button><button class="appt-chip" type="button" role="radio" aria-checked="false"><strong>2:30 PM</strong><span>Thu, Nov 13</span></button><button class="appt-chip" type="button" role="radio" aria-checked="false"><strong>9:15 AM</strong><span>Fri, Nov 14</span></button><button class="appt-chip" type="button" role="radio" aria-checked="false"><strong>4:45 PM</strong><span>Fri, Nov 14</span></button></div><button class="btn" type="button" aria-label="Book 12:00 PM, Thu, Nov 13">Book</button></div></div>
+                <div class="variant"><p class="variant-label">Type=Appointments</p><div class="button-group"><div class="appointment-list" role="radiogroup" aria-label="Appointment time" data-choice-group=""><button class="appt-chip" type="button" role="radio" aria-checked="true"><strong>12:00 PM</strong><span>Thu, Nov 13</span></button><button class="appt-chip" type="button" role="radio" aria-checked="false"><strong>2:30 PM</strong><span>Thu, Nov 13</span></button></div></div></div>
+              </div>
+            </div>
           </div>
-          <div class="stage">
-            <p class="stage-note">Hover and pressed tint the 8px rounded field behind the label rather than changing the ink, so contrast never drops. The Figma specimen draws focus at 1px; it is rendered here at 2px to meet the WCAG 2.2 focus appearance minimum.</p>
+          <div class="guide" data-od-id="button-groups-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Primary and secondary actions on a preview card</li><li>Default: stacked vertically, Primary on top, for preview cards in portrait orientation</li><li>Horizontal: Secondary on the left and Primary on the right, for landscape or wider layouts, or to save vertical space</li><li>Appointment and CTA: bookable times in a two-column grid with an inline action button, such as Book</li><li>Appointments: selectable times stacked, with no button</li><li>One primary button per group; let the parent container set the width</li><li>Times written as 12:00 PM and dates as Thu, Nov 13, with both on every chip</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>A single action (use Button)</li><li>Icon-only actions (use Icon button)</li><li>Fixed action sets for modals and bottom sheets (use Button stack)</li><li>Unrelated actions or times in one group</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Anatomy Button</dt><dd><p>Each button must have a button role and an accessible name. Buttons with the same label must have distinct names.</p></dd>
+              <dt>Anatomy Chip Appointment</dt><dd><p>The time and date must be announced together, for example 12:00 PM, Thu, Nov 13. The selected state must be announced.</p></dd>
+              <dt>CTA button</dt><dd><p>The name must say which appointment it acts on, for example Book 12:00 PM, Thu, Nov 13.</p></dd>
+              <dt>Button group</dt><dd><p>Items must be read in visual order. Targets should have at least 6px between them.</p></dd>
+            </dl></section>
           </div>
-        </div>
+        </section>
 
-        <div class="sub-head" id="segmented-control" data-od-id="segmented-control-head">
-          <h4>Segmented control</h4>
-          <p>Use a segmented control to switch between two to four views of the same content — never to submit an action. The selected segment lifts onto a white field with a check and Body 2 Bold; the rest stay Body 2 Medium on the shared track.</p>
-        </div>
-        <div class="demo" data-od-id="segmented-control-demo">
-          <div class="demo-label">Two, three, and four segments</div>
-          <div class="stage segment-set">
-            <div class="segmented" role="radiogroup" aria-label="Claims view" data-od-id="segmented-two">
-              <button type="button" role="radio" aria-checked="true" tabindex="0"><span class="glyph glyph-check" aria-hidden="true"></span>Open</button>
-              <button type="button" role="radio" aria-checked="false" tabindex="-1"><span class="glyph glyph-check" aria-hidden="true"></span>Closed</button>
+        <section class="card-subsection" id="button-stack" data-od-id="button-stack-subsection">
+          <div class="sub-head"><h4>Button stack</h4><p>Fixes the main actions of a flow to the bottom of the screen on native mobile so they stay visible while content scrolls beneath. Up to three buttons, with an optional date label or terms checkbox and the iOS home indicator. Buttons max out at 343px on larger screens.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=21411-3716" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Variants</div>
+            <div class="stage">
+              <div class="variant-grid stack-grid" data-od-id="button-stack-variants">
+                <div class="variant"><p class="variant-label">Type=Primary secondary</p><div class="stack-demo"><div class="button-group stack-group"><button class="btn" type="button">Save</button><button class="btn secondary" type="button">Save as draft</button></div><div class="home-indicator" aria-hidden="true"></div></div></div>
+                <div class="variant"><p class="variant-label">Type=Primary tertiary</p><div class="stack-demo"><div class="button-group stack-group"><button class="btn" type="button">Save</button><button class="btn tertiary" type="button">Cancel</button></div><div class="home-indicator" aria-hidden="true"></div></div></div>
+                <div class="variant"><p class="variant-label">Type=Paginated</p><div class="stack-demo"><div class="button-group stack-group"><div class="stack-paginated"><button class="icon-btn medium" type="button" aria-label="Previous" disabled=""><span class="glyph glyph-chevron-left" aria-hidden="true"></span></button><button class="btn" type="button">Schedule appointment</button><button class="icon-btn medium" type="button" aria-label="Next"><span class="glyph glyph-chevron-right" aria-hidden="true"></span></button></div><button class="btn tertiary" type="button">Skip</button></div><div class="home-indicator" aria-hidden="true"></div></div></div>
+                <div class="variant"><p class="variant-label">Type=Default</p><div class="stack-demo"><div class="button-group stack-group"><button class="btn" type="button">Continue</button><button class="btn tertiary" type="button">Cancel</button></div><div class="home-indicator" aria-hidden="true"></div></div></div>
+              </div>
             </div>
-            <div class="segmented" role="radiogroup" aria-label="Care history range" data-od-id="segmented-three">
-              <button type="button" role="radio" aria-checked="true" tabindex="0"><span class="glyph glyph-check" aria-hidden="true"></span>This month</button>
-              <button type="button" role="radio" aria-checked="false" tabindex="-1"><span class="glyph glyph-check" aria-hidden="true"></span>This year</button>
-              <button type="button" role="radio" aria-checked="false" tabindex="-1"><span class="glyph glyph-check" aria-hidden="true"></span>All time</button>
-            </div>
-            <div class="segmented" role="radiogroup" aria-label="Benefit category" data-od-id="segmented-four">
-              <button type="button" role="radio" aria-checked="true" tabindex="0"><span class="glyph glyph-check" aria-hidden="true"></span>Medical</button>
-              <button type="button" role="radio" aria-checked="false" tabindex="-1"><span class="glyph glyph-check" aria-hidden="true"></span>Dental</button>
-              <button type="button" role="radio" aria-checked="false" tabindex="-1"><span class="glyph glyph-check" aria-hidden="true"></span>Vision</button>
-              <button type="button" role="radio" aria-checked="false" tabindex="-1"><span class="glyph glyph-check" aria-hidden="true"></span>Rx</button>
-            </div>
-            <p class="stage-note">Arrow keys move the selection and the 32px track keeps a 48px tap region. Keep labels to one or two words; below 600px the check is dropped and the white field alone carries selection so four segments still fit at 360px.</p>
           </div>
-        </div>
+          <div class="guide" data-od-id="button-stack-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Keeping the main actions of a native mobile flow, such as registration or clinical intake, in reach as content scrolls</li><li>Primary tertiary: the default pairing, such as Save above Cancel</li><li>Primary secondary: two real alternatives</li><li>Paginated: step-by-step content where the member moves back and forth, with a tertiary action below; Previous is disabled at the beginning</li><li>Confirming a selected time before booking, with the date label (4:30 PM • Thu, Jul 31)</li><li>Up to three buttons and one primary button per stack, fixed to the bottom of the screen</li><li>A top border only while content scrolls beneath it</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>Web layouts; Button stack is native mobile (iOS and Android) only</li><li>Actions that scroll with the page (use Button group)</li><li>A single inline action (use Button)</li><li>Showing the date label and the terms checkbox together</li><li>Showing the stack while the keyboard is open</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Date label</dt><dd><p>The label must be announced when it appears, for example 4:30 PM, Thu, Jul 31.</p></dd>
+              <dt>Anatomy Checkbox</dt><dd><p>The checkbox must have a visible label that states the agreement. Its checked state must be announced.</p></dd>
+              <dt>Anatomy Paginated button</dt><dd><p>The arrows must have accessible names, for example Previous and Next. The previous arrow must be announced as disabled at the beginning.</p></dd>
+              <dt>Anatomy Button group</dt><dd><p>Buttons must be read from top to bottom in visual order. Targets should have at least 6px between them.</p></dd>
+              <dt>Button stack</dt><dd><p>When the stack slides up, focus must not be lost or reset. It must leave the reading order while the keyboard is open.</p></dd>
+            </dl></section>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="icon-buttons" data-od-id="icon-buttons-subsection">
+          <div class="sub-head"><h4>Icon button</h4><p>Triggers an immediate action or toggles a state with one recognizable icon and no text label. Small is 32px with a 16px icon; Medium is 40px with a 20px icon; both keep a tap area of at least 44px. Brand, Neutral, or Destructive, with an optional 1px border.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=51543-13860" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Color × state</div>
+            <div class="stage avatar-scroll">
+              <div class="variant-stack" data-od-id="icon-button-matrix">
+                <div class="variant"><p class="variant-label">Border=False</p>
+                <div class="atom-matrix ib-matrix">
+                  <span></span>
+                  <p class="col-label col-group" style="grid-column: span 3">Small (32px)</p>
+                  <p class="col-label col-group" style="grid-column: span 3">Medium (40px)</p>
+                  <span></span>
+                  <p class="col-label">Brand</p>
+                  <p class="col-label">Neutral</p>
+                  <p class="col-label">Destructive</p>
+                  <p class="col-label">Brand</p>
+                  <p class="col-label">Neutral</p>
+                  <p class="col-label">Destructive</p>
+                  <p class="row-label">Default</p>
+                  <button class="icon-btn" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn neutral" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn destructive" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium neutral" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium destructive" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <p class="row-label">Hover</p>
+                  <button class="icon-btn is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn neutral is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn destructive is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium neutral is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium destructive is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <p class="row-label">Focus</p>
+                  <button class="icon-btn is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn neutral is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn destructive is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium neutral is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium destructive is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <p class="row-label">Pressed</p>
+                  <button class="icon-btn is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn neutral is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn destructive is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium neutral is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium destructive is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <p class="row-label">Disabled</p>
+                  <button class="icon-btn" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn neutral" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn destructive" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium neutral" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium destructive" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                </div></div>
+                <div class="variant"><p class="variant-label">Border=True</p>
+                <div class="atom-matrix ib-matrix">
+                  <span></span>
+                  <p class="col-label col-group" style="grid-column: span 3">Small (32px)</p>
+                  <p class="col-label col-group" style="grid-column: span 3">Medium (40px)</p>
+                  <span></span>
+                  <p class="col-label">Brand</p>
+                  <p class="col-label">Neutral</p>
+                  <p class="col-label">Destructive</p>
+                  <p class="col-label">Brand</p>
+                  <p class="col-label">Neutral</p>
+                  <p class="col-label">Destructive</p>
+                  <p class="row-label">Default</p>
+                  <button class="icon-btn bordered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn neutral bordered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn destructive bordered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium bordered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium neutral bordered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium destructive bordered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <p class="row-label">Hover</p>
+                  <button class="icon-btn bordered is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn neutral bordered is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn destructive bordered is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium bordered is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium neutral bordered is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium destructive bordered is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <p class="row-label">Focus</p>
+                  <button class="icon-btn bordered is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn neutral bordered is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn destructive bordered is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium bordered is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium neutral bordered is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium destructive bordered is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <p class="row-label">Pressed</p>
+                  <button class="icon-btn bordered is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn neutral bordered is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn destructive bordered is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium bordered is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium neutral bordered is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium destructive bordered is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <p class="row-label">Disabled</p>
+                  <button class="icon-btn bordered" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn neutral bordered" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn destructive bordered" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium bordered" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium neutral bordered" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium destructive bordered" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                </div></div>
+              </div>
+            </div>
+          </div>
+          <div class="guide" data-od-id="icon-buttons-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Opening or expanding a menu</li><li>Previous and next arrows in a carousel or pagination</li><li>Compact edit, delete, or toggle actions in lists, cards, and toolbars</li><li>An icon the member already recognizes for that action, with no visible text</li><li>Small where space is limited, otherwise Medium</li><li>Brand for most actions, Neutral for quiet actions, Destructive for irreversible data loss</li><li>Border = true when the button needs a visible edge, such as against an image or color</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>An action that needs a text label to be understood (use Button)</li><li>A link to another page (use Text link)</li><li>A symbol that is not tappable (use Icon)</li><li>An unfamiliar action; use Button with a label instead</li><li>Neighboring icon buttons with no space between them</li><li>The disabled state unless it is necessary</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Icon</dt><dd><p>The button has no visible text, so it must have an accessible name in sentence case that states the action, for example Delete allergy. The icon must have at least 3:1 contrast against its container.</p></dd>
+              <dt>Border</dt><dd><p>A border or background is not required for conformance, but it is a best practice for members with cognitive disabilities.</p></dd>
+              <dt>Focus indicator</dt><dd><p>The focus indicator must be visible on every focusable variant, at least 3:1 against the background.</p></dd>
+              <dt>Touch target</dt><dd><p>The tap area must be at least 44×44px. Targets should have at least 6px between them.</p></dd>
+              <dt>Icon button</dt><dd><p>It must have a button role and be operable by keyboard. A disabled button must be announced as disabled.</p></dd>
+            </dl></section>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="text-links" data-od-id="text-links-subsection">
+          <div class="sub-head"><h4>Text link</h4><p>Takes the member to a different destination: an external page, a bottom sheet or third-party resource, or another part of the app. Standalone links are text/brand/strong; inline links are text/brand/base. Medium and Small are underlined in every state; Caption is bold with no underline.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-40429" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Size × style × state</div>
+            <div class="stage avatar-scroll">
+              <div class="variant-stack" data-od-id="text-link-matrix">
+                <div class="variant"><p class="variant-label">Size=Medium</p>
+                <div class="atom-matrix tl-matrix">
+                  <span></span>
+                  <p class="col-label">Standalone</p>
+                  <p class="col-label">Inline</p>
+                  <p class="row-label">Default</p>
+                  <a class="text-link" href="#text-links">Terms of Service</a>
+                  <a class="text-link inline" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Hover</p>
+                  <a class="text-link is-hovered" href="#text-links">Terms of Service</a>
+                  <a class="text-link inline is-hovered" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Focus</p>
+                  <a class="text-link is-focused" href="#text-links">Terms of Service</a>
+                  <a class="text-link inline is-focused" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Pressed</p>
+                  <a class="text-link is-pressed" href="#text-links">Terms of Service</a>
+                  <a class="text-link inline is-pressed" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Disabled</p>
+                  <span class="text-link is-disabled" aria-disabled="true">Terms of Service</span>
+                  <span class="text-link inline is-disabled" aria-disabled="true">Terms of Service</span>
+                </div></div>
+                <div class="variant"><p class="variant-label">Size=Small</p>
+                <div class="atom-matrix tl-matrix">
+                  <span></span>
+                  <p class="col-label">Standalone</p>
+                  <p class="col-label">Inline</p>
+                  <p class="row-label">Default</p>
+                  <a class="text-link small" href="#text-links">Terms of Service</a>
+                  <a class="text-link small inline" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Hover</p>
+                  <a class="text-link small is-hovered" href="#text-links">Terms of Service</a>
+                  <a class="text-link small inline is-hovered" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Focus</p>
+                  <a class="text-link small is-focused" href="#text-links">Terms of Service</a>
+                  <a class="text-link small inline is-focused" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Pressed</p>
+                  <a class="text-link small is-pressed" href="#text-links">Terms of Service</a>
+                  <a class="text-link small inline is-pressed" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Disabled</p>
+                  <span class="text-link small is-disabled" aria-disabled="true">Terms of Service</span>
+                  <span class="text-link small inline is-disabled" aria-disabled="true">Terms of Service</span>
+                </div></div>
+                <div class="variant"><p class="variant-label">Size=Caption</p>
+                <div class="atom-matrix tl-matrix">
+                  <span></span>
+                  <p class="col-label">Standalone</p>
+                  <p class="col-label">Inline</p>
+                  <p class="row-label">Default</p>
+                  <a class="text-link caption" href="#text-links">Terms of Service</a>
+                  <a class="text-link caption inline" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Hover</p>
+                  <a class="text-link caption is-hovered" href="#text-links">Terms of Service</a>
+                  <a class="text-link caption inline is-hovered" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Focus</p>
+                  <a class="text-link caption is-focused" href="#text-links">Terms of Service</a>
+                  <a class="text-link caption inline is-focused" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Pressed</p>
+                  <a class="text-link caption is-pressed" href="#text-links">Terms of Service</a>
+                  <a class="text-link caption inline is-pressed" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Disabled</p>
+                  <span class="text-link caption is-disabled" aria-disabled="true">Terms of Service</span>
+                  <span class="text-link caption inline is-disabled" aria-disabled="true">Terms of Service</span>
+                </div></div>
+              </div>
+            </div>
+          </div>
+          <div class="demo" style="margin-top: var(--s4)">
+            <div class="demo-label">Inline in a sentence</div>
+            <div class="stage">
+              <p class="tl-sentence">Your plan covers two virtual visits a year. See the <a class="text-link inline" href="#text-links">Summary of Benefits</a> for details.</p>
+            </div>
+          </div>
+          <div class="guide" data-od-id="text-links-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Vendor guides or help articles on other sites</li><li>Privacy policy, terms of service, or affiliated sites in a footer</li><li>Supplementary reading inside body text, and deep links to another part of the app</li><li>Re-doing an action, such as Tap to retry</li><li>Standalone style when the link stands alone or is tertiary to the other actions on the page</li><li>Inline style for links embedded in a sentence or paragraph</li><li>A short label that names the destination, matching its capitalization, such as Terms of Service</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>An action that starts a process or submits a form (use Button)</li><li>An icon-only action (use Icon button)</li><li>Generic phrases such as click here or read more</li><li>Punctuation in the label</li><li>Placing it next to other tappable items without space</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Link text</dt><dd><p>The text must describe the destination, not a generic phrase such as click here. The link must not rely on color alone, so the underline stays (Caption is bold instead).</p></dd>
+              <dt>Focus indicator</dt><dd><p>The focus indicator must be visible on keyboard focus, at least 3:1 against the background.</p></dd>
+              <dt>Text link</dt><dd><p>It must have a link role and be operable by keyboard. It must say when it opens an external site or new tab, for example with visually hidden text.</p></dd>
+            </dl></section>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="menu-button" data-od-id="menu-button-subsection">
+          <div class="sub-head"><h4>Menu button</h4><p>Opens a pop-over menu of actions, navigation options, or selectable items. A Body 1 Bold brand label with one 16px icon, trailing (chevron) or leading (such as a pencil for Edit). Hover and pressed tint an 8px-rounded field behind it.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=49883-44221" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Property × state</div>
+            <div class="stage">
+              <div class="atom-matrix mb-matrix" data-od-id="menu-button-matrix">
+                  <span></span>
+                  <p class="col-label">Trailing icon</p>
+                  <p class="col-label">Leading icon</p>
+                  <p class="row-label">Default</p>
+                  <button class="menu-btn" type="button" aria-haspopup="menu" aria-expanded="false">Change member<span class="glyph glyph-arrow" aria-hidden="true"></span></button>
+                  <button class="menu-btn" type="button" aria-haspopup="menu" aria-expanded="false"><span class="glyph glyph-pencil" aria-hidden="true"></span>Edit</button>
+                  <p class="row-label">Hover</p>
+                  <button class="menu-btn is-hovered" type="button" aria-haspopup="menu" aria-expanded="false">Change member<span class="glyph glyph-arrow" aria-hidden="true"></span></button>
+                  <button class="menu-btn is-hovered" type="button" aria-haspopup="menu" aria-expanded="false"><span class="glyph glyph-pencil" aria-hidden="true"></span>Edit</button>
+                  <p class="row-label">Focus</p>
+                  <button class="menu-btn is-focused" type="button" aria-haspopup="menu" aria-expanded="false">Change member<span class="glyph glyph-arrow" aria-hidden="true"></span></button>
+                  <button class="menu-btn is-focused" type="button" aria-haspopup="menu" aria-expanded="false"><span class="glyph glyph-pencil" aria-hidden="true"></span>Edit</button>
+                  <p class="row-label">Pressed</p>
+                  <button class="menu-btn is-pressed" type="button" aria-haspopup="menu" aria-expanded="false">Change member<span class="glyph glyph-arrow" aria-hidden="true"></span></button>
+                  <button class="menu-btn is-pressed" type="button" aria-haspopup="menu" aria-expanded="false"><span class="glyph glyph-pencil" aria-hidden="true"></span>Edit</button>
+                  <p class="row-label">Disabled</p>
+                  <button class="menu-btn" type="button" aria-haspopup="menu" aria-expanded="false" disabled="">Change member<span class="glyph glyph-arrow" aria-hidden="true"></span></button>
+                  <button class="menu-btn" type="button" aria-haspopup="menu" aria-expanded="false" disabled=""><span class="glyph glyph-pencil" aria-hidden="true"></span>Edit</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide" data-od-id="menu-button-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Switching members or account views, such as Change member</li><li>Overflow actions in lists, cards, and headers, such as Edit, Share, and Delete</li><li>Opening the main navigation menu</li><li>Trailing icon (default): a chevron for a dropdown menu</li><li>Leading icon: an icon that says what the menu does, such as a pencil for Edit</li><li>A short sentence-case label that describes the context or current selection</li><li>Headers, lists, and cards where the pop-over can open beside or below it, anchored to the button</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>A single action that runs right away (use Button)</li><li>An icon-only action with no menu (use Icon button)</li><li>A link to another page (use Text link)</li><li>Two icons on one menu button; use leading or trailing, never both</li><li>Punctuation in the label</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Icon</dt><dd><p>Hide the icon from assistive technology when the label states the purpose. An icon-only menu button must have an accessible name that states the menu's purpose, for example Open navigation menu.</p></dd>
+              <dt>Focus indicator</dt><dd><p>The focus indicator must be visible on keyboard focus, at least 3:1 against the background.</p></dd>
+              <dt>Pop-over menu container</dt><dd><p>Focus must move on purpose when the menu opens and return to the button when it closes. The menu must be announced when it opens.</p></dd>
+              <dt>Menu button</dt><dd><p>It must have a button role, be operable by keyboard, and announce whether the menu is expanded or the button is disabled. Its tap area should be at least 44×44px.</p></dd>
+            </dl></section>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="segmented-control" data-od-id="segmented-control-subsection">
+          <div class="sub-head"><h4>Segmented control</h4><p>Lets members switch between two to four related views or modes within the same context. The selected segment sits on a white pill with a 1px border, a check, and Body 2 Bold; the others are Body 2 Medium on the shared track.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=47642-56176" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Variants</div>
+            <div class="stage">
+              <div class="variant-stack segment-set" data-od-id="segmented-variants">
+                <div class="variant"><p class="variant-label">Segments=2</p><div class="segmented" role="radiogroup" aria-label="Insurance card side"><button type="button" role="radio" aria-checked="true" tabindex="0"><span class="glyph glyph-check" aria-hidden="true"></span>Front</button><button type="button" role="radio" aria-checked="false" tabindex="-1"><span class="glyph glyph-check" aria-hidden="true"></span>Back</button></div></div>
+                <div class="variant"><p class="variant-label">Segments=3</p><div class="segmented" role="radiogroup" aria-label="Provider results view"><button type="button" role="radio" aria-checked="true" tabindex="0"><span class="glyph glyph-check" aria-hidden="true"></span>List</button><button type="button" role="radio" aria-checked="false" tabindex="-1"><span class="glyph glyph-check" aria-hidden="true"></span>Map</button><button type="button" role="radio" aria-checked="false" tabindex="-1"><span class="glyph glyph-check" aria-hidden="true"></span>Saved</button></div></div>
+                <div class="variant"><p class="variant-label">Segments=4</p><div class="segmented" role="radiogroup" aria-label="Benefit category"><button type="button" role="radio" aria-checked="true" tabindex="0"><span class="glyph glyph-check" aria-hidden="true"></span>Medical</button><button type="button" role="radio" aria-checked="false" tabindex="-1"><span class="glyph glyph-check" aria-hidden="true"></span>Dental</button><button type="button" role="radio" aria-checked="false" tabindex="-1"><span class="glyph glyph-check" aria-hidden="true"></span>Vision</button><button type="button" role="radio" aria-checked="false" tabindex="-1"><span class="glyph glyph-check" aria-hidden="true"></span>Rx</button></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="guide" data-od-id="segmented-control-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Switching between related views of the same content, such as the front and back of an insurance card, or list and map view</li><li>Filtering a single dataset without navigating away</li><li>2 to 4 segments with short, parallel labels, such as Front / Back</li><li>One segment selected by default, usually the first; segments split the width evenly</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>Navigation between unrelated pages (use Tabs)</li><li>Selecting a value to submit (use Radio buttons or Chips)</li><li>More than 4 options (use a Dropdown or tab bar)</li><li>Labels that aren't parallel, such as Front / See the back</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Segmented control</dt><dd><p>Use the platform-native segmented control role (iOS UISegmentedControl, Android MaterialButtonToggleGroup). Announce it as a group with the total count, for example Front, 1 of 2.</p></dd>
+              <dt>Segment</dt><dd><p>Each segment announces its label and selected state. Keyboard users move between segments with the arrow keys and select with Enter or Space.</p></dd>
+              <dt>Content change</dt><dd><p>When a segment is selected, announce the content change. The new content should receive focus or be announced in a live region.</p></dd>
+            </dl></section>
+          </div>
+        </section>
       </section>
 
       <section class="component-section" id="feedback" data-od-id="feedback-section">
         <div class="section-head">
-          <div><h3>Banners</h3><p>Use the banner type that matches who initiated the message and how broadly it applies.</p></div>
+          <div><h3>Banners</h3><p>Three ways to tell the member something, chosen by who started it and how much of the page it affects: a Page banner for page or service state, an Inline banner for one section of content, and a Toast to close the loop on something the member just did.</p></div>
           <span class="count">05 / 13</span>
         </div>
-        <div class="sub-head" id="page-banners" data-od-id="page-banners-heading">
-          <h4>Page banners</h4>
-          <p>System-initiated page or service states sit directly below navigation and scroll with the page. Desktop and tablet use an 80px minimum height; phone uses 108px.</p>
-        </div>
-        <div class="demo" data-od-id="page-banner-demo">
-          <div class="demo-label">Default, success, warning, and danger</div>
-          <div class="stage banner-stack">
-            <article class="banner page-banner" role="status" data-od-id="page-banner-default">
-              <div class="banner-content">
-                <span class="banner-icon" aria-hidden="true">i</span>
-                <div class="banner-copy"><h5 class="banner-title">Your benefits are ready</h5><p>Explore the care and support included with your plan.</p></div>
-                <a class="banner-action" href="#cards">View benefits</a>
-                <button class="dismiss" type="button" aria-label="Dismiss benefits notification">×</button>
-              </div>
-            </article>
-            <article class="banner page-banner success" role="status" data-od-id="page-banner-success">
-              <div class="banner-content">
-                <span class="banner-icon check" aria-hidden="true"></span>
-                <div class="banner-copy"><h5 class="banner-title">You’re reconnected</h5><p>Your account is up to date and ready to use.</p></div>
-                <button class="dismiss" type="button" aria-label="Dismiss connection notification">×</button>
-              </div>
-            </article>
-            <article class="banner page-banner warning" role="status" data-od-id="page-banner-warning">
-              <div class="banner-content">
-                <span class="banner-icon" aria-hidden="true">!</span>
-                <div class="banner-copy"><h5 class="banner-title">Enrollment closes Friday</h5><p>Review your information before the enrollment window ends.</p></div>
-                <a class="banner-action" href="#forms">Review details</a>
-                <button class="dismiss" type="button" aria-label="Dismiss enrollment notification">×</button>
-              </div>
-            </article>
-            <article class="banner page-banner danger" role="alert" data-od-id="page-banner-danger">
-              <div class="banner-content">
-                <span class="banner-icon" aria-hidden="true">!</span>
-                <div class="banner-copy"><h5 class="banner-title">We couldn’t load this page</h5><p>Check your connection, then try again.</p></div>
-                <a class="banner-action" href="#feedback">Try again</a>
-              </div>
-            </article>
-          </div>
-        </div>
 
-        <div class="sub-head" id="inline-banners" data-od-id="inline-banners-heading">
-          <h4>Inline banners</h4>
-          <p>Place section-specific guidance adjacent to the content it explains. The compact surface uses a 12px radius, one-pixel semantic border, and an 88px minimum height.</p>
-        </div>
-        <div class="demo" data-od-id="inline-banner-demo">
-          <div class="demo-label">Contextual variants</div>
-          <div class="stage banner-grid">
-            <article class="banner inline-banner" role="note" data-od-id="inline-banner-default">
-              <div class="banner-content">
-                <span class="banner-icon" aria-hidden="true">i</span>
-                <div class="banner-copy"><h5 class="banner-title">About this estimate</h5><p>Your final cost may change after your plan processes the claim.</p></div>
-                <button class="dismiss" type="button" aria-label="Dismiss estimate note">×</button>
-              </div>
-            </article>
-            <article class="banner inline-banner success" role="status" data-od-id="inline-banner-success">
-              <div class="banner-content">
-                <span class="banner-icon check" aria-hidden="true"></span>
-                <div class="banner-copy"><h5 class="banner-title">Provider selected</h5><p>You can change your choice before booking.</p></div>
-                <button class="dismiss" type="button" aria-label="Dismiss provider confirmation">×</button>
-              </div>
-            </article>
-            <article class="banner inline-banner warning" role="note" data-od-id="inline-banner-warning">
-              <div class="banner-content">
-                <span class="banner-icon" aria-hidden="true">!</span>
-                <div class="banner-copy"><h5 class="banner-title">Late cancellation fee</h5><p>This provider may charge a fee for changes within 24 hours.</p></div>
-                <a class="banner-action" href="#banner-guidance">Learn more</a>
-              </div>
-            </article>
-            <article class="banner inline-banner danger" role="alert" data-od-id="inline-banner-danger">
-              <div class="banner-content">
-                <span class="banner-icon" aria-hidden="true">!</span>
-                <div class="banner-copy"><h5 class="banner-title">Document not uploaded</h5><p>Choose a PDF, JPG, or PNG smaller than 10 MB.</p></div>
-                <button class="dismiss" type="button" aria-label="Dismiss upload error">×</button>
-              </div>
-            </article>
+        <section class="card-subsection" id="page-banners" data-od-id="page-banners-subsection">
+          <div class="sub-head"><h4>Page banner</h4><p>Communicates page-level or service-state information the member should know before interacting with the page. System-initiated. It fills the content area under the nav with no border and scrolls with the page: Title 4 title, Body 1 body, a 24px icon, and an optional text link and dismiss. Padding is 16px on phone, 24px on tablet, and 48px on web, with content up to 1312px; on phone the link wraps below the text.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=45743-15943" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Variants</div>
+            <div class="stage">
+              <div class="variant-stack page-banner-stack" data-od-id="page-banner-variants"><div class="variant"><p class="variant-label">Platform=Web</p><div class="banner-stack"><aside class="banner page-banner web" aria-label="Default notification"><div class="banner-content"><div class="banner-left"><span class="banner-icon banner-icon-info" aria-hidden="true"></span><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>Open enrollment begins Nov 1</strong></p><p>Compare plans before the window closes Nov 30.</p></div><a class="banner-action" href="#feedback">Review plans</a></div></div><button class="dismiss" type="button" aria-label="Dismiss notification"></button></div></aside><aside class="banner page-banner success web" aria-label="Success notification"><div class="banner-content"><div class="banner-left"><img class="banner-icon" src="assets/images/banner-icon-success-24.svg" alt=""><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>Reconnected</strong></p></div></div></div><button class="dismiss" type="button" aria-label="Dismiss notification"></button></div></aside><aside class="banner page-banner warning web" aria-label="Warning notification"><div class="banner-content"><div class="banner-left"><img class="banner-icon" src="assets/images/banner-icon-warning-24.svg" alt=""><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>Messaging is unavailable</strong></p><p>Need immediate help?</p></div><a class="banner-action" href="#feedback">Call support</a></div></div></div></aside><aside class="banner page-banner danger web" aria-label="Danger notification"><div class="banner-content"><div class="banner-left"><img class="banner-icon" src="assets/images/banner-icon-danger-24.svg" alt=""><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>This page didn't load</strong></p><p>Check your connection, then try again.</p></div><a class="banner-action" href="#feedback">Retry</a></div></div></div></aside></div></div><div class="variant"><p class="variant-label">Platform=Tablet</p><div class="banner-stack"><aside class="banner page-banner tablet" aria-label="Default notification"><div class="banner-content"><div class="banner-left"><span class="banner-icon banner-icon-info" aria-hidden="true"></span><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>Open enrollment begins Nov 1</strong></p><p>Compare plans before the window closes Nov 30.</p></div><a class="banner-action" href="#feedback">Review plans</a></div></div><button class="dismiss" type="button" aria-label="Dismiss notification"></button></div></aside><aside class="banner page-banner success tablet" aria-label="Success notification"><div class="banner-content"><div class="banner-left"><img class="banner-icon" src="assets/images/banner-icon-success-24.svg" alt=""><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>Reconnected</strong></p></div></div></div><button class="dismiss" type="button" aria-label="Dismiss notification"></button></div></aside><aside class="banner page-banner warning tablet" aria-label="Warning notification"><div class="banner-content"><div class="banner-left"><img class="banner-icon" src="assets/images/banner-icon-warning-24.svg" alt=""><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>Messaging is unavailable</strong></p><p>Need immediate help?</p></div><a class="banner-action" href="#feedback">Call support</a></div></div></div></aside><aside class="banner page-banner danger tablet" aria-label="Danger notification"><div class="banner-content"><div class="banner-left"><img class="banner-icon" src="assets/images/banner-icon-danger-24.svg" alt=""><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>This page didn't load</strong></p><p>Check your connection, then try again.</p></div><a class="banner-action" href="#feedback">Retry</a></div></div></div></aside></div></div><div class="variant"><p class="variant-label">Platform=Phone</p><div class="banner-stack"><aside class="banner page-banner phone" aria-label="Default notification"><div class="banner-content"><div class="banner-left"><span class="banner-icon banner-icon-info" aria-hidden="true"></span><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>Open enrollment begins Nov 1</strong></p><p>Compare plans before the window closes Nov 30.</p></div><a class="banner-action" href="#feedback">Review plans</a></div></div><button class="dismiss" type="button" aria-label="Dismiss notification"></button></div></aside><aside class="banner page-banner success phone" aria-label="Success notification"><div class="banner-content"><div class="banner-left"><img class="banner-icon" src="assets/images/banner-icon-success-24.svg" alt=""><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>Reconnected</strong></p></div></div></div><button class="dismiss" type="button" aria-label="Dismiss notification"></button></div></aside><aside class="banner page-banner warning phone" aria-label="Warning notification"><div class="banner-content"><div class="banner-left"><img class="banner-icon" src="assets/images/banner-icon-warning-24.svg" alt=""><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>Messaging is unavailable</strong></p><p>Need immediate help?</p></div><a class="banner-action" href="#feedback">Call support</a></div></div></div></aside><aside class="banner page-banner danger phone" aria-label="Danger notification"><div class="banner-content"><div class="banner-left"><img class="banner-icon" src="assets/images/banner-icon-danger-24.svg" alt=""><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>This page didn't load</strong></p><p>Check your connection, then try again.</p></div><a class="banner-action" href="#feedback">Retry</a></div></div></div></aside></div></div></div>
+            </div>
           </div>
-        </div>
+          <div class="guide" data-od-id="page-banners-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Service status, such as offline or reconnecting</li><li>Time-bound availability, such as care team hours or enrollment windows</li><li>Usage limits, such as conversation caps</li><li>Account prompts, such as notification settings</li><li>Page load failures, when the member stays on the previous or current page</li><li>One page banner per page, at the top of the content area below the nav</li><li>A title of 3 to 5 words (7 max) with no punctuation, leading with the status the member cares about, not We or Our system; for example Chat limit reached</li><li>A body of 2 sentences at most, only when it says what's still possible or what happens next</li><li>One text link of 1 to 3 words that names the destination, such as Book visit</li><li>Default for neutral information; success, warning, or danger when the message carries that tone</li><li>Dismiss for advisory information; auto-dismiss after 3 seconds when appropriate, such as Reconnected</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>Confirming or responding to a member action (use Toast)</li><li>Something about one section of content (use Inline banner)</li><li>Promotional or feature-awareness messaging</li><li>A dismiss button on an ongoing condition the member can't ignore, such as Messaging is unavailable</li><li>A filled button, or links such as Click here or Learn more</li><li>Placing it inside a section of content or at the bottom of the screen</li><li>Apology filler or vague timing such as soon or later</li><li>Replacing a page that can't load at all; use a full page error only when going back also fails</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Banner</dt><dd><p>Use a complementary landmark or role="banner" so screen readers can navigate to it directly. If it appears after page load, such as when the connection drops, announce it in a live region.</p></dd>
+              <dt>Text</dt><dd><p>The title and body must be distinguishable to screen readers, with the title as a heading or strong element.</p></dd>
+              <dt>Action button</dt><dd><p>Use a standard link role with a descriptive label.</p></dd>
+              <dt>Dismiss button</dt><dd><p>Label it "Dismiss notification". It must be keyboard accessible and activate on Enter or Space. After dismissal, focus moves to the next logical element, typically the first content item.</p></dd>
+            </dl></section>
+          </div>
+        </section>
 
-        <div class="sub-head" id="banner-guidance" data-od-id="banner-guidance-heading">
-          <h4>Choose the right feedback pattern</h4>
-          <p>The source system distinguishes scope and initiation before visual style. Critical recovery actions must remain visible and should never rely on an auto-dismissing toast.</p>
-        </div>
-        <div class="demo" data-od-id="banner-guidance-demo">
-          <div class="demo-label">Placement and behavior</div>
-          <div class="stage banner-guidance">
-            <article class="banner-rule" data-od-id="banner-rule-page">
-              <strong>Page banner</strong>
-              <p>System initiated. Communicates a page-wide or service state and scrolls with content.</p>
-              <p class="placement">Top · below navigation</p>
-            </article>
-            <article class="banner-rule" data-od-id="banner-rule-inline">
-              <strong>Inline banner</strong>
-              <p>System initiated. Explains section-specific content, consequences, or required context.</p>
-              <p class="placement">Adjacent to related content</p>
-            </article>
-            <article class="banner-rule" data-od-id="banner-rule-toast">
-              <strong>Toast</strong>
-              <p>Closes the loop after a member action. Keep it brief; allow dismissal or use a short timeout only when appropriate.</p>
-              <p class="placement">Bottom · above navigation</p>
-            </article>
+        <section class="card-subsection" id="inline-banners" data-od-id="inline-banners-subsection">
+          <div class="sub-head"><h4>Inline banner</h4><p>Communicates something relevant to a specific section or piece of content. System-initiated. A compact 12px-radius surface with a 1px border, a 20px icon, Body 2 text, and an optional text link and dismiss; it fills the width of the content it relates to (280px minimum).</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=45743-15994" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Variants</div>
+            <div class="stage">
+              <div class="banner-grid" data-od-id="inline-banner-variants"><div class="variant"><p class="variant-label">Style=Default</p><div class="banner inline-banner" role="note"><div class="banner-content"><div class="banner-left"><span class="banner-icon banner-icon-info" aria-hidden="true"></span><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>Save time next visit</strong></p><p>Favorite this provider to book faster next time.</p></div></div></div><button class="dismiss" type="button" aria-label="Dismiss notification"></button></div></div></div><div class="variant"><p class="variant-label">Style=Success</p><div class="banner inline-banner success" role="note"><div class="banner-content"><div class="banner-left"><img class="banner-icon" src="assets/images/banner-icon-success.svg" alt=""><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>Covered by your plan</strong></p><p>This visit is in network, so you pay your $20 copay.</p></div></div></div></div></div></div><div class="variant"><p class="variant-label">Style=Warning</p><div class="banner inline-banner warning" role="note"><div class="banner-content"><div class="banner-left"><img class="banner-icon" src="assets/images/banner-icon-warning.svg" alt=""><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>Late cancellation fee</strong></p><p>A $100 fee applies if you cancel within 24 hours.</p></div><a class="banner-action" href="#feedback">See policy</a></div></div></div></div></div><div class="variant"><p class="variant-label">Style=Danger</p><div class="banner inline-banner danger" role="note"><div class="banner-content"><div class="banner-left"><img class="banner-icon" src="assets/images/banner-icon-danger.svg" alt=""><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>Phone number not valid</strong></p><p>Enter a valid phone number, like 555-123-4567.</p></div></div></div></div></div></div></div>
+            </div>
           </div>
-        </div>
+          <div class="guide" data-od-id="inline-banners-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Fee or cost notices, such as a late cancellation fee</li><li>Compliance disclosures and disclaimers</li><li>Validation errors that say what's wrong and show the expected format</li><li>Clinical guidance that names and defines an unfamiliar term, such as a biosimilar</li><li>Optional tips that lead with the value to the member</li><li>Placing it next to the content it explains; more than one per page when each points to different content</li><li>A title of 3 to 5 words (7 max) with no punctuation, and a body of 1 sentence (2 max) with the exact amount, date, or condition</li><li>A 1 to 3 word text link, only when the member can act</li><li>Dismiss for tips and optional guidance only</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>Page-level or service-state information (use Page banner)</li><li>Confirming or responding to a member action (use Toast)</li><li>Educational or promotional content</li><li>Stacking banners directly on top of each other</li><li>Vague lines such as A fee may apply</li><li>Dismiss on compliance disclosures, fee notices, or anything the member must see</li><li>A filled button, or Got it as an action (that's what dismiss is for)</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Banner</dt><dd><p>Associate it programmatically with the content it relates to. Use role="note" or equivalent, not role="alert", because inline banners are passive, not urgent.</p></dd>
+              <dt>Text</dt><dd><p>Read in document flow, not announced separately, so it feels like part of the content.</p></dd>
+              <dt>Action button</dt><dd><p>Use a standard link role with a descriptive label.</p></dd>
+              <dt>Dismiss button</dt><dd><p>Label it "Dismiss notification". It must be keyboard accessible and activate on Enter or Space. After dismissal, focus moves to the next logical element.</p></dd>
+            </dl></section>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="toasts" data-od-id="toasts-subsection">
+          <div class="sub-head"><h4>Toast</h4><p>Confirms, reports progress on, or surfaces an error from something the member just did. Action-initiated. It uses the same compact content as the inline banner on the stronger surface, with a 0 0 10px shadow, 248 to 480px wide, fixed to the bottom of the viewport above the tab bar and always centered horizontally, whatever the screen width.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=45743-15985" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Variants</div>
+            <div class="stage">
+              <div class="toast-stack" data-od-id="toast-variants"><div class="variant"><p class="variant-label">Style=Default</p><div class="banner toast-banner" role="status" aria-busy="true"><div class="banner-content"><div class="banner-left"><span class="banner-icon spinner banner-spinner" aria-hidden="true"></span><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>Uploading your document</strong></p></div></div></div></div></div></div><div class="variant"><p class="variant-label">Style=Success</p><div class="banner toast-banner success" role="status"><div class="banner-content"><div class="banner-left"><img class="banner-icon" src="assets/images/banner-icon-success.svg" alt=""><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>Message sent</strong></p><p>Expect a reply within 24 business hours.</p></div><a class="banner-action" href="#feedback">Undo</a></div></div><button class="dismiss" type="button" aria-label="Dismiss notification"></button></div></div></div><div class="variant"><p class="variant-label">Style=Warning</p><div class="banner toast-banner warning" role="status"><div class="banner-content"><div class="banner-left"><img class="banner-icon" src="assets/images/banner-icon-warning.svg" alt=""><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>Saved offline</strong></p><p>We'll sync your changes when you're back online.</p></div></div></div><button class="dismiss" type="button" aria-label="Dismiss notification"></button></div></div></div><div class="variant"><p class="variant-label">Style=Danger</p><div class="banner toast-banner danger" role="alert"><div class="banner-content"><div class="banner-left"><img class="banner-icon" src="assets/images/banner-icon-danger.svg" alt=""><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>Message didn't send</strong></p><p>Check your connection and try again.</p></div><a class="banner-action" href="#feedback">Retry</a></div></div><button class="dismiss" type="button" aria-label="Dismiss notification"></button></div></div></div></div>
+            </div>
+          </div>
+          <div class="demo" style="margin-top: var(--s4)">
+            <div class="demo-label">Try it</div>
+            <div class="stage">
+              <button class="btn secondary small" type="button" data-show-toast="">Show a toast</button>
+            </div>
+          </div>
+          <div class="guide" data-od-id="toasts-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Confirming an action the member just took, in the past tense, such as Feedback sent</li><li>Reporting an action that failed: say what failed and what to do</li><li>Showing an action in progress with an -ing verb and a spinner, such as Uploading your document, then updating to a new message when it finishes</li><li>A title of 3 to 5 words (7 max) that names the object or action, such as Member ID copied, because the member may not remember what triggered it</li><li>An optional body only when the title isn't enough, and a rare 1-word action such as Undo</li><li>Placing it at the bottom of the viewport, above the bottom tab bar, always centered horizontally in the viewport or container at every screen size (248 to 480px wide, with 16px side margins on narrow screens)</li><li>Dismiss by X, swipe, or the member's next action; auto-dismiss after 3 seconds when appropriate, such as Upload successful</li><li>Up to 2 or 3 at once; the newest appears at the bottom and the oldest dismisses first</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>System-initiated information the member didn't trigger (use Page banner or Inline banner)</li><li>A message that needs more than one step or more input (use a modal)</li><li>A filled button or a general call to action</li><li>A dismiss button on an in-progress toast</li><li>Vague copy such as Copied or Something went wrong when the cause is known</li><li>Critical recovery steps that must stay on screen</li><li>Left- or right-aligned placement; a toast is never anchored to a corner</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Toast</dt><dd><p>Use role="status" for confirmations, role="alert" for failures, and role="status" with aria-busy while in progress. Always announce it in a live region, because it may be outside the member's visual focus.</p></dd>
+              <dt>Text</dt><dd><p>Copy must be self-contained: "Copy" alone is not enough, "Member ID is copied" is. Let it wrap to as many lines as needed, and never truncate, clip, or hide it.</p></dd>
+              <dt>Dismiss button</dt><dd><p>Label it "Dismiss notification". It must be keyboard accessible and activate on Enter or Space. After dismissal, focus returns to the element the member used before the toast appeared.</p></dd>
+              <dt>Stacked toasts</dt><dd><p>Announce each toast independently in the order it appears, and announce each dismissal separately.</p></dd>
+              <dt>In-progress to completion</dt><dd><p>Announce the state change, such as "Uploading your document" followed by "Upload successful".</p></dd>
+            </dl></section>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="banner-guidance" data-od-id="banner-guidance-subsection">
+          <div class="sub-head"><h4>Which banner to use</h4><p>Choose by who initiated the message and how broadly it applies, before choosing a style. Critical recovery steps must stay on screen, so never put them in a toast that dismisses itself.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=46033-4795" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Which banner?</div>
+            <div class="stage">
+              <div class="table-scroll"><table class="banner-compare" data-od-id="banner-compare"><thead><tr><th scope="col"><span class="visually-hidden">Property</span></th><th scope="col">Page banner</th><th scope="col">Inline banner</th><th scope="col">Toast</th></tr></thead><tbody><tr><th scope="row">Initiated by</th><td>System</td><td>System</td><td>Member action</td></tr><tr><th scope="row">Communicates</th><td>Page or service state</td><td>Section-specific content</td><td>Confirmation or error</td></tr><tr><th scope="row">Position</th><td>Top of viewport, below nav</td><td>Adjacent to related content</td><td>Bottom of viewport, above nav</td></tr><tr><th scope="row">Scrolls with content</th><td>Yes</td><td>Yes</td><td>No</td></tr><tr><th scope="row">Dismissible</th><td>Advisory: Yes<br>Ongoing condition: No</td><td>Tips: Yes<br>Disclaimers: No</td><td>Always</td></tr><tr><th scope="row">Dismiss method</th><td>X icon, or auto-dismiss after 3 seconds if appropriate (such as Reconnected)</td><td>X icon</td><td>Swipe, X icon, next action, or auto-dismiss after 3 seconds if appropriate (such as Upload successful)</td></tr><tr><th scope="row">Text weight</th><td>Bold title, optional body copy</td><td>Body copy</td><td>Bold title only</td></tr><tr><th scope="row">Quantity per page</th><td>One max</td><td>Multiple if tied to different content areas or intent</td><td>Can briefly stack, 2 max</td></tr><tr><th scope="row">Ask</th><td><strong>Should the member know this before doing anything on this page?</strong><br>Is the service degraded or unavailable? Has something changed that affects everything here? Is there a window the member needs to act within?</td><td><strong>Does this help the member make a better decision about this specific content?</strong><br>Does it protect them from an unexpected cost or consequence? Does it help them understand something unfamiliar? Does it build trust through transparency? Are they required to see it (legal, clinical compliance)?</td><td><strong>Does the member need to know their action worked or didn't?</strong><br>Would they be uncertain of the outcome without it? Do they need to take a different step because something failed?</td></tr></tbody></table></div>
+            </div>
+          </div>
+          <div class="demo" style="margin-top: var(--s4)">
+            <div class="demo-label">Decide in order</div>
+            <div class="stage">
+              <ol class="banner-flow" data-od-id="banner-decision">
+                <li><strong>Who initiated it?</strong> The member, with an action: use a <a href="#toasts">Toast</a> at the bottom of the viewport. The system: keep going.</li>
+                <li><strong>What scope?</strong> The whole page or service: use a <a href="#page-banners">Page banner</a>, top, below the nav. One section of content: use an <a href="#inline-banners">Inline banner</a>, next to that content.</li>
+                <li><strong>Did the page fail to load?</strong> If the next page fails, send the member back to the page they came from and show a Page banner there, then a success banner (Reconnected) when it recovers. If the current page suddenly fails, show the Page banner in place (Trying to reconnect, then Messaging is unavailable). Use a <strong>full page error</strong> only when going back a page also fails.</li>
+              </ol>
+            </div>
+          </div>
+          <div class="demo" style="margin-top: var(--s4)">
+            <div class="demo-label">Full page error (only when going back fails)</div>
+            <div class="stage">
+              <div class="full-error" data-od-id="full-page-error">
+                <span class="full-error-icon" aria-hidden="true"><img src="assets/images/banner-icon-warning-24.svg" alt=""></span>
+                <p class="full-error-title">Something went wrong</p>
+                <p>Need immediate assistance? The Included Health team is here to help.</p>
+                <button class="btn fixed" type="button">Call support</button>
+                <a class="text-link" href="#banner-guidance">Refresh</a>
+              </div>
+            </div>
+          </div>
+
+        </section>
       </section>
 
       <section class="component-section" id="forms" data-od-id="forms-section">
@@ -1855,9 +2182,8 @@
     </div>
   </dialog>
   <div class="toast" id="toast" role="status" hidden="">
-    <span><strong>Preference saved.</strong> Your care team can see the update.</span>
-    <button class="dismiss" id="close-toast" type="button" aria-label="Dismiss confirmation">×</button>
+    <div class="banner toast-banner success"><div class="banner-content"><div class="banner-left"><img class="banner-icon" src="assets/images/banner-icon-success.svg" alt=""><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>Your toast is ready</strong></p></div></div></div><button class="dismiss" id="close-toast" type="button" aria-label="Dismiss notification"></button></div></div>
   </div>
 
-    <script src="js/components.js"></script>
+    <script src="js/components.js?v=20261130"></script>
 </body></html>
