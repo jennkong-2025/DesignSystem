@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Included Health Anatomy component library reference.">
+  <title>Buttons — Anatomy Components</title>
+  <link rel="stylesheet" href="css/components.css?v=20261201">
+</head>
+<body data-page="buttons">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <div class="shell">
+    <div id="site-sidebar"></div>
+    <script src="js/site-shell.js?v=20261201"></script>
+    <main id="main">
+      <section class="component-section" id="buttons" data-od-id="buttons-section">
+        <div class="section-head">
+          <div><h3>Buttons</h3><p>Controls that take an action, open a menu, link to more information, or switch a view: Button, Button group, Button stack, Icon button, Text link, Menu button, and Segmented control.</p></div>
+          <span class="count">04 / 13</span>
+        </div>
+
+        <section class="card-subsection" id="button" data-od-id="button-subsection">
+          <div class="sub-head"><h4>Button</h4><p>Takes an action: starts a process, submits a form, changes the view of some data, or deletes something. Three hierarchies (Primary, Secondary, Tertiary), each with a Destructive version; two sizes, Medium (48px, Body 1) and Small (36px, Body 2, with a 48px touch target); and Fixed or Hug width. The focus ring sits outside the button edge, and Loading replaces the label with a spinner.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=38061-12501" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Hierarchy × state</div>
+            <div class="stage avatar-scroll">
+              <div class="variant-stack" data-od-id="button-state-matrix">
+                <div class="variant"><p class="variant-label">Destructive=False</p>
+                <div class="atom-matrix btn-matrix">
+                  <span></span>
+                  <p class="col-label">Primary</p>
+                  <p class="col-label">Secondary</p>
+                  <p class="col-label">Tertiary</p>
+                  <p class="row-label">Default</p>
+                  <button class="btn fixed" type="button">Find care</button>
+                  <button class="btn fixed secondary" type="button">Find care</button>
+                  <button class="btn fixed tertiary" type="button">Find care</button>
+                  <p class="row-label">Hover</p>
+                  <button class="btn fixed is-hovered" type="button">Find care</button>
+                  <button class="btn fixed secondary is-hovered" type="button">Find care</button>
+                  <button class="btn fixed tertiary is-hovered" type="button">Find care</button>
+                  <p class="row-label">Focus</p>
+                  <button class="btn fixed is-focused" type="button">Find care</button>
+                  <button class="btn fixed secondary is-focused" type="button">Find care</button>
+                  <button class="btn fixed tertiary is-focused" type="button">Find care</button>
+                  <p class="row-label">Pressed</p>
+                  <button class="btn fixed is-pressed" type="button">Find care</button>
+                  <button class="btn fixed secondary is-pressed" type="button">Find care</button>
+                  <button class="btn fixed tertiary is-pressed" type="button">Find care</button>
+                  <p class="row-label">Loading</p>
+                  <button class="btn fixed is-loading" type="button" aria-busy="true"><span class="button-label">Find care, loading</span><span class="spinner" aria-hidden="true"></span></button>
+                  <button class="btn fixed secondary is-loading" type="button" aria-busy="true"><span class="button-label">Find care, loading</span><span class="spinner" aria-hidden="true"></span></button>
+                  <button class="btn fixed tertiary is-loading" type="button" aria-busy="true"><span class="button-label">Find care, loading</span><span class="spinner" aria-hidden="true"></span></button>
+                  <p class="row-label">Disabled</p>
+                  <button class="btn fixed" type="button" disabled="">Find care</button>
+                  <button class="btn fixed secondary" type="button" disabled="">Find care</button>
+                  <button class="btn fixed tertiary" type="button" disabled="">Find care</button>
+                </div></div>
+                <div class="variant"><p class="variant-label">Destructive=True</p>
+                <div class="atom-matrix btn-matrix">
+                  <span></span>
+                  <p class="col-label">Primary</p>
+                  <p class="col-label">Secondary</p>
+                  <p class="col-label">Tertiary</p>
+                  <p class="row-label">Default</p>
+                  <button class="btn fixed destructive" type="button">Delete allergy</button>
+                  <button class="btn fixed secondary destructive" type="button">Delete allergy</button>
+                  <button class="btn fixed tertiary destructive" type="button">Delete allergy</button>
+                  <p class="row-label">Hover</p>
+                  <button class="btn fixed destructive is-hovered" type="button">Delete allergy</button>
+                  <button class="btn fixed secondary destructive is-hovered" type="button">Delete allergy</button>
+                  <button class="btn fixed tertiary destructive is-hovered" type="button">Delete allergy</button>
+                  <p class="row-label">Focus</p>
+                  <button class="btn fixed destructive is-focused" type="button">Delete allergy</button>
+                  <button class="btn fixed secondary destructive is-focused" type="button">Delete allergy</button>
+                  <button class="btn fixed tertiary destructive is-focused" type="button">Delete allergy</button>
+                  <p class="row-label">Pressed</p>
+                  <button class="btn fixed destructive is-pressed" type="button">Delete allergy</button>
+                  <button class="btn fixed secondary destructive is-pressed" type="button">Delete allergy</button>
+                  <button class="btn fixed tertiary destructive is-pressed" type="button">Delete allergy</button>
+                  <p class="row-label">Loading</p>
+                  <button class="btn fixed destructive is-loading" type="button" aria-busy="true"><span class="button-label">Delete allergy, loading</span><span class="spinner" aria-hidden="true"></span></button>
+                  <button class="btn fixed secondary destructive is-loading" type="button" aria-busy="true"><span class="button-label">Delete allergy, loading</span><span class="spinner" aria-hidden="true"></span></button>
+                  <button class="btn fixed tertiary destructive is-loading" type="button" aria-busy="true"><span class="button-label">Delete allergy, loading</span><span class="spinner" aria-hidden="true"></span></button>
+                  <p class="row-label">Disabled</p>
+                  <button class="btn fixed destructive" type="button" disabled="">Delete allergy</button>
+                  <button class="btn fixed secondary destructive" type="button" disabled="">Delete allergy</button>
+                  <button class="btn fixed tertiary destructive" type="button" disabled="">Delete allergy</button>
+                </div></div>
+              </div>
+            </div>
+          </div>
+          <div class="demo" style="margin-top: var(--s4)">
+            <div class="demo-label">Size × width type</div>
+            <div class="stage">
+              <div class="atom-matrix btn-matrix size-matrix" data-od-id="button-size-matrix">
+                  <span></span>
+                  <p class="col-label">Fixed</p>
+                  <p class="col-label">Hug</p>
+                  <p class="row-label">Medium (48px)</p>
+                  <button class="btn fixed" type="button">Find care</button>
+                  <button class="btn" type="button">Find care</button>
+                  <p class="row-label">Small (36px)</p>
+                  <button class="btn small fixed" type="button">Find care</button>
+                  <button class="btn small" type="button">Find care</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide" data-od-id="button-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Taking an action: submitting a form, navigating a process, changing data, or deleting something</li><li>Primary: the most important action in a series, or the one that completes a task; one per section of a screen</li><li>Secondary: the default style</li><li>Tertiary: low-importance and dismissive actions, such as cancel, dismiss, or skip</li><li>Destructive: actions that cause irreversible data loss, such as deleting an allergy</li><li>Medium as the default size; Small only in dense areas where space is limited</li><li>Fixed (192px Medium, 144px Small) or Hug; on a tablet-size parent or larger, hug the label instead of filling</li><li>Labels of 1 to 3 words (4 max) in sentence case, with short words such as "book" instead of "schedule"</li><li>A leading icon that conveys the meaning of the action; a trailing icon for the dropdown arrow only</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>A suggested action, filtering, multiple choice selection, or inputting data (use Chip)</li><li>A self-contained group of related content (use Card)</li><li>Two buttons with the same label on one screen</li><li>Truncating a label with an ellipsis; explain longer actions in the copy before or after the button</li><li>Title case, all caps, or punctuation such as periods, commas, and exclamation marks</li><li>A trailing &gt; icon</li><li>The disabled state without showing the member why; avoid it, or place the reason next to the button</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Leading and trailing icons</dt><dd><p>Hide the icons from assistive technology. The label already names the action.</p></dd>
+              <dt>Label text</dt><dd><p>The visible label must be the accessible name. Add a specific accessible name when the label is not descriptive or repeats on the screen, for example Remove Zoloft.</p></dd>
+              <dt>Spinner</dt><dd><p>The accessible label must change to loading while the action runs, so the member knows something is happening.</p></dd>
+              <dt>Focus ring</dt><dd><p>The focus ring must be visible on keyboard focus, at least 3:1 against the background.</p></dd>
+              <dt>Touch target</dt><dd><p>Every button, including Small, must keep a touch target 48px tall. Targets should have at least 6px between them.</p></dd>
+              <dt>Button</dt><dd><p>It must have a button role and be operable by keyboard. A disabled button must be announced as disabled.</p></dd>
+            </dl></section>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="button-groups" data-od-id="button-groups-subsection">
+          <div class="sub-head"><h4>Button group</h4><p>Groups related button actions or appointment options into one fixed lockup, so members see them as one set. The width follows the parent container.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=47391-27619" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Variants</div>
+            <div class="stage">
+              <div class="variant-grid" data-od-id="button-group-variants">
+                <div class="variant"><p class="variant-label">Type=Default</p><div class="button-group"><button class="btn" type="button">Book visit</button><button class="btn secondary" type="button">View profile</button></div></div>
+                <div class="variant"><p class="variant-label">Type=Horizontal</p><div class="button-group horizontal"><button class="btn secondary" type="button">View profile</button><button class="btn" type="button">Book visit</button></div></div>
+                <div class="variant"><p class="variant-label">Type=Appointment and CTA</p><div class="button-group"><div class="appointment-grid" role="radiogroup" aria-label="Appointment time" data-choice-group=""><button class="appt-chip" type="button" role="radio" aria-checked="true"><strong>12:00 PM</strong><span>Thu, Nov 13</span></button><button class="appt-chip" type="button" role="radio" aria-checked="false"><strong>2:30 PM</strong><span>Thu, Nov 13</span></button><button class="appt-chip" type="button" role="radio" aria-checked="false"><strong>9:15 AM</strong><span>Fri, Nov 14</span></button><button class="appt-chip" type="button" role="radio" aria-checked="false"><strong>4:45 PM</strong><span>Fri, Nov 14</span></button></div><button class="btn" type="button" aria-label="Book 12:00 PM, Thu, Nov 13">Book</button></div></div>
+                <div class="variant"><p class="variant-label">Type=Appointments</p><div class="button-group"><div class="appointment-list" role="radiogroup" aria-label="Appointment time" data-choice-group=""><button class="appt-chip" type="button" role="radio" aria-checked="true"><strong>12:00 PM</strong><span>Thu, Nov 13</span></button><button class="appt-chip" type="button" role="radio" aria-checked="false"><strong>2:30 PM</strong><span>Thu, Nov 13</span></button></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="guide" data-od-id="button-groups-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Primary and secondary actions on a preview card</li><li>Default: stacked vertically, Primary on top, for preview cards in portrait orientation</li><li>Horizontal: Secondary on the left and Primary on the right, for landscape or wider layouts, or to save vertical space</li><li>Appointment and CTA: bookable times in a two-column grid with an inline action button, such as Book</li><li>Appointments: selectable times stacked, with no button</li><li>One primary button per group; let the parent container set the width</li><li>Times written as 12:00 PM and dates as Thu, Nov 13, with both on every chip</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>A single action (use Button)</li><li>Icon-only actions (use Icon button)</li><li>Fixed action sets for modals and bottom sheets (use Button stack)</li><li>Unrelated actions or times in one group</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Anatomy Button</dt><dd><p>Each button must have a button role and an accessible name. Buttons with the same label must have distinct names.</p></dd>
+              <dt>Anatomy Chip Appointment</dt><dd><p>The time and date must be announced together, for example 12:00 PM, Thu, Nov 13. The selected state must be announced.</p></dd>
+              <dt>CTA button</dt><dd><p>The name must say which appointment it acts on, for example Book 12:00 PM, Thu, Nov 13.</p></dd>
+              <dt>Button group</dt><dd><p>Items must be read in visual order. Targets should have at least 6px between them.</p></dd>
+            </dl></section>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="button-stack" data-od-id="button-stack-subsection">
+          <div class="sub-head"><h4>Button stack</h4><p>Fixes the main actions of a flow to the bottom of the screen on native mobile so they stay visible while content scrolls beneath. Up to three buttons, with an optional date label or terms checkbox and the iOS home indicator. Buttons max out at 343px on larger screens.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=21411-3716" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Variants</div>
+            <div class="stage">
+              <div class="variant-grid stack-grid" data-od-id="button-stack-variants">
+                <div class="variant"><p class="variant-label">Type=Primary secondary</p><div class="stack-demo"><div class="button-group stack-group"><button class="btn" type="button">Save</button><button class="btn secondary" type="button">Save as draft</button></div><div class="home-indicator" aria-hidden="true"></div></div></div>
+                <div class="variant"><p class="variant-label">Type=Primary tertiary</p><div class="stack-demo"><div class="button-group stack-group"><button class="btn" type="button">Save</button><button class="btn tertiary" type="button">Cancel</button></div><div class="home-indicator" aria-hidden="true"></div></div></div>
+                <div class="variant"><p class="variant-label">Type=Paginated</p><div class="stack-demo"><div class="button-group stack-group"><div class="stack-paginated"><button class="icon-btn medium" type="button" aria-label="Previous" disabled=""><span class="glyph glyph-chevron-left" aria-hidden="true"></span></button><button class="btn" type="button">Schedule appointment</button><button class="icon-btn medium" type="button" aria-label="Next"><span class="glyph glyph-chevron-right" aria-hidden="true"></span></button></div><button class="btn tertiary" type="button">Skip</button></div><div class="home-indicator" aria-hidden="true"></div></div></div>
+                <div class="variant"><p class="variant-label">Type=Default</p><div class="stack-demo"><div class="button-group stack-group"><button class="btn" type="button">Continue</button><button class="btn tertiary" type="button">Cancel</button></div><div class="home-indicator" aria-hidden="true"></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="guide" data-od-id="button-stack-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Keeping the main actions of a native mobile flow, such as registration or clinical intake, in reach as content scrolls</li><li>Primary tertiary: the default pairing, such as Save above Cancel</li><li>Primary secondary: two real alternatives</li><li>Paginated: step-by-step content where the member moves back and forth, with a tertiary action below; Previous is disabled at the beginning</li><li>Confirming a selected time before booking, with the date label (4:30 PM • Thu, Jul 31)</li><li>Up to three buttons and one primary button per stack, fixed to the bottom of the screen</li><li>A top border only while content scrolls beneath it</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>Web layouts; Button stack is native mobile (iOS and Android) only</li><li>Actions that scroll with the page (use Button group)</li><li>A single inline action (use Button)</li><li>Showing the date label and the terms checkbox together</li><li>Showing the stack while the keyboard is open</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Date label</dt><dd><p>The label must be announced when it appears, for example 4:30 PM, Thu, Jul 31.</p></dd>
+              <dt>Anatomy Checkbox</dt><dd><p>The checkbox must have a visible label that states the agreement. Its checked state must be announced.</p></dd>
+              <dt>Anatomy Paginated button</dt><dd><p>The arrows must have accessible names, for example Previous and Next. The previous arrow must be announced as disabled at the beginning.</p></dd>
+              <dt>Anatomy Button group</dt><dd><p>Buttons must be read from top to bottom in visual order. Targets should have at least 6px between them.</p></dd>
+              <dt>Button stack</dt><dd><p>When the stack slides up, focus must not be lost or reset. It must leave the reading order while the keyboard is open.</p></dd>
+            </dl></section>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="icon-buttons" data-od-id="icon-buttons-subsection">
+          <div class="sub-head"><h4>Icon button</h4><p>Triggers an immediate action or toggles a state with one recognizable icon and no text label. Small is 32px with a 16px icon; Medium is 40px with a 20px icon; both keep a tap area of at least 44px. Brand, Neutral, or Destructive, with an optional 1px border.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=51543-13860" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Color × state</div>
+            <div class="stage avatar-scroll">
+              <div class="variant-stack" data-od-id="icon-button-matrix">
+                <div class="variant"><p class="variant-label">Border=False</p>
+                <div class="atom-matrix ib-matrix">
+                  <span></span>
+                  <p class="col-label col-group" style="grid-column: span 3">Small (32px)</p>
+                  <p class="col-label col-group" style="grid-column: span 3">Medium (40px)</p>
+                  <span></span>
+                  <p class="col-label">Brand</p>
+                  <p class="col-label">Neutral</p>
+                  <p class="col-label">Destructive</p>
+                  <p class="col-label">Brand</p>
+                  <p class="col-label">Neutral</p>
+                  <p class="col-label">Destructive</p>
+                  <p class="row-label">Default</p>
+                  <button class="icon-btn" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn neutral" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn destructive" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium neutral" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium destructive" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <p class="row-label">Hover</p>
+                  <button class="icon-btn is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn neutral is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn destructive is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium neutral is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium destructive is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <p class="row-label">Focus</p>
+                  <button class="icon-btn is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn neutral is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn destructive is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium neutral is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium destructive is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <p class="row-label">Pressed</p>
+                  <button class="icon-btn is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn neutral is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn destructive is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium neutral is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium destructive is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <p class="row-label">Disabled</p>
+                  <button class="icon-btn" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn neutral" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn destructive" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium neutral" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium destructive" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                </div></div>
+                <div class="variant"><p class="variant-label">Border=True</p>
+                <div class="atom-matrix ib-matrix">
+                  <span></span>
+                  <p class="col-label col-group" style="grid-column: span 3">Small (32px)</p>
+                  <p class="col-label col-group" style="grid-column: span 3">Medium (40px)</p>
+                  <span></span>
+                  <p class="col-label">Brand</p>
+                  <p class="col-label">Neutral</p>
+                  <p class="col-label">Destructive</p>
+                  <p class="col-label">Brand</p>
+                  <p class="col-label">Neutral</p>
+                  <p class="col-label">Destructive</p>
+                  <p class="row-label">Default</p>
+                  <button class="icon-btn bordered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn neutral bordered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn destructive bordered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium bordered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium neutral bordered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium destructive bordered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <p class="row-label">Hover</p>
+                  <button class="icon-btn bordered is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn neutral bordered is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn destructive bordered is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium bordered is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium neutral bordered is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium destructive bordered is-hovered" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <p class="row-label">Focus</p>
+                  <button class="icon-btn bordered is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn neutral bordered is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn destructive bordered is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium bordered is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium neutral bordered is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium destructive bordered is-focused" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <p class="row-label">Pressed</p>
+                  <button class="icon-btn bordered is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn neutral bordered is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn destructive bordered is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium bordered is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium neutral bordered is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium destructive bordered is-pressed" type="button" aria-label="More about your coverage"><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <p class="row-label">Disabled</p>
+                  <button class="icon-btn bordered" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn neutral bordered" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn destructive bordered" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium bordered" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium neutral bordered" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                  <button class="icon-btn medium destructive bordered" type="button" aria-label="More about your coverage" disabled=""><span class="glyph glyph-info" aria-hidden="true"></span></button>
+                </div></div>
+              </div>
+            </div>
+          </div>
+          <div class="guide" data-od-id="icon-buttons-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Opening or expanding a menu</li><li>Previous and next arrows in a carousel or pagination</li><li>Compact edit, delete, or toggle actions in lists, cards, and toolbars</li><li>An icon the member already recognizes for that action, with no visible text</li><li>Small where space is limited, otherwise Medium</li><li>Brand for most actions, Neutral for quiet actions, Destructive for irreversible data loss</li><li>Border = true when the button needs a visible edge, such as against an image or color</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>An action that needs a text label to be understood (use Button)</li><li>A link to another page (use Text link)</li><li>A symbol that is not tappable (use Icon)</li><li>An unfamiliar action; use Button with a label instead</li><li>Neighboring icon buttons with no space between them</li><li>The disabled state unless it is necessary</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Icon</dt><dd><p>The button has no visible text, so it must have an accessible name in sentence case that states the action, for example Delete allergy. The icon must have at least 3:1 contrast against its container.</p></dd>
+              <dt>Border</dt><dd><p>A border or background is not required for conformance, but it is a best practice for members with cognitive disabilities.</p></dd>
+              <dt>Focus indicator</dt><dd><p>The focus indicator must be visible on every focusable variant, at least 3:1 against the background.</p></dd>
+              <dt>Touch target</dt><dd><p>The tap area must be at least 44×44px. Targets should have at least 6px between them.</p></dd>
+              <dt>Icon button</dt><dd><p>It must have a button role and be operable by keyboard. A disabled button must be announced as disabled.</p></dd>
+            </dl></section>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="text-links" data-od-id="text-links-subsection">
+          <div class="sub-head"><h4>Text link</h4><p>Takes the member to a different destination: an external page, a bottom sheet or third-party resource, or another part of the app. Standalone links are text/brand/strong; inline links are text/brand/base. Medium and Small are underlined in every state; Caption is bold with no underline.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-40429" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Size × style × state</div>
+            <div class="stage avatar-scroll">
+              <div class="variant-stack" data-od-id="text-link-matrix">
+                <div class="variant"><p class="variant-label">Size=Medium</p>
+                <div class="atom-matrix tl-matrix">
+                  <span></span>
+                  <p class="col-label">Standalone</p>
+                  <p class="col-label">Inline</p>
+                  <p class="row-label">Default</p>
+                  <a class="text-link" href="#text-links">Terms of Service</a>
+                  <a class="text-link inline" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Hover</p>
+                  <a class="text-link is-hovered" href="#text-links">Terms of Service</a>
+                  <a class="text-link inline is-hovered" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Focus</p>
+                  <a class="text-link is-focused" href="#text-links">Terms of Service</a>
+                  <a class="text-link inline is-focused" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Pressed</p>
+                  <a class="text-link is-pressed" href="#text-links">Terms of Service</a>
+                  <a class="text-link inline is-pressed" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Disabled</p>
+                  <span class="text-link is-disabled" aria-disabled="true">Terms of Service</span>
+                  <span class="text-link inline is-disabled" aria-disabled="true">Terms of Service</span>
+                </div></div>
+                <div class="variant"><p class="variant-label">Size=Small</p>
+                <div class="atom-matrix tl-matrix">
+                  <span></span>
+                  <p class="col-label">Standalone</p>
+                  <p class="col-label">Inline</p>
+                  <p class="row-label">Default</p>
+                  <a class="text-link small" href="#text-links">Terms of Service</a>
+                  <a class="text-link small inline" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Hover</p>
+                  <a class="text-link small is-hovered" href="#text-links">Terms of Service</a>
+                  <a class="text-link small inline is-hovered" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Focus</p>
+                  <a class="text-link small is-focused" href="#text-links">Terms of Service</a>
+                  <a class="text-link small inline is-focused" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Pressed</p>
+                  <a class="text-link small is-pressed" href="#text-links">Terms of Service</a>
+                  <a class="text-link small inline is-pressed" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Disabled</p>
+                  <span class="text-link small is-disabled" aria-disabled="true">Terms of Service</span>
+                  <span class="text-link small inline is-disabled" aria-disabled="true">Terms of Service</span>
+                </div></div>
+                <div class="variant"><p class="variant-label">Size=Caption</p>
+                <div class="atom-matrix tl-matrix">
+                  <span></span>
+                  <p class="col-label">Standalone</p>
+                  <p class="col-label">Inline</p>
+                  <p class="row-label">Default</p>
+                  <a class="text-link caption" href="#text-links">Terms of Service</a>
+                  <a class="text-link caption inline" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Hover</p>
+                  <a class="text-link caption is-hovered" href="#text-links">Terms of Service</a>
+                  <a class="text-link caption inline is-hovered" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Focus</p>
+                  <a class="text-link caption is-focused" href="#text-links">Terms of Service</a>
+                  <a class="text-link caption inline is-focused" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Pressed</p>
+                  <a class="text-link caption is-pressed" href="#text-links">Terms of Service</a>
+                  <a class="text-link caption inline is-pressed" href="#text-links">Terms of Service</a>
+                  <p class="row-label">Disabled</p>
+                  <span class="text-link caption is-disabled" aria-disabled="true">Terms of Service</span>
+                  <span class="text-link caption inline is-disabled" aria-disabled="true">Terms of Service</span>
+                </div></div>
+              </div>
+            </div>
+          </div>
+          <div class="demo" style="margin-top: var(--s4)">
+            <div class="demo-label">Inline in a sentence</div>
+            <div class="stage">
+              <p class="tl-sentence">Your plan covers two virtual visits a year. See the <a class="text-link inline" href="#text-links">Summary of Benefits</a> for details.</p>
+            </div>
+          </div>
+          <div class="guide" data-od-id="text-links-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Vendor guides or help articles on other sites</li><li>Privacy policy, terms of service, or affiliated sites in a footer</li><li>Supplementary reading inside body text, and deep links to another part of the app</li><li>Re-doing an action, such as Tap to retry</li><li>Standalone style when the link stands alone or is tertiary to the other actions on the page</li><li>Inline style for links embedded in a sentence or paragraph</li><li>A short label that names the destination, matching its capitalization, such as Terms of Service</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>An action that starts a process or submits a form (use Button)</li><li>An icon-only action (use Icon button)</li><li>Generic phrases such as click here or read more</li><li>Punctuation in the label</li><li>Placing it next to other tappable items without space</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Link text</dt><dd><p>The text must describe the destination, not a generic phrase such as click here. The link must not rely on color alone, so the underline stays (Caption is bold instead).</p></dd>
+              <dt>Focus indicator</dt><dd><p>The focus indicator must be visible on keyboard focus, at least 3:1 against the background.</p></dd>
+              <dt>Text link</dt><dd><p>It must have a link role and be operable by keyboard. It must say when it opens an external site or new tab, for example with visually hidden text.</p></dd>
+            </dl></section>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="menu-button" data-od-id="menu-button-subsection">
+          <div class="sub-head"><h4>Menu button</h4><p>Opens a pop-over menu of actions, navigation options, or selectable items. A Body 1 Bold brand label with one 16px icon, trailing (chevron) or leading (such as a pencil for Edit). Hover and pressed tint an 8px-rounded field behind it.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=49883-44221" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Property × state</div>
+            <div class="stage">
+              <div class="atom-matrix mb-matrix" data-od-id="menu-button-matrix">
+                  <span></span>
+                  <p class="col-label">Trailing icon</p>
+                  <p class="col-label">Leading icon</p>
+                  <p class="row-label">Default</p>
+                  <button class="menu-btn" type="button" aria-haspopup="menu" aria-expanded="false">Change member<span class="glyph glyph-arrow" aria-hidden="true"></span></button>
+                  <button class="menu-btn" type="button" aria-haspopup="menu" aria-expanded="false"><span class="glyph glyph-pencil" aria-hidden="true"></span>Edit</button>
+                  <p class="row-label">Hover</p>
+                  <button class="menu-btn is-hovered" type="button" aria-haspopup="menu" aria-expanded="false">Change member<span class="glyph glyph-arrow" aria-hidden="true"></span></button>
+                  <button class="menu-btn is-hovered" type="button" aria-haspopup="menu" aria-expanded="false"><span class="glyph glyph-pencil" aria-hidden="true"></span>Edit</button>
+                  <p class="row-label">Focus</p>
+                  <button class="menu-btn is-focused" type="button" aria-haspopup="menu" aria-expanded="false">Change member<span class="glyph glyph-arrow" aria-hidden="true"></span></button>
+                  <button class="menu-btn is-focused" type="button" aria-haspopup="menu" aria-expanded="false"><span class="glyph glyph-pencil" aria-hidden="true"></span>Edit</button>
+                  <p class="row-label">Pressed</p>
+                  <button class="menu-btn is-pressed" type="button" aria-haspopup="menu" aria-expanded="false">Change member<span class="glyph glyph-arrow" aria-hidden="true"></span></button>
+                  <button class="menu-btn is-pressed" type="button" aria-haspopup="menu" aria-expanded="false"><span class="glyph glyph-pencil" aria-hidden="true"></span>Edit</button>
+                  <p class="row-label">Disabled</p>
+                  <button class="menu-btn" type="button" aria-haspopup="menu" aria-expanded="false" disabled="">Change member<span class="glyph glyph-arrow" aria-hidden="true"></span></button>
+                  <button class="menu-btn" type="button" aria-haspopup="menu" aria-expanded="false" disabled=""><span class="glyph glyph-pencil" aria-hidden="true"></span>Edit</button>
+              </div>
+            </div>
+          </div>
+          <div class="guide" data-od-id="menu-button-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Switching members or account views, such as Change member</li><li>Overflow actions in lists, cards, and headers, such as Edit, Share, and Delete</li><li>Opening the main navigation menu</li><li>Trailing icon (default): a chevron for a dropdown menu</li><li>Leading icon: an icon that says what the menu does, such as a pencil for Edit</li><li>A short sentence-case label that describes the context or current selection</li><li>Headers, lists, and cards where the pop-over can open beside or below it, anchored to the button</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>A single action that runs right away (use Button)</li><li>An icon-only action with no menu (use Icon button)</li><li>A link to another page (use Text link)</li><li>Two icons on one menu button; use leading or trailing, never both</li><li>Punctuation in the label</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Icon</dt><dd><p>Hide the icon from assistive technology when the label states the purpose. An icon-only menu button must have an accessible name that states the menu's purpose, for example Open navigation menu.</p></dd>
+              <dt>Focus indicator</dt><dd><p>The focus indicator must be visible on keyboard focus, at least 3:1 against the background.</p></dd>
+              <dt>Pop-over menu container</dt><dd><p>Focus must move on purpose when the menu opens and return to the button when it closes. The menu must be announced when it opens.</p></dd>
+              <dt>Menu button</dt><dd><p>It must have a button role, be operable by keyboard, and announce whether the menu is expanded or the button is disabled. Its tap area should be at least 44×44px.</p></dd>
+            </dl></section>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="segmented-control" data-od-id="segmented-control-subsection">
+          <div class="sub-head"><h4>Segmented control</h4><p>Lets members switch between two to four related views or modes within the same context. The selected segment sits on a white pill with a 1px border, a check, and Body 2 Bold; the others are Body 2 Medium on the shared track.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=47642-56176" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Variants</div>
+            <div class="stage">
+              <div class="variant-stack segment-set" data-od-id="segmented-variants">
+                <div class="variant"><p class="variant-label">Segments=2</p><div class="segmented" role="radiogroup" aria-label="Insurance card side"><button type="button" role="radio" aria-checked="true" tabindex="0"><span class="glyph glyph-check" aria-hidden="true"></span>Front</button><button type="button" role="radio" aria-checked="false" tabindex="-1"><span class="glyph glyph-check" aria-hidden="true"></span>Back</button></div></div>
+                <div class="variant"><p class="variant-label">Segments=3</p><div class="segmented" role="radiogroup" aria-label="Provider results view"><button type="button" role="radio" aria-checked="true" tabindex="0"><span class="glyph glyph-check" aria-hidden="true"></span>List</button><button type="button" role="radio" aria-checked="false" tabindex="-1"><span class="glyph glyph-check" aria-hidden="true"></span>Map</button><button type="button" role="radio" aria-checked="false" tabindex="-1"><span class="glyph glyph-check" aria-hidden="true"></span>Saved</button></div></div>
+                <div class="variant"><p class="variant-label">Segments=4</p><div class="segmented" role="radiogroup" aria-label="Benefit category"><button type="button" role="radio" aria-checked="true" tabindex="0"><span class="glyph glyph-check" aria-hidden="true"></span>Medical</button><button type="button" role="radio" aria-checked="false" tabindex="-1"><span class="glyph glyph-check" aria-hidden="true"></span>Dental</button><button type="button" role="radio" aria-checked="false" tabindex="-1"><span class="glyph glyph-check" aria-hidden="true"></span>Vision</button><button type="button" role="radio" aria-checked="false" tabindex="-1"><span class="glyph glyph-check" aria-hidden="true"></span>Rx</button></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="guide" data-od-id="segmented-control-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Switching between related views of the same content, such as the front and back of an insurance card, or list and map view</li><li>Filtering a single dataset without navigating away</li><li>2 to 4 segments with short, parallel labels, such as Front / Back</li><li>One segment selected by default, usually the first; segments split the width evenly</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>Navigation between unrelated pages (use Tabs)</li><li>Selecting a value to submit (use Radio buttons or Chips)</li><li>More than 4 options (use a Dropdown or tab bar)</li><li>Labels that aren't parallel, such as Front / See the back</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Segmented control</dt><dd><p>Use the platform-native segmented control role (iOS UISegmentedControl, Android MaterialButtonToggleGroup). Announce it as a group with the total count, for example Front, 1 of 2.</p></dd>
+              <dt>Segment</dt><dd><p>Each segment announces its label and selected state. Keyboard users move between segments with the arrow keys and select with Enter or Space.</p></dd>
+              <dt>Content change</dt><dd><p>When a segment is selected, announce the content change. The new content should receive focus or be announced in a live region.</p></dd>
+            </dl></section>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+  <div id="site-footer"></div>
+
+  <script src="js/components.js?v=20261201"></script>
+</body></html>

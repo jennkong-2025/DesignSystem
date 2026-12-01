@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Included Health Anatomy component library reference.">
+  <title>Atoms — Anatomy Components</title>
+  <link rel="stylesheet" href="css/components.css?v=20261201">
+</head>
+<body data-page="atoms">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <div class="shell">
+    <div id="site-sidebar"></div>
+    <script src="js/site-shell.js?v=20261201"></script>
+    <main id="main">
+      <section class="component-section" id="atoms" data-od-id="atoms-section">
+        <div class="section-head">
+          <div><h3>Atoms</h3><p>Shared building blocks: a container for an icon, a container for an illustration, and a divider that splits content. Use these instead of inventing a new circle, frame or rule for each screen.</p></div>
+          <span class="count">01 / 13</span>
+        </div>
+
+        <section class="card-subsection" id="icon-container" data-od-id="icon-container-subsection">
+          <div class="sub-head"><h4>Icon container</h4><p>Shows one icon inside a circular colored container so the symbol reads as a single object. Use it when a member needs an object, category, or status marked with a colored background. Sizes are S (40px), M (48px), L (56px), and XL (80px) only; the glyph is always half the container.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=47425-22964" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">State × size</div>
+            <div class="stage avatar-scroll">
+              <div class="atom-matrix" data-od-id="icon-container-matrix">
+                <span></span>
+                <p class="col-label">S (40px)</p>
+                <p class="col-label">M (48px)</p>
+                <p class="col-label">L (56px)</p>
+                <p class="col-label">XL (80px)</p>
+                <p class="row-label">Primary</p>
+                <span class="ic ic-40 primary" aria-hidden="true"><span class="ph"></span></span>
+                <span class="ic ic-48 primary" aria-hidden="true"><span class="ph"></span></span>
+                <span class="ic ic-56 primary" aria-hidden="true"><span class="ph"></span></span>
+                <span class="ic ic-80 primary" aria-hidden="true"><span class="ph"></span></span>
+                <p class="row-label">Neutral</p>
+                <span class="ic ic-40 neutral" aria-hidden="true"><span class="ph"></span></span>
+                <span class="ic ic-48 neutral" aria-hidden="true"><span class="ph"></span></span>
+                <span class="ic ic-56 neutral" aria-hidden="true"><span class="ph"></span></span>
+                <span class="ic ic-80 neutral" aria-hidden="true"><span class="ph"></span></span>
+                <p class="row-label">Secondary purple</p>
+                <span class="ic ic-40 purple" aria-hidden="true"><span class="ph"></span></span>
+                <span class="ic ic-48 purple" aria-hidden="true"><span class="ph"></span></span>
+                <span class="ic ic-56 purple" aria-hidden="true"><span class="ph"></span></span>
+                <span class="ic ic-80 purple" aria-hidden="true"><span class="ph"></span></span>
+                <p class="row-label">Secondary orange</p>
+                <span class="ic ic-40 orange" aria-hidden="true"><span class="ph"></span></span>
+                <span class="ic ic-48 orange" aria-hidden="true"><span class="ph"></span></span>
+                <span class="ic ic-56 orange" aria-hidden="true"><span class="ph"></span></span>
+                <span class="ic ic-80 orange" aria-hidden="true"><span class="ph"></span></span>
+                <p class="row-label">Success</p>
+                <span class="ic ic-40 success" aria-hidden="true"><span class="ph"></span></span>
+                <span class="ic ic-48 success" aria-hidden="true"><span class="ph"></span></span>
+                <span class="ic ic-56 success" aria-hidden="true"><span class="ph"></span></span>
+                <span class="ic ic-80 success" aria-hidden="true"><span class="ph"></span></span>
+                <p class="row-label">Warning</p>
+                <span class="ic ic-40 warning" aria-hidden="true"><span class="ph"></span></span>
+                <span class="ic ic-48 warning" aria-hidden="true"><span class="ph"></span></span>
+                <span class="ic ic-56 warning" aria-hidden="true"><span class="ph"></span></span>
+                <span class="ic ic-80 warning" aria-hidden="true"><span class="ph"></span></span>
+                <p class="row-label">Danger</p>
+                <span class="ic ic-40 danger" aria-hidden="true"><span class="ph"></span></span>
+                <span class="ic ic-48 danger" aria-hidden="true"><span class="ph"></span></span>
+                <span class="ic ic-56 danger" aria-hidden="true"><span class="ph"></span></span>
+                <span class="ic ic-80 danger" aria-hidden="true"><span class="ph"></span></span>
+              </div>
+            </div>
+          </div>
+          <div class="guide" data-od-id="icon-container-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Object or category marker on a card, list item, carousel item, page header, or standalone module</li><li>Primary for a brand-colored marker; Neutral when the icon should stay quiet</li><li>Secondary purple or orange for a category accent that is not a status</li><li>Success, warning, or danger for status, with a nearby label that states it</li><li>One icon container per idea</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>A control the member activates (use <a href="buttons.html#icon-buttons">Icon button</a>); it has no interactions</li><li>Navigation or inline in a line of body text</li><li>A count or compact status chip (use Badge Notification)</li><li>A symbol with no background (use Icon)</li><li>Rows of many containers, which are hard to scan</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Icon</dt><dd><p>Hide the icon from assistive technology when a nearby label states the meaning, or give it a short name when it is the only cue. It needs at least 3:1 contrast against the container fill for its state.</p></dd>
+              <dt>Icon container</dt><dd><p>Success, warning, and danger must not be the only status cue, so a nearby label must state the status. Meaning must not rely only on the container color, shape, or size.</p></dd>
+            </dl></section>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="divider" data-od-id="divider-subsection">
+          <div class="sub-head"><h4>Divider</h4><p>Separates related items or distinct content. Type=Content is a single line between related regions that are not a choice. Type=Or places the label OR between two lines when the member is choosing between what is above and what is below.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=47624-55843" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Variants</div>
+            <div class="stage">
+              <div class="divider-stack" data-od-id="divider-types">
+                <div class="variant"><p class="variant-label">Type=Content</p><div class="divider-content" role="separator"></div></div>
+                <div class="variant"><p class="variant-label">Type=Or</p><div class="divider-or" role="separator"><span>OR</span></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="guide" data-od-id="divider-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Content: separating items that don't require a distinct choice, one divider between blocks</li><li>OR: separating two alternatives the member chooses between, one per pair</li><li>Placing between the two regions at the content width</li><li>The label written as OR, in capitals, with no period or slash</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>A line between every row of content</li><li>Several OR dividers on one screen</li><li>A phrase or sentence in the label</li><li>A header underline or a card border</li><li>A control inside a button</li><li>A tappable row (use List item) or a section that expands (use Accordion)</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Line</dt><dd><p>Hide the lines from assistive technology because they repeat the visual break. When a line is the only cue that content is separated, it needs at least 3:1 contrast against the surface.</p></dd>
+              <dt>OR label</dt><dd><p>The choice between the two regions must be stated by the visible OR label, not by line color alone. The label must stay readable and must not clip at 200% text size.</p></dd>
+              <dt>Divider</dt><dd><p>Reading order follows the visual order: content above, then OR when it is present, then content below.</p></dd>
+            </dl></section>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="illustration-container" data-od-id="illustration-container-subsection">
+          <div class="sub-head"><h4>Illustration container</h4><p>Holds an illustration for a broad idea, rather than a single object or service. Use it when an inline module or a full page needs a conceptual visual the member can recognize before reading.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=49983-20353" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Sizes</div>
+            <div class="stage">
+              <div class="illo-row" data-od-id="illustration-container-sizes">
+                <figure><span class="illo illo-s"><img src="assets/images/illo-pill-bottle.svg" alt=""></span><figcaption>S (40px)</figcaption></figure>
+                <figure><span class="illo illo-m"><img src="assets/images/illo-pill-bottle.svg" alt=""></span><figcaption>M (56px)</figcaption></figure>
+                <figure><span class="illo illo-l"><img src="assets/images/illo-pill-bottle.svg" alt=""></span><figcaption>L (80px)</figcaption></figure>
+              </div>
+            </div>
+          </div>
+          <div class="demo" style="margin-top: var(--s4)">
+            <div class="demo-label">In a module</div>
+            <div class="stage">
+              <div class="illo-example" data-od-id="illustration-container-example">
+                <span class="illo illo-m"><img src="assets/images/illo-pill-bottle.svg" alt=""></span>
+                <div><strong>Manage your prescriptions</strong><p>See refills, pharmacy details, and pricing in one place.</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="guide" data-od-id="illustration-container-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>A concept that an icon cannot carry</li><li>S inline with text, M in a module, L at the top of a page or empty state</li><li>Sitting beside or above the text that explains the idea</li><li>One illustration container per module</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>A single object or service (use Icon)</li><li>A tappable control (use Icon button), a list marker, or inside a button</li><li>Standing alone with no explanatory text</li><li>A photo of a person or place</li><li>Several containers in one block</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Illustration</dt><dd><p>Hide it from assistive technology when the text beside it states the idea, or give it brief alt text when it adds meaning. The parts the member needs to understand need at least 3:1 contrast with the surface.</p></dd>
+              <dt>Container</dt><dd><p>Keep the illustration with the text that explains it, in the reading order the member sees. Don't bake words into the illustration, and keep the text beside it readable at 200% text size.</p></dd>
+            </dl></section>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+  <div id="site-footer"></div>
+
+  <script src="js/components.js?v=20261201"></script>
+</body></html>

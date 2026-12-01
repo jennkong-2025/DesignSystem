@@ -137,7 +137,20 @@
     const note = document.querySelector("#tf-note");
     const noteCount = document.querySelector("#tf-note-count");
     if (note && noteCount) {
-      const syncCount = () => { noteCount.textContent = note.value.length + " / 200"; };
+      const field = note.closest(".field");
+      const syncCount = () => {
+        const over = note.value.length > 200;
+        noteCount.textContent = note.value.length + " / 200";
+        field.classList.toggle("is-error", over);
+        note.setAttribute("aria-invalid", String(over));
+        let msg = field.querySelector(".error-msg");
+        if (over && !msg) {
+          msg = document.createElement("p");
+          msg.className = "hint error-msg"; msg.id = "tf-note-error"; msg.textContent = "Response is too long.";
+          field.appendChild(msg);
+          note.setAttribute("aria-describedby", "tf-note-count tf-note-error");
+        } else if (!over && msg) { msg.remove(); note.setAttribute("aria-describedby", "tf-note-count"); }
+      };
       note.addEventListener("input", syncCount);
       syncCount();
     }
@@ -155,7 +168,8 @@
       menu.querySelectorAll('[role="option"]').forEach(option => {
         option.addEventListener("click", () => {
           const label = trigger.querySelector("span");
-          if (label) label.textContent = option.textContent;
+          const name = option.querySelector("strong");
+          if (label) label.textContent = (name || option).textContent;
           menu.querySelectorAll('[role="option"]').forEach(item => item.setAttribute("aria-selected", String(item === option)));
           close();
         });
@@ -166,7 +180,7 @@
     const calGrid = document.querySelector("#cal-grid");
     const calLabel = document.querySelector("#cal-date-label");
     if (calGrid) {
-      const disabled = new Set([5, 17, 20]);
+      const disabled = new Set([1, 2, 4, 5, 17, 20]);
       const today = 3;
       let selected = 8;
       const weekday = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
@@ -181,7 +195,9 @@
         }
         const button = document.createElement("button");
         button.type = "button";
-        button.textContent = String(day);
+        button.className = "cal-day";
+        button.innerHTML = "<span>" + day + "</span>";
+        button.setAttribute("aria-label", weekday[(blanks + day - 1) % 7] + ", April " + day);
         button.disabled = disabled.has(day);
         if (day === today) button.setAttribute("aria-current", "date");
         button.setAttribute("aria-selected", String(day === selected));
@@ -243,25 +259,42 @@
     const dateCal = document.querySelector(".date-cal");
     if (dateCal) dateCal.addEventListener("click", () => { window.location.hash = "calendar"; });
 
-    const indeterminate = document.querySelector("#cb-indeterminate");
-    if (indeterminate) indeterminate.indeterminate = true;
+    document.querySelectorAll("input[data-indeterminate]").forEach(box => { box.indeterminate = true; });
+    const cbAll = document.querySelector("#cb-all");
+    const cbChildren = [...document.querySelectorAll(".cb-child")];
+    if (cbAll && cbChildren.length) {
+      const syncAll = () => {
+        const on = cbChildren.filter(b => b.checked).length;
+        cbAll.checked = on === cbChildren.length;
+        cbAll.indeterminate = on > 0 && on < cbChildren.length;
+      };
+      cbAll.addEventListener("change", () => { cbChildren.forEach(b => { b.checked = cbAll.checked; }); syncAll(); });
+      cbChildren.forEach(b => b.addEventListener("change", syncAll));
+      syncAll();
+    }
+    document.querySelectorAll("[data-clear]").forEach(btn => {
+      btn.addEventListener("click", () => { const input = document.getElementById(btn.dataset.clear); input.value = ""; input.focus(); });
+    });
 
     const modal = document.querySelector("#component-modal");
-    document.querySelector("#open-modal").addEventListener("click", () => modal.showModal());
-    document.querySelector("#close-modal").addEventListener("click", () => modal.close());
-    document.querySelector("#confirm-modal").addEventListener("click", () => {
-      modal.close();
-      showToast();
-    });
-    modal.addEventListener("click", event => {
-      if (event.target === modal) modal.close();
-    });
+    if (modal) {
+      document.querySelector("#open-modal").addEventListener("click", () => modal.showModal());
+      document.querySelector("#close-modal").addEventListener("click", () => modal.close());
+      document.querySelector("#confirm-modal").addEventListener("click", () => {
+        modal.close();
+        showToast();
+      });
+      modal.addEventListener("click", event => {
+        if (event.target === modal) modal.close();
+      });
+    }
 
     const toast = document.querySelector("#toast");
     let toastTimer;
     document.querySelectorAll("#show-toast, [data-show-toast]").forEach(b => b.addEventListener("click", showToast));
-    document.querySelector("#close-toast").addEventListener("click", () => toast.hidden = true);
+    if (toast) document.querySelector("#close-toast").addEventListener("click", () => toast.hidden = true);
     function showToast() {
+      if (!toast) return;
       clearTimeout(toastTimer);
       toast.hidden = true;
       void toast.offsetWidth; // restart the slide-up when pressed again
@@ -270,24 +303,15 @@
     }
 
     const sections = [...document.querySelectorAll("main section[id]")];
-    const sideLinks = [...document.querySelectorAll(".side-nav a")];
+    const sideLinks = [...document.querySelectorAll(".side-nav a.sub")];
     const navGroups = [...document.querySelectorAll("[data-nav-group]")];
-    const navStorageKey = "ih-anatomy-nav-open";
 
-    function setGroupOpen(group, open, persist) {
+    function setGroupOpen(group, open) {
       const toggle = group.querySelector(".nav-toggle");
       const panel = toggle && document.getElementById(toggle.getAttribute("aria-controls"));
       if (!toggle || !panel) return;
       toggle.setAttribute("aria-expanded", String(open));
       panel.hidden = !open;
-      if (persist) {
-        const state = {};
-        navGroups.forEach(item => {
-          const button = item.querySelector(".nav-toggle");
-          if (button) state[item.dataset.navGroup] = button.getAttribute("aria-expanded") === "true";
-        });
-        try { localStorage.setItem(navStorageKey, JSON.stringify(state)); } catch (err) {}
-      }
     }
 
     function openGroupForHash(hash) {
@@ -296,19 +320,8 @@
       const match = navGroups.find(group => {
         return [...group.querySelectorAll("a")].some(link => link.hash === "#" + id);
       });
-      if (match) setGroupOpen(match, true, false);
+      if (match) setGroupOpen(match, true);
     }
-
-    try {
-      const stored = JSON.parse(localStorage.getItem(navStorageKey) || "null");
-      if (stored && typeof stored === "object") {
-        navGroups.forEach(group => {
-          if (Object.prototype.hasOwnProperty.call(stored, group.dataset.navGroup)) {
-            setGroupOpen(group, Boolean(stored[group.dataset.navGroup]), false);
-          }
-        });
-      }
-    } catch (err) {}
 
     openGroupForHash(location.hash);
 
@@ -316,7 +329,7 @@
       button.addEventListener("click", () => {
         const group = button.closest("[data-nav-group]");
         const open = button.getAttribute("aria-expanded") !== "true";
-        setGroupOpen(group, open, true);
+        setGroupOpen(group, open);
       });
     });
 

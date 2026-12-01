@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Included Health Anatomy component library reference.">
+  <title>Lists — Anatomy Components</title>
+  <link rel="stylesheet" href="css/components.css?v=20261201">
+</head>
+<body data-page="lists">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <div class="shell">
+    <div id="site-sidebar"></div>
+    <script src="js/site-shell.js?v=20261201"></script>
+    <main id="main">
+      <section class="component-section" id="lists" data-od-id="lists-section">
+        <div class="section-head">
+          <div><h3>Lists</h3><p>Five production families from the Anatomy Lists page organize related choices, progressive detail, status over time, promotional benefits, and label–value information. Choose the family by task rather than styling every row alike.</p></div>
+          <span class="count">08 / 13</span>
+        </div>
+
+        <section class="card-subsection" id="list-items" data-od-id="list-items-subsection">
+          <div class="sub-head"><h4>List items</h4><p>The base item is 88px high and composes optional leading media, Body 1 content, and one trailing control. Compact text-only lists use 64px rows; dividers span the content width.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-40444" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Leading and trailing variants</div>
+            <div class="stage">
+              <div class="list-specimen" data-od-id="list-item-variants">
+                <button class="list-row" type="button">
+                  <span class="list-leading icon"><img src="assets/images/6db1382a6a.svg" alt=""></span>
+                  <span class="list-copy"><strong>Virtual primary care</strong><span>Book a visit with a primary care provider</span></span>
+                  <span class="list-trailing"><img src="assets/images/352640253f.svg" alt=""></span>
+                </button>
+                <button class="list-row" type="button">
+                  <span class="list-leading">AB</span>
+                  <span class="list-copy"><strong>Dr. Avery Bennett</strong><span>Internal Medicine · Available Friday</span></span>
+                  <span class="list-trailing action">View</span>
+                </button>
+                <label class="list-row">
+                  <span class="list-choice"><input type="checkbox" checked aria-label="Include prescription support"></span>
+                  <span class="list-copy"><strong>Prescription support</strong><span>Help understanding a new medication</span></span>
+                  <span></span>
+                </label>
+                <label class="list-row">
+                  <span class="list-choice"><input type="radio" name="care-format" checked aria-label="Video visit"></span>
+                  <span class="list-copy"><strong>Video visit</strong><span>Meet with your provider online</span></span>
+                  <span></span>
+                </label>
+              </div>
+            </div>
+            <div class="demo-label">List templates</div>
+            <div class="stage list-variants">
+              <div class="list-specimen">
+                <div class="list-heading"><h5>Care team</h5><p>People supporting your care</p></div>
+                <button class="list-row compact" type="button"><span class="list-copy"><strong>Primary care</strong><span>Dr. Avery Bennett</span></span><span class="list-trailing"><img src="assets/images/352640253f.svg" alt=""></span></button>
+                <button class="list-row compact" type="button"><span class="list-copy"><strong>Care coordinator</strong><span>Included Health Care Team</span></span><span class="list-trailing"><img src="assets/images/352640253f.svg" alt=""></span></button>
+              </div>
+              <fieldset class="list-specimen">
+                <legend class="list-heading"><h5>Visit preferences</h5></legend>
+                <label class="list-row compact"><span class="list-choice"><input type="checkbox" checked></span><span class="list-copy"><strong>Video visits</strong></span><span></span></label>
+                <label class="list-row compact"><span class="list-choice"><input type="checkbox"></span><span class="list-copy"><strong>Evening hours</strong></span><span></span></label>
+                <label class="list-row compact"><span class="list-choice"><input type="checkbox"></span><span class="list-copy"><strong>Weekend hours</strong></span><span></span></label>
+              </fieldset>
+            </div>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="accordions" data-od-id="accordion-subsection">
+          <div class="sub-head"><h4>Accordion</h4><p>An 80px header expands to reveal related supporting content. The same header returns to its original collapsed state; do not change its label or replace the disclosure control after opening.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-40444" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Collapsed and expanded</div>
+            <div class="stage">
+              <div class="accordion-list" data-od-id="accordion-list">
+                <details open>
+                  <summary>What does my plan cover?</summary>
+                  <div class="accordion-panel"><p>Your plan includes virtual primary care and support understanding your benefits. Review your plan details for service-specific costs.</p></div>
+                </details>
+                <details>
+                  <summary>How do I prepare for a visit?</summary>
+                  <div class="accordion-panel"><p>Have your medications and questions nearby, and join from a private place with a stable connection.</p></div>
+                </details>
+                <details>
+                  <summary>Can I change my appointment?</summary>
+                  <div class="accordion-panel"><p>Open the appointment from Activity to review available rescheduling and cancellation options.</p></div>
+                </details>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="timelines" data-od-id="timeline-subsection">
+          <div class="sub-head"><h4>Timeline</h4><p>Use a vertical timeline only when order and status are both meaningful. Complete, in-progress, not-started, danger, time-dependent, and cancelled states combine a 22px marker with a solid or dotted connector.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-40444" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Care request progress</div>
+            <div class="stage">
+              <ol class="timeline" data-od-id="care-request-timeline">
+                <li class="timeline-step complete">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div class="timeline-copy"><strong>Request received</strong><span>Today · 9:14 AM</span></div>
+                </li>
+                <li class="timeline-step complete">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div class="timeline-copy"><strong>Benefits reviewed</strong><span>Your coverage details are ready.</span></div>
+                </li>
+                <li class="timeline-step current dotted" aria-current="step">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div class="timeline-copy"><strong>Finding care options</strong><span class="status">In progress</span><span>Your Care Team is reviewing available providers.</span></div>
+                </li>
+                <li class="timeline-step">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div class="timeline-copy"><strong>Choose a provider</strong><span>Not started</span></div>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="promo-bullets" data-od-id="promo-bullets-subsection">
+          <div class="sub-head"><h4>Promo bullets</h4><p>A short, scannable group pairs one supporting icon with one member benefit. Use parallel language and keep each explanation to one concise line when possible.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-40444" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Why use Included Health</div>
+            <div class="stage">
+              <ul class="promo-bullets" data-od-id="promo-bullets-list">
+                <li><span class="promo-icon"><img src="assets/images/a157bcd3a2.svg" alt=""></span><span><strong>Care that fits your life</strong><span>Connect virtually or find trusted care near you.</span></span></li>
+                <li><span class="promo-icon"><img src="assets/images/a157bcd3a2.svg" alt=""></span><span><strong>Benefits made clearer</strong><span>Understand coverage and costs before you choose care.</span></span></li>
+                <li><span class="promo-icon"><img src="assets/images/a157bcd3a2.svg" alt=""></span><span><strong>Support in one place</strong><span>Message your Care Team when questions come up.</span></span></li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="detail-lists" data-od-id="detail-list-subsection">
+          <div class="sub-head"><h4>Detail List</h4><p>Use a Detail List for compact, non-editable facts. Values may be plain text, text with an icon, a text link, or a status paired with a text link; dividers are optional when grouping is already clear.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-40444" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Insurance details · with dividers</div>
+            <div class="stage">
+              <dl class="detail-list-specimen" data-od-id="insurance-detail-list">
+                <div><dt>Plan</dt><dd>Preferred Provider Plan</dd></div>
+                <div><dt>Member ID</dt><dd>•••• 4821</dd></div>
+                <div><dt>Coverage</dt><dd class="detail-value"><span class="detail-status">Active</span><a href="#detail-lists">View plan details</a></dd></div>
+                <div><dt>Primary care</dt><dd class="detail-value"><img src="assets/images/7720445710.svg" width="16" height="16" alt=""><span>Virtual visits available</span></dd></div>
+              </dl>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+  <div id="site-footer"></div>
+
+  <script src="js/components.js?v=20261201"></script>
+</body></html>

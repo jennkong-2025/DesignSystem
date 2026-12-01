@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Included Health Anatomy component library reference.">
+  <title>Navigation — Anatomy Components</title>
+  <link rel="stylesheet" href="css/components.css?v=20261201">
+</head>
+<body data-page="navigation">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <div class="shell">
+    <div id="site-sidebar"></div>
+    <script src="js/site-shell.js?v=20261201"></script>
+    <main id="main">
+      <section class="component-section" id="navigation" data-od-id="navigation-section">
+        <div class="section-head">
+          <div><h3>Navigation</h3><p>Six production patterns from the Anatomy Navigation page: persistent destinations, in-page views, and legal wayfinding. Do not mix a bottom tab bar with a web top nav on the same surface.</p></div>
+          <span class="count">09 / 13</span>
+        </div>
+
+        <section class="card-subsection" id="bottom-tab-bar" data-od-id="bottom-tab-bar-subsection">
+          <div class="sub-head"><h4>Bottom tab bar</h4><p>iPhone is 100px with a stacked 24px icon and Footer 11/16 label. iPad is 72px with icon and label in a row. Active uses a filled glyph, SemiBold label, and a 2px black highlight at the top of the item.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-16532" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">iPhone · Home active</div>
+            <div class="stage">
+              <nav class="bottom-tab-bar" aria-label="Member destinations" data-od-id="bottom-tab-iphone">
+                <div class="tab-items">
+                  <button class="bottom-tab" type="button" aria-current="page"><span class="highlight" aria-hidden="true"></span><img src="assets/images/c8661a01e4.svg" alt=""><span>Home</span></button>
+                  <button class="bottom-tab" type="button"><span class="highlight" aria-hidden="true"></span><img src="assets/images/cfa95e9e48.svg" alt=""><span>Messages</span></button>
+                  <button class="bottom-tab" type="button"><span class="highlight" aria-hidden="true"></span><img src="assets/images/8591112bbb.svg" alt=""><span>Activity</span></button>
+                  <button class="bottom-tab" type="button"><span class="highlight" aria-hidden="true"></span><img src="assets/images/152ff08dcf.svg" alt=""><span>Me</span></button>
+                </div>
+                <span class="home-indicator" aria-hidden="true"></span>
+              </nav>
+            </div>
+            <div class="demo-label">iPad · icon and label in a row</div>
+            <div class="stage" style="overflow-x:auto">
+              <nav class="bottom-tab-bar tablet" aria-label="Member destinations on tablet" data-od-id="bottom-tab-ipad">
+                <div class="tab-items">
+                  <button class="bottom-tab" type="button" aria-current="page"><span class="highlight" aria-hidden="true"></span><img src="assets/images/c8661a01e4.svg" alt=""><span>Home</span></button>
+                  <button class="bottom-tab" type="button"><span class="highlight" aria-hidden="true"></span><img src="assets/images/cfa95e9e48.svg" alt=""><span>Messages</span></button>
+                  <button class="bottom-tab" type="button"><span class="highlight" aria-hidden="true"></span><img src="assets/images/8591112bbb.svg" alt=""><span>Activity</span></button>
+                  <button class="bottom-tab" type="button"><span class="highlight" aria-hidden="true"></span><img src="assets/images/152ff08dcf.svg" alt=""><span>Me</span></button>
+                </div>
+                <span class="home-indicator" aria-hidden="true"></span>
+              </nav>
+            </div>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="nav-drawer" data-od-id="nav-drawer-subsection">
+          <div class="sub-head"><h4>Nav Drawer (web)</h4><p>A 491px panel with a 56px modal nav, Title 1 headline, Get Care Cards, and optional saved-provider guidance. Close sits in the header; the page behind is not a second primary destination.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-16532" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Web drawer · Get Care cards</div>
+            <div class="stage">
+              <aside class="nav-drawer" aria-label="Get care" data-od-id="nav-drawer-web">
+                <div class="nav-drawer-head">
+                  <h5>Get care</h5>
+                  <button class="icon-btn filled" type="button" aria-label="Close get care"><span class="glyph glyph-clear" aria-hidden="true"></span></button>
+                </div>
+                <div class="nav-drawer-body">
+                  <h4>How can we help?</h4>
+                  <div class="drawer-cards">
+                    <button class="drawer-care" type="button">
+                      <img class="care-icon" src="assets/images/6db1382a6a.svg" alt="">
+                      <span><strong>Start urgent care visit</strong><p>No appointment needed</p><span class="card-chip">No cost</span></span>
+                      <img class="chevron" src="assets/images/352640253f.svg" alt="">
+                    </button>
+                    <button class="drawer-care" type="button">
+                      <img class="care-icon" src="assets/images/6db1382a6a.svg" alt="">
+                      <span><strong>Book primary care visit</strong><p>Choose your provider and time</p></span>
+                      <img class="chevron" src="assets/images/352640253f.svg" alt="">
+                    </button>
+                  </div>
+                  <div class="drawer-save">
+                    <h5>Recently saved providers</h5>
+                    <p>Click <img src="assets/images/315f27bd89.svg" alt=""> to quickly find providers again later.</p>
+                  </div>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="top-nav" data-od-id="top-nav-subsection">
+          <div class="sub-head"><h4>Top Nav</h4><p>64px bar. Mobile shows the brand mark plus 24px icons; desktop 768px and up switches to Body 1 labels. Active is Included blue with a 4px brand underline. A danger-red 8px badge marks unread messages.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-16532" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Mobile web · 280–479px</div>
+            <div class="stage">
+              <nav class="top-nav-web" aria-label="Member destinations" data-od-id="top-nav-mobile">
+                <img class="brand-mark" src="assets/images/ce8e5770b8.svg" alt="Included Health">
+                <div class="nav-items">
+                  <button class="top-nav-item" type="button" aria-current="page" aria-label="Home"><img src="assets/images/6363768f79.svg" alt=""></button>
+                  <button class="top-nav-item" type="button" aria-label="Messages, unread"><img src="assets/images/1fa9f7f432.svg" alt=""><span class="badge" aria-hidden="true"></span></button>
+                  <button class="top-nav-item" type="button" aria-label="Activity"><img src="assets/images/f872dfb41a.svg" alt=""></button>
+                  <button class="top-nav-item" type="button" aria-label="Me"><img src="assets/images/17275a7df6.svg" alt=""></button>
+                </div>
+              </nav>
+            </div>
+            <div class="demo-label">Desktop web · text labels</div>
+            <div class="stage" style="overflow-x:auto">
+              <nav class="top-nav-web desktop" aria-label="Member destinations on desktop" data-od-id="top-nav-desktop">
+                <img class="brand-mark" src="assets/images/ce8e5770b8.svg" alt="Included Health">
+                <div class="nav-items">
+                  <button class="top-nav-item" type="button" aria-current="page">Home</button>
+                  <button class="top-nav-item" type="button"><span class="badge" aria-hidden="true"></span>Messages</button>
+                  <button class="top-nav-item" type="button">Activity</button>
+                  <button class="top-nav-item" type="button">Me</button>
+                </div>
+              </nav>
+            </div>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="secondary-nav" data-od-id="secondary-nav-subsection">
+          <div class="sub-head"><h4>Secondary nav</h4><p>A 64px title bar with Title 4 Bold in the center. Left action is a 22px back chevron; right action is optional Body 1 Bold in Included blue. Minimum 48px hit areas on both sides.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-16532" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Back only</div>
+            <div class="stage">
+              <header class="secondary-nav" data-od-id="secondary-nav-back">
+                <div class="nav-left"><button class="back" type="button" aria-label="Back"><img src="assets/images/2731ca5849.svg" alt=""></button></div>
+                <p class="title">Screen title</p>
+                <div class="nav-right"></div>
+              </header>
+            </div>
+            <div class="demo-label">Back and text action</div>
+            <div class="stage">
+              <header class="secondary-nav" data-od-id="secondary-nav-help">
+                <div class="nav-left"><button class="back" type="button" aria-label="Back"><img src="assets/images/2731ca5849.svg" alt=""></button></div>
+                <p class="title">Back and string button</p>
+                <div class="nav-right"><button class="text-action" type="button">Help</button></div>
+              </header>
+            </div>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="page-tab" data-od-id="page-tab-subsection">
+          <div class="sub-head"><h4>Page Tab</h4><p>48px row, Caption 12/16. Active is Bold Included blue with a 4px brand underline; default is Medium secondary text on a 1px weak divider. Equal-width tabs; use two or three, not more.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-16532" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Two tabs</div>
+            <div class="stage">
+              <div class="page-tabs" role="tablist" aria-label="Visit views" data-od-id="page-tabs-2">
+                <button class="tab" id="tab-upcoming" role="tab" aria-selected="true" aria-controls="panel-upcoming">Upcoming</button>
+                <button class="tab" id="tab-history" role="tab" aria-selected="false" aria-controls="panel-history">History</button>
+              </div>
+              <div class="tab-panel" id="panel-upcoming" role="tabpanel" aria-labelledby="tab-upcoming"><strong>Next appointment</strong><p>Virtual primary care · Friday at 10:30 AM</p></div>
+              <div class="tab-panel" id="panel-history" role="tabpanel" aria-labelledby="tab-history" hidden=""><strong>Care history</strong><p>Review completed visits and shared plans.</p></div>
+            </div>
+            <div class="demo-label">Three tabs</div>
+            <div class="stage">
+              <div class="page-tabs tabs-3" role="tablist" aria-label="Message views" data-od-id="page-tabs-3">
+                <button class="tab" id="tab-inbox" role="tab" aria-selected="true" aria-controls="panel-inbox">Inbox</button>
+                <button class="tab" id="tab-care-team" role="tab" aria-selected="false" aria-controls="panel-care-team">Care team</button>
+                <button class="tab" id="tab-archived" role="tab" aria-selected="false" aria-controls="panel-archived">Archived</button>
+              </div>
+              <div class="tab-panel" id="panel-inbox" role="tabpanel" aria-labelledby="tab-inbox"><strong>Inbox</strong><p>Your care team has replied to your question.</p></div>
+              <div class="tab-panel" id="panel-care-team" role="tabpanel" aria-labelledby="tab-care-team" hidden=""><strong>Care team</strong><p>Message your assigned clinician or advocate.</p></div>
+              <div class="tab-panel" id="panel-archived" role="tabpanel" aria-labelledby="tab-archived" hidden=""><strong>Archived</strong><p>Older threads stay here after you close them.</p></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="footer-nav" data-od-id="footer-nav-subsection">
+          <div class="sub-head"><h4>Footer</h4><p>A deep-navy tagline band over a white legal row. Links are Body 1 Medium, underlined, in brand-strong blue. Copyright is Body 1 Medium primary text, not a link.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-16532" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Tagline and legal links</div>
+            <div class="stage" style="overflow-x:auto">
+              <div class="ih-footer" data-od-id="ih-footer">
+                <div class="tagline">Designed to treat you better.<sup>TM</sup></div>
+                <div class="legal">
+                  <a href="#footer-nav">Terms of Service</a>
+                  <a href="#footer-nav">Privacy Policy</a>
+                  <a href="#footer-nav">Member Service Agreement</a>
+                  <span>© 2026 Included Health</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+  <div id="site-footer"></div>
+
+  <script src="js/components.js?v=20261201"></script>
+</body></html>

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Included Health Anatomy component library reference.">
+  <title>Avatar — Anatomy Components</title>
+  <link rel="stylesheet" href="css/components.css?v=20261201">
+</head>
+<body data-page="avatar">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <div class="shell">
+    <div id="site-sidebar"></div>
+    <script src="js/site-shell.js?v=20261201"></script>
+    <main id="main">
+      <section class="component-section" id="avatar" data-od-id="avatar-section">
+        <div class="section-head">
+          <div><h3>Avatar</h3><p>Represents a person, location, or AI entity visually, so the member can see at a glance who or what they are interacting with or viewing. Use it wherever a visual identity marker is needed to tell people, places, and AI apart.</p></div>
+          <span class="count">02 / 13</span>
+        </div>
+
+        <section class="card-subsection" id="avatar-types" data-od-id="avatar-types-subsection">
+          <div class="sub-head"><h4>Avatar</h4><p>Five types: a photo, initials when no photo is available, a location pin for clinics, the Dot mark for the AI assistant, and a person-medical glyph for a provider with no photo or initials. Sizes run from XXS (24px) to XL (160px); clinic fallback starts at XS (32px). From S (48px) up, photo, initials, and provider fallback can show the IH verified badge.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=51166-22250" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Type × size</div>
+            <div class="stage avatar-scroll">
+              <div class="avatar-matrix" data-od-id="avatar-matrix">
+                <span></span>
+                <p class="col-label">XXS (24px)</p>
+                <p class="col-label">XS (32px)</p>
+                <p class="col-label">S (48px)</p>
+                <p class="col-label">M (64px)</p>
+                <p class="col-label">L (80px)</p>
+                <p class="col-label">XL (160px)</p>
+                <p class="row-label">Photo</p>
+                <span class="avatar photo av-24" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span></span>
+                <span class="avatar photo av-32" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span></span>
+                <span class="avatar photo av-48" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-xs-border.svg" alt=""></span>
+                <span class="avatar photo av-64" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-s-border.svg" alt=""></span>
+                <span class="avatar photo av-80" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-m-border.svg" alt=""></span>
+                <span class="avatar photo av-160" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-l-border.svg" alt=""></span>
+                <p class="row-label">Initials</p>
+                <span class="avatar initials av-24" aria-hidden="true">AL</span>
+                <span class="avatar initials av-32" aria-hidden="true">AL</span>
+                <span class="avatar initials av-48" aria-hidden="true">AL<img class="avatar-badge" src="assets/images/badges/ih-xs-border.svg" alt=""></span>
+                <span class="avatar initials av-64" aria-hidden="true">AL<img class="avatar-badge" src="assets/images/badges/ih-s-border.svg" alt=""></span>
+                <span class="avatar initials av-80" aria-hidden="true">AL<img class="avatar-badge" src="assets/images/badges/ih-m-border.svg" alt=""></span>
+                <span class="avatar initials av-160" aria-hidden="true">AL<img class="avatar-badge" src="assets/images/badges/ih-l-border.svg" alt=""></span>
+                <p class="row-label">Clinic fallback</p>
+                <span class="matrix-empty" aria-hidden="true">—</span>
+                <span class="avatar fallback av-32" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d7c7b23444.svg" alt=""></span></span>
+                <span class="avatar fallback av-48" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d7c7b23444.svg" alt=""></span></span>
+                <span class="avatar fallback av-64" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d7c7b23444.svg" alt=""></span></span>
+                <span class="avatar fallback av-80" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d7c7b23444.svg" alt=""></span></span>
+                <span class="avatar fallback av-160" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d7c7b23444.svg" alt=""></span></span>
+                <p class="row-label">Dot</p>
+                <span class="avatar fallback av-24" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d34dd6b36f.svg" alt=""></span></span>
+                <span class="avatar fallback av-32" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d34dd6b36f.svg" alt=""></span></span>
+                <span class="avatar fallback av-48" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d34dd6b36f.svg" alt=""></span></span>
+                <span class="avatar fallback av-64" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d34dd6b36f.svg" alt=""></span></span>
+                <span class="avatar fallback av-80" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d34dd6b36f.svg" alt=""></span></span>
+                <span class="avatar fallback av-160" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d34dd6b36f.svg" alt=""></span></span>
+                <p class="row-label">Provider fallback</p>
+                <span class="avatar fallback av-24" aria-hidden="true"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span></span>
+                <span class="avatar fallback av-32" aria-hidden="true"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span></span>
+                <span class="avatar fallback av-48" aria-hidden="true"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-xs-border.svg" alt=""></span>
+                <span class="avatar fallback av-64" aria-hidden="true"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-s-border.svg" alt=""></span>
+                <span class="avatar fallback av-80" aria-hidden="true"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-m-border.svg" alt=""></span>
+                <span class="avatar fallback av-160" aria-hidden="true"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-l-border.svg" alt=""></span>
+              </div>
+            </div>
+          </div>
+          <div class="demo" style="margin-top: var(--s4)">
+            <div class="demo-label">Badge</div>
+            <div class="stage">
+              <div class="variant-stack" data-od-id="avatar-badge-toggle">
+                <div class="variant"><p class="variant-label">showBadge=True</p><div class="badge-row"><span class="avatar photo av-48" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-xs-border.svg" alt=""></span><span class="avatar initials av-48" aria-hidden="true">AL<img class="avatar-badge" src="assets/images/badges/ih-xs-border.svg" alt=""></span><span class="avatar fallback av-48" aria-hidden="true"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-xs-border.svg" alt=""></span></div></div>
+                <div class="variant"><p class="variant-label">showBadge=False</p><div class="badge-row"><span class="avatar photo av-48" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span></span><span class="avatar initials av-48" aria-hidden="true">AL</span><span class="avatar fallback av-48" aria-hidden="true"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span></span></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="guide" data-od-id="avatar-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Provider and member photos on profile and detail pages, cards (saved provider, care team), and care team members in messaging</li><li>Initials when no photo is available: two uppercase letters, first and last initial; one letter only if one name exists; with two last names, use the first letter of the first last name</li><li>Clinics and location cards, with the location pin until clinic images are available</li><li>Dot, the AI assistant, with the Dot mark only</li><li>The IH badge to mark an Included Health or DOD provider (toggle with showBadge)</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>Decorative imagery, or icons that don't represent a specific entity</li><li>A general-purpose image container</li><li>A placeholder photo or illustration in production</li><li>A tap target of its own; tapping is owned by the parent, such as a profile card or care team list item, and the avatar is part of that target</li><li>A photo or initials standing in for Dot</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Photo</dt><dd><p>Provide alt text only when the person's name is not in adjacent text. If the name appears next to the avatar, mark the photo as decorative (aria-hidden).</p></dd>
+              <dt>Initials</dt><dd><p>Mark as decorative (aria-hidden). Initials are a visual fallback, not a label, so the person's name must be in adjacent text or the parent component's label.</p></dd>
+              <dt>Location pin</dt><dd><p>Mark as decorative. The clinic or location name should be in adjacent text.</p></dd>
+              <dt>Dot</dt><dd><p>Mark as decorative when a "Dot" label is adjacent. Used standalone, give it the alt text "Dot".</p></dd>
+              <dt>IH/DOD badge</dt><dd><p>Announce what the badge means, for example "Included Health provider".</p></dd>
+            </dl></section>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="dot-mark" data-od-id="dot-mark-subsection">
+          <div class="sub-head"><h4>Dot</h4><p>The Dot mark on its own, at 24px, with no avatar container. Use it inline where Dot, the AI assistant, is named or speaking; use the Dot avatar type when it needs the circular container.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=31097-12251" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Default (24px)</div>
+            <div class="stage">
+              <div class="badge-row" data-od-id="dot-mark-demo"><img class="dot-mark" src="assets/images/dot-mark.svg" alt="Dot"></div>
+            </div>
+          </div>
+          <div class="guide" data-od-id="dot-mark-guidance">
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Marking Dot, the AI assistant, beside its name or message</li><li>Places too small or inline for the Dot avatar</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>A person, provider, or location (use Avatar)</li><li>Decoration or a loading indicator</li><li>Recoloring, resizing beyond 24px, or rearranging the dots</li></ul></section>
+            <section class="guide-card wide"><h5>Accessibility</h5><dl>
+              <dt>Dot mark</dt><dd><p>Mark as decorative when a "Dot" label is adjacent. Used standalone, give it the alt text "Dot".</p></dd>
+            </dl></section>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+  <div id="site-footer"></div>
+
+  <script src="js/components.js?v=20261201"></script>
+</body></html>

@@ -17,7 +17,7 @@ Node ids in parentheses are Figma node ids. "(screenshot only)" = read visually,
 | Cards | Present | Large – Action Center card, card base, states, inner buttons |
 | Chips | **Missing** | Large – new section (Static, Interactive, Appointment, Row) |
 | Data viz | **Missing** | Medium – Accumulator, Cost estimator |
-| Inputs & forms 🟡 | Present | Large – border token, states on every field, dropdown menu, calendar |
+| Inputs & forms | ✅ Done 2026-12-01 | All 15 components with full state grids, new Dropdown menu, validation methods, Figma guidance (Search Field, Star rating, Payment have none in Figma yet) |
 | Lists | Present | Large – list group, states, timeline colors, promo bullets |
 | Loading & progress | **Missing** | Small – spinner, waiting dots, progress bar |
 | Logos IH / DOD | Present | Small – wrong DOD asset |

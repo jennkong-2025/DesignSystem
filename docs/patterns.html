@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Included Health Anatomy component library reference.">
+  <title>Patterns — Anatomy Components</title>
+  <link rel="stylesheet" href="css/components.css?v=20261201">
+</head>
+<body data-page="patterns">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <div class="shell">
+    <div id="site-sidebar"></div>
+    <script src="js/site-shell.js?v=20261201"></script>
+    <main id="main">
+      <section class="component-section" id="patterns" data-od-id="patterns-section">
+        <div class="section-head">
+          <div><h3>Patterns</h3><p>Progressively reveal supporting detail and reserve modals for focused, interruptive decisions.</p></div>
+          <span class="count">12 / 13</span>
+        </div>
+        <div class="demo">
+          <div class="demo-label">Accordion and modal</div>
+          <div class="stage">
+            <details open=""><summary>When should I use an inline banner?</summary><p>Use one for contextual information that belongs to the current task and should remain visible while the member acts.</p></details>
+            <details><summary>When should I use a toast?</summary><p>Use a toast to confirm a completed action. Keep it brief and do not place critical recovery steps inside it.</p></details>
+            <div class="row" style="margin-top:32px">
+              <button class="btn" id="open-modal" type="button" data-od-id="open-modal-button">Open modal</button>
+              <button class="btn secondary" id="show-toast" type="button">Show toast</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <div id="site-footer"></div>
+  <div class="toast" id="toast" role="status" hidden="">
+    <div class="banner toast-banner success"><div class="banner-content"><div class="banner-left"><img class="banner-icon" src="assets/images/banner-icon-success.svg" alt=""><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>Your toast is ready</strong></p></div></div></div><button class="dismiss" id="close-toast" type="button" aria-label="Dismiss notification"></button></div></div>
+  <dialog id="component-modal" aria-labelledby="modal-title">
+    <div class="modal-body">
+      <h3 id="modal-title">Confirm your preference</h3>
+      <p>Your care team will use this preference when sharing appointment updates.</p>
+      <div class="row">
+        <button class="btn small secondary" id="close-modal" type="button">Cancel</button>
+        <button class="btn small" id="confirm-modal" type="button">Confirm</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/components.js?v=20261201"></script>
+</body></html>

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Included Health Anatomy component library reference.">
+  <title>Cards — Anatomy Components</title>
+  <link rel="stylesheet" href="css/components.css?v=20261201">
+</head>
+<body data-page="cards">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <div class="shell">
+    <div id="site-sidebar"></div>
+    <script src="js/site-shell.js?v=20261201"></script>
+    <main id="main">
+      <section class="component-section" id="cards" data-od-id="cards-section">
+        <div class="section-head">
+          <div><h3>Cards</h3><p>Purpose-built containers for entering care, tracking requests, comparing services and providers, and confirming appointments.</p></div>
+          <span class="count">07 / 13</span>
+        </div>
+
+        <section class="card-subsection" id="get-care-card" data-od-id="get-care-card-subsection">
+          <div class="sub-head"><h4>Get Care Card</h4><p>Use grid tiles for compact discovery and list cards when a description or larger tap surface helps members choose.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-59986" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Grid and list layouts</div>
+            <div class="stage">
+              <div class="get-care-showcase">
+                <article class="figma-card get-care-card" data-od-id="get-care-card-grid">
+                  <div class="get-care-card-header"><img class="card-icon" src="assets/images/6db1382a6a.svg" alt=""><span class="card-chip">No cost</span></div>
+                  <div class="get-care-card-copy"><h5 class="card-title">Start urgent care visit</h5></div>
+                </article>
+                <article class="figma-card get-care-card list-layout" data-od-id="get-care-card-list">
+                  <img class="card-icon" src="assets/images/6db1382a6a.svg" alt="">
+                  <div><h5 class="card-title">Book primary care visit</h5><p class="card-copy">Choose your provider and time</p></div>
+                  <span class="arrow" aria-hidden="true">→</span>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="status-card" data-od-id="status-card-subsection">
+          <div class="sub-head"><h4>Status Card</h4><p>Summarizes an active advocacy or care request with status, timing, contextual guidance, and an optional recovery action.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-59986" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Request with status, callout, and action</div>
+            <div class="stage">
+              <article class="figma-card status-card" data-od-id="status-card-example">
+                <div class="status-card-head">
+                  <span class="status-card-icon"><img src="assets/images/a9179005b3.svg" alt=""></span>
+                  <h5 class="card-title">Bill review request</h5>
+                </div>
+                <p class="card-copy">We’re checking the charges and your plan details.</p>
+                <hr class="card-divider">
+                <div class="status-table">
+                  <span class="status-label">STATUS</span><span class="status-value brand"><img src="assets/images/b7a56ed85f.svg" alt="">In progress</span>
+                  <span class="status-label">ETA</span><span class="status-value">Less than 10 mins</span>
+                </div>
+                <div class="card-callout">We’ll let you know if we need anything else.</div>
+                <button class="btn small secondary card-text-action" type="button">Cancel</button>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="service-card" data-od-id="service-card-subsection">
+          <div class="sub-head"><h4>Service Card</h4><p>Presents a care option with its recommendation, expected timing, price, short description, and one clear selection action.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-59986" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Recommended service option</div>
+            <div class="stage">
+              <article class="figma-card service-card" data-od-id="service-card-example">
+                <div class="service-card-top"><img class="card-icon" src="assets/images/3deb08233c.svg" alt=""><span class="card-chip brand">Recommended</span></div>
+                <div class="service-card-copy">
+                  <div><h5 class="card-title">Primary care visit</h5><p class="service-meta">Next visit <strong>Today</strong> · $0</p></div>
+                  <p class="card-copy">Meet with a primary care provider online for everyday health needs and ongoing support.</p>
+                </div>
+                <button class="card-full-action" type="button">Choose this service</button>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="preview-card" data-od-id="preview-card-subsection">
+          <div class="sub-head"><h4>Preview Card</h4><p>Gives members enough provider, location, network, and availability context to make a confident next-step decision.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-59986" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">External provider preview</div>
+            <div class="stage">
+              <article class="figma-card provider-card" data-od-id="preview-card-external-provider">
+                <div class="provider-head">
+                  <img class="provider-avatar" src="assets/images/4bbd80505c.png" alt="Dr. Julianna Smith">
+                  <div><h5 class="card-title">Dr. Julianna Smith, MD</h5><p class="provider-specialty">Internal Medicine</p></div>
+                  <button class="save-provider" type="button" aria-label="Save Dr. Julianna Smith"><img src="assets/images/315f27bd89.svg" alt=""></button>
+                </div>
+                <p class="card-copy">Has strong back and spine expertise, prioritizes safe and non-invasive care, and stays engaged in long-term recovery.</p>
+                <hr class="card-divider">
+                <div class="location-row">
+                  <p><strong>Golden State Research Institute</strong><br>123 Street St<br>City Name, ST 11111</p>
+                  <span class="distance">17 mi</span>
+                </div>
+                <div class="offering-row"><span class="card-chip"><img src="assets/images/a1957d789d.svg" alt="">In network</span><span class="card-chip"><img src="assets/images/7720445710.svg" alt="">Offers telehealth</span></div>
+                <div class="provider-actions">
+                  <button class="btn small" type="button">Schedule appointment</button>
+                  <button class="btn small secondary" type="button">View full profile</button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="card-subsection" id="confirmation-card" data-od-id="confirmation-card-subsection">
+          <div class="sub-head"><h4>Confirmation Card</h4><p>Confirms who, when, cost, and required next steps after booking without forcing the member to reconstruct the visit details.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-59986" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
+          <div class="demo">
+            <div class="demo-label">Virtual primary care appointment</div>
+            <div class="stage">
+              <article class="figma-card confirmation-card" data-od-id="confirmation-card-vpc">
+                <div class="confirmation-profile">
+                  <img class="provider-avatar" src="assets/images/4bbd80505c.png" alt="Dr. Avery Bennett">
+                  <div><h5 class="card-title">Dr. Avery Bennett</h5><p class="provider-specialty">Internal Medicine</p></div>
+                </div>
+                <hr class="card-divider">
+                <div class="confirmation-main">
+                  <div><p class="appointment-time">Fri, Feb 18th · 6:00 PM PDT</p><p class="card-copy">You’ll be notified via text and email when it’s time for your visit.</p></div>
+                  <div class="card-callout">Arriving later than 5 min or missing an appointment may result in a <strong>[$00.00] fee</strong>.</div>
+                </div>
+                <hr class="card-divider">
+                <dl class="detail-list">
+                  <div><dt>For</dt><dd>Riley Jones</dd></div>
+                  <div><dt>Duration</dt><dd>15 min</dd></div>
+                  <div><dt>Est. Cost</dt><dd>$0</dd></div>
+                </dl>
+                <div class="provider-actions">
+                  <button class="btn small" type="button">Complete intake</button>
+                  <button class="btn small secondary" type="button">Manage appointment</button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+  <div id="site-footer"></div>
+
+  <script src="js/components.js?v=20261201"></script>
+</body></html>
