@@ -326,8 +326,19 @@
       cbChildren.forEach(b => b.addEventListener("change", syncAll));
       syncAll();
     }
-    document.querySelectorAll("[data-clear]").forEach(btn => {
-      btn.addEventListener("click", () => { const input = document.getElementById(btn.dataset.clear); input.value = ""; input.focus(); });
+    // Clear button (close-circle): clears the field's text and hides itself; it returns once there is text again.
+    // Disabled and read-only fields can't be changed, so their clear buttons do nothing.
+    document.querySelectorAll(".control-row .clear-btn").forEach(btn => {
+      const input = btn.dataset.clear ? document.getElementById(btn.dataset.clear) : btn.closest(".control-row").querySelector("input");
+      if (!input) return;
+      btn.addEventListener("click", () => {
+        if (input.disabled || input.readOnly) return;
+        input.value = "";
+        btn.hidden = true;
+        input.focus();
+        input.dispatchEvent(new Event("input", { bubbles: true }));
+      });
+      input.addEventListener("input", () => { if (!input.disabled && !input.readOnly) btn.hidden = !input.value; });
     });
 
     const modal = document.querySelector("#component-modal");
