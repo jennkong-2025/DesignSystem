@@ -155,26 +155,67 @@
       syncCount();
     }
 
+    // Arrow keys, Home and End move between items in a list of buttons.
+    function arrowNav(items, event) {
+      const i = items.indexOf(document.activeElement);
+      let next = -1;
+      if (event.key === "ArrowDown") next = (i + 1) % items.length;
+      if (event.key === "ArrowUp") next = (i - 1 + items.length) % items.length;
+      if (event.key === "Home") next = 0;
+      if (event.key === "End") next = items.length - 1;
+      if (next < 0) return false;
+      event.preventDefault();
+      items[next].focus();
+      return true;
+    }
+
+    // Dropdown — Figma a11y: focus moves to the first option on open and back to the field on close.
     document.querySelectorAll(".dropdown").forEach(dropdown => {
       const trigger = dropdown.querySelector(".dropdown-trigger");
       const menu = dropdown.querySelector(".dropdown-menu");
       if (!trigger || !menu) return;
-      const close = () => { trigger.setAttribute("aria-expanded", "false"); menu.hidden = true; };
-      trigger.addEventListener("click", () => {
-        const open = trigger.getAttribute("aria-expanded") !== "true";
-        trigger.setAttribute("aria-expanded", String(open));
-        menu.hidden = !open;
+      const options = [...menu.querySelectorAll('[role="option"]')];
+      const isOpen = () => trigger.getAttribute("aria-expanded") === "true";
+      const close = refocus => {
+        if (!isOpen()) return;
+        trigger.setAttribute("aria-expanded", "false");
+        menu.hidden = true;
+        if (refocus) trigger.focus();
+      };
+      const open = () => {
+        trigger.setAttribute("aria-expanded", "true");
+        menu.hidden = false;
+        (options.find(o => o.getAttribute("aria-selected") === "true") || options[0]).focus();
+      };
+      trigger.addEventListener("click", () => (isOpen() ? close(true) : open()));
+      trigger.addEventListener("keydown", event => {
+        if (event.key === "ArrowDown" || event.key === "ArrowUp") { event.preventDefault(); open(); }
       });
-      menu.querySelectorAll('[role="option"]').forEach(option => {
+      options.forEach(option => {
         option.addEventListener("click", () => {
           const label = trigger.querySelector("span");
           const name = option.querySelector("strong");
           if (label) label.textContent = (name || option).textContent;
-          menu.querySelectorAll('[role="option"]').forEach(item => item.setAttribute("aria-selected", String(item === option)));
-          close();
+          options.forEach(item => item.setAttribute("aria-selected", String(item === option)));
+          close(true);
         });
       });
-      document.addEventListener("click", event => { if (!dropdown.contains(event.target)) close(); });
+      menu.addEventListener("keydown", event => {
+        if (event.key === "Escape") { event.preventDefault(); close(true); return; }
+        if (event.key === "Tab") { close(false); return; }
+        arrowNav(options, event);
+      });
+      document.addEventListener("click", event => { if (!dropdown.contains(event.target)) close(false); });
+    });
+
+    // Dropdown menu examples: arrow keys move between items; filter options toggle (multi-select).
+    document.querySelectorAll(".dd-variants .dd-menu").forEach(menu => {
+      const items = [...menu.querySelectorAll(".dd-option, .dd-action")];
+      if (!items.length) return;
+      menu.addEventListener("keydown", event => arrowNav(items, event));
+      menu.querySelectorAll(".dd-option").forEach(option => {
+        option.addEventListener("click", () => option.setAttribute("aria-selected", String(option.getAttribute("aria-selected") !== "true")));
+      });
     });
 
     const calGrid = document.querySelector("#cal-grid");
@@ -208,6 +249,19 @@
         });
         calGrid.appendChild(button);
       }
+    }
+    if (calGrid) {
+      calGrid.addEventListener("keydown", event => {
+        const days = [...calGrid.querySelectorAll(".cal-day")];
+        const i = days.indexOf(document.activeElement);
+        if (i < 0) return;
+        const step = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -7, ArrowDown: 7 }[event.key];
+        if (!step) return;
+        event.preventDefault();
+        let j = i + step;
+        while (days[j] && days[j].disabled) j += step > 0 ? 1 : -1; // skip unavailable days
+        if (days[j]) days[j].focus();
+      });
     }
 
     document.querySelectorAll(".time-slots").forEach(group => {
@@ -301,6 +355,55 @@
       toast.hidden = false;
       toastTimer = setTimeout(() => toast.hidden = true, 3000); // Figma: auto-dismiss after 3 seconds when appropriate
     }
+
+    // "Try it": every component with a Try it demo gets a button at the right end of its source links.
+    // The demo moves into a modal while it's open (so its behavior stays wired up) and moves back on close.
+    // Toast is the exception: its button pops the real toast instead of opening the modal.
+    const tryModal = document.createElement("dialog");
+    tryModal.className = "try-modal";
+    tryModal.setAttribute("aria-labelledby", "try-modal-title");
+    tryModal.innerHTML = '<div class="try-modal-head"><h3 id="try-modal-title"></h3>' +
+      '<button class="dismiss try-modal-close" type="button" aria-label="Close"></button></div><div class="try-modal-body"></div>';
+    document.body.appendChild(tryModal);
+    const tryBody = tryModal.querySelector(".try-modal-body");
+    let tryReturn = null;
+    tryModal.querySelector(".try-modal-close").addEventListener("click", () => tryModal.close());
+    tryModal.addEventListener("click", event => { if (event.target === tryModal) tryModal.close(); });
+    tryModal.addEventListener("close", () => {
+      if (tryReturn) { tryReturn.home.appendChild(tryReturn.stage); tryReturn = null; }
+    });
+
+    document.querySelectorAll(".card-subsection").forEach(sub => {
+      const demo = [...sub.querySelectorAll(":scope > .demo")].find(d => {
+        const label = d.querySelector(".demo-label");
+        return label && label.textContent.trim().toLowerCase() === "try it";
+      });
+      const links = sub.querySelector(".sub-head .source-links");
+      if (!demo || !links) return;
+      const title = sub.querySelector(".sub-head h4").firstChild.textContent.trim();
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "btn small try-it-btn";
+      button.textContent = "Try it";
+      demo.hidden = true;
+      if (sub.id === "toasts") {
+        button.setAttribute("aria-label", "Try it: show a toast");
+        button.addEventListener("click", showToast);
+      } else {
+        button.setAttribute("aria-haspopup", "dialog");
+        button.setAttribute("aria-label", "Try " + title);
+        const stage = demo.querySelector(".stage");
+        button.addEventListener("click", () => {
+          tryModal.querySelector("h3").textContent = title;
+          tryReturn = { stage, home: demo };
+          tryBody.appendChild(stage);
+          tryModal.showModal();
+          const first = stage.querySelector("input:not([type=hidden]), button, [tabindex]:not([tabindex='-1'])");
+          if (first) first.focus();
+        });
+      }
+      links.appendChild(button);
+    });
 
     const sections = [...document.querySelectorAll("main section[id]")];
     const sideLinks = [...document.querySelectorAll(".side-nav a.sub")];
