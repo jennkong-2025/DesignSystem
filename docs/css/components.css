@@ -552,7 +552,7 @@
     .category-card:hover h3 { color: var(--brand-blue); }
     .category-card:focus-visible { outline: 2px solid var(--brand-blue); outline-offset: 2px; }
     /* Home page component search */
-    .component-search { display: grid; gap: var(--s2); max-width: 720px; margin: 0 0 var(--s10); }
+    .component-search { display: grid; gap: var(--s2); margin: 0 0 var(--s10); }
     .component-search .search-label { font-size: var(--title-4-size); line-height: var(--title-4-line); font-weight: var(--weight-bold); color: var(--ink); }
     .component-search .search-help { margin: 0 0 var(--s2); color: var(--body); font-size: var(--body-2-size); line-height: var(--body-2-line); }
     .component-search .field { width: 100%; }
