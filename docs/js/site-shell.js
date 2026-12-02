@@ -15,10 +15,11 @@
     { id: "buttons", file: "buttons.html", title: "Buttons", subs: [["button", "Button"], ["button-groups", "Button group"], ["button-stack", "Button stack"], ["icon-buttons", "Icon button"], ["text-links", "Text link"], ["menu-button", "Menu button"], ["segmented-control", "Segmented control"]] },
     { id: "feedback", file: "banners.html", title: "Banners", subs: [["page-banners", "Page banner"], ["inline-banners", "Inline banner"], ["toasts", "Toast"], ["banner-guidance", "Which banner to use"]] },
     { id: "forms", file: "forms.html", title: "Inputs & forms", subs: [["form-info", "Form info"], ["text-field", "Text field"], ["text-area", "Text Area"], ["dropdown", "Dropdown"], ["dropdown-menu", "Dropdown menu"], ["search-field", "Search Field"], ["date-input", "Date Input"], ["calendar", "Calendar"], ["phone-input", "Phone Input"], ["radio-button", "Radio Button"], ["checkbox", "Checkbox"], ["slider", "Slider"], ["star-rating", "Star rating"], ["sms-verification", "SMS Verification"], ["payment", "Payment"]] },
-    { id: "cards", file: "cards.html", title: "Cards", subs: [["get-care-card", "Get Care Card"], ["status-card", "Status Card"], ["service-card", "Service Card"], ["preview-card", "Preview Card"], ["confirmation-card", "Confirmation Card"]] },
-    { id: "lists", file: "lists.html", title: "Lists", subs: [["list-items", "List items"], ["accordions", "Accordion"], ["timelines", "Timeline"], ["promo-bullets", "Promo bullets"], ["detail-lists", "Detail List"]] },
-    { id: "navigation", file: "navigation.html", title: "Navigation", subs: [["bottom-tab-bar", "Bottom tab bar"], ["nav-drawer", "Nav Drawer (web)"], ["top-nav", "Top Nav"], ["secondary-nav", "Secondary nav"], ["page-tab", "Page Tab"], ["footer-nav", "Footer"]] },
-    { id: "messaging", file: "messaging.html", title: "Messaging", subs: [["timestamp", "Timestamp"], ["system-message", "System Message"], ["chat-input", "Chat input"], ["jump-to-latest", "Jump to Latest"], ["response", "Response"], ["attachments", "Attachments"], ["quick-reply", "Quick Reply"], ["multi-select-reply", "Multi-select Reply"], ["disclaimer", "Disclaimer"]] },
+    { id: "cards", file: "cards.html", title: "Cards", subs: [["card-base", "Card Base"], ["get-care-card", "Get Care Card"], ["action-center-card", "Action Center Card"], ["status-card", "Status Card"], ["service-card", "Service Card"], ["preview-card", "Preview Card"], ["confirmation-card", "Confirmation Card"]] },
+    { id: "chips", file: "chips.html", title: "Chips", subs: [["chip-static", "Chip Static"], ["chip-interactive", "Chip Interactive"], ["chip-appointment", "Chip Appointment"], ["chip-static-row", "Chip Static Row"]] },
+    { id: "lists", file: "lists.html", title: "Lists", subs: [["list-items", "List item"], ["list-group", "List Group"], ["accordions", "Accordion"], ["timelines", "Timeline"], ["promo-bullets", "Promo bullets"], ["detail-lists", "Detail List"]] },
+    { id: "navigation", file: "navigation.html", title: "Navigation", subs: [["bottom-tab-bar", "Bottom tab bar"], ["nav-drawer", "Nav Drawer (web)"], ["top-nav", "Top Nav"], ["secondary-nav", "Secondary nav"], ["modal-nav", "Modal Nav"], ["profile-header", "Profile Header"], ["page-tab", "Page Tab"], ["footer-nav", "Footer"]] },
+    { id: "messaging", file: "messaging.html", title: "Messaging", subs: [["timestamp", "Timestamp"], ["system-message", "System Message"], ["chat-input", "Chat input"], ["jump-to-latest", "Jump to Latest"], ["response", "Response"], ["attachments", "Attachments"], ["follow-up-prompts", "Follow-up prompts"], ["quick-reply", "Quick Reply"], ["multi-select-reply", "Multi-select Reply"], ["disclaimer", "Disclaimer"]] },
     { id: "logos", file: "logos.html", title: "Logos", subs: [["brand-logo", "Brand logo"], ["brand-logo-mark", "Brand logo mark"], ["logo-example-usage", "Logo example usage"]] },
     { id: "patterns", file: "patterns.html", title: "Patterns", subs: [] },
     { id: "tokens", file: "tokens.html", title: "Tokens", subs: [["color-primitives", "Primitives"], ["color-semantic", "Semantic"]] }
@@ -61,8 +62,11 @@
       "</div></header>";
   }
 
+  // Pages reached from the header instead of the sidebar.
+  var HEADER_ONLY = { logos: true, patterns: true, tokens: true };
+
   function sidebar() {
-    var groups = PAGES.map(function (p) {
+    var groups = PAGES.filter(function (p) { return !HEADER_ONLY[p.id]; }).map(function (p) {
       var here = p.id === current;
       var base = here ? "" : p.file;
       var row = '<div class="nav-group-row"><a href="' + p.file + '"' + (here ? ' aria-current="page"' : "") + ">" + esc(p.title) + "</a>";

@@ -14,16 +14,16 @@ Node ids in parentheses are Figma node ids. "(screenshot only)" = read visually,
 | Badges | ✅ Done 2026-11-30 | Full Badge Verified set (IH/Custom/DOD × 6 sizes × border), Notification variants, Figma guidance |
 | Banners | ✅ Done 2026-11-30 | Page banner (3 platforms), Inline banner, new Toast, Which-banner table, Figma guidance |
 | Buttons | ✅ Done 2026-11-30 | All 7 components (adds Button stack, Menu button), full state grids, Figma guidance |
-| Cards | Present | Large – Action Center card, card base, states, inner buttons |
-| Chips | **Missing** | Large – new section (Static, Interactive, Appointment, Row) |
+| Cards | ✅ Done 2026-12-01 | Card Base + Action Center Card added; Get Care states, Status (WIP), Service, Preview, Confirmation matched; Figma guidance |
+| Chips | ✅ Done 2026-12-01 | New page: Chip Static, Chip Interactive, Chip Appointment, Chip Static Row; Cards tags now use Chip markup |
 | Data viz | **Missing** | Medium – Accumulator, Cost estimator |
 | Inputs & forms | ✅ Done 2026-12-01 | All 15 components with full state grids, new Dropdown menu, validation methods, Figma guidance (Search Field, Star rating, Payment have none in Figma yet) |
-| Lists | Present | Large – list group, states, timeline colors, promo bullets |
+| Lists | ✅ Done 2026-12-01 | List item types/states, new List Group, Accordion, Timeline, Promo bullets, Detail List; Figma guidance |
 | Loading & progress | **Missing** | Small – spinner, waiting dots, progress bar |
 | Logos IH / DOD | Present | Small – wrong DOD asset |
-| Messaging | Present | Medium – chat input sizes, ~9 missing parts |
+| Messaging | ✅ Done 2026-12-01 | Timestamp recency, Chat Input states, member Sending/Sent, new Follow-up prompts; Figma guidance |
 | Modules | **Missing** | Large – Map pin, Insurance card, Contact us, Coverage, Education tile |
-| Navigation | Present | Medium – Modal nav, profile header, top nav native, states |
+| Navigation | ✅ Done 2026-12-01 | Figma fixes + Top Nav Native, Title Bar Buttons, new Modal Nav and Profile Header; Figma guidance |
 | Pagination & carousels 🟡 | **Missing** | Medium – Carousel, Dot indicators (rest is WIP) |
 | Sheet, modals, drawers 🟡 | Modal + drawer only | Large – Bottom sheet, Sheet, modal fixes |
 
