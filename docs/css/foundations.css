@@ -177,7 +177,6 @@
       --radius-callout: 16px;
       --radius-card: 28px;
       --radius-pill: 999px;
-      --page: 1240px;
     }
 
     * { box-sizing: border-box; }
@@ -218,9 +217,12 @@
       background: var(--color-docs);
     }
     .header-inner {
-      width: min(var(--page), calc(100% - 48px));
-      min-height: 72px;
+      box-sizing: border-box;
+      width: 100%;
+      max-width: var(--grid-max);
       margin: 0 auto;
+      padding-inline: var(--grid-margin);
+      min-height: 72px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -281,9 +283,12 @@
     }
     .mobile-panel[data-open="true"] { display: block; }
     .mobile-panel nav {
-      width: min(var(--page), calc(100% - 32px));
+      box-sizing: border-box;
+      width: 100%;
+      max-width: var(--grid-max);
       margin: 0 auto;
-      padding: var(--space-md) 0 var(--space-lg);
+      padding-inline: var(--grid-margin);
+      padding-block: var(--space-md) var(--space-lg);
       display: grid;
     }
     .mobile-panel a {
@@ -302,7 +307,7 @@
     }
     .cover-copy {
       min-width: 0;
-      padding: clamp(64px, 9vw, 128px) max(48px, calc((100vw - var(--page)) / 2));
+      padding: clamp(64px, 9vw, 128px) var(--grid-inset);
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -346,8 +351,11 @@
       background: var(--color-canvas);
     }
     .section-nav-inner {
-      width: min(var(--page), calc(100% - 48px));
+      box-sizing: border-box;
+      width: 100%;
+      max-width: var(--grid-max);
       margin: 0 auto;
+      padding-inline: var(--grid-margin);
       display: flex;
       gap: var(--space-xs);
       overflow-x: auto;
@@ -366,19 +374,22 @@
     }
     .section-nav a:hover, .section-nav a.active { border-color: var(--color-brand); color: var(--color-brand); }
 
-    .container { width: min(var(--page), calc(100% - 48px)); margin: 0 auto; }
+    .container { box-sizing: border-box; width: 100%; max-width: var(--grid-max); margin: 0 auto; padding-inline: var(--grid-margin); }
     .docs-section { padding: clamp(72px, 9vw, 120px) 0; border-bottom: 1px solid var(--color-border); }
-    .section-intro {
-      display: grid;
-      grid-template-columns: minmax(200px, .65fr) minmax(0, 1.35fr);
-      gap: var(--space-2xl);
-      margin-bottom: var(--space-3xl);
-    }
+    /* Sections sit on the Anatomy 12-column grid (css/grid.css). Each grid below sets how many columns its items span;
+       spans step down with the breakpoints at the end of this file. */
+    .section-intro, .principles-grid, .token-grid, .spacing-scale, .writing-layout, .logo-matrix { display: grid; grid-template-columns: repeat(var(--grid-cols), minmax(0, 1fr)); gap: var(--grid-gutter); }
+    .section-intro { margin-bottom: var(--space-3xl); }
+    .section-intro > :first-child { grid-column: span 4; }
+    .section-intro > :last-child { grid-column: span 8; }
+    .principles-grid > *, .spacing-scale > * { grid-column: span 3; }
+    .token-grid > *, .logo-matrix > * { grid-column: span 4; }
+    .writing-layout > :first-child { grid-column: span 5; }
+    .writing-layout > :last-child { grid-column: span 7; }
     h2 { font-size: clamp(40px, 5vw, 64px); line-height: 1.05; }
     h3 { font-size: 24px; line-height: 1.3; }
     .intro-copy { margin: 4px 0 0; color: var(--color-body); font-size: 20px; line-height: 1.6; }
 
-    .principles-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-md); }
     .principle-card {
       min-width: 0;
       min-height: 280px;
@@ -402,7 +413,6 @@
     }
     .principle-card p { margin: var(--space-sm) 0 0; color: var(--color-body); }
 
-    .token-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-md); }
     .scale-block { margin-top: var(--space-xl); }
     .scale-block h3 { margin: 0 0 var(--space-md); font-size: 20px; line-height: 32px; }
     .scale-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: var(--space-sm); }
@@ -509,11 +519,6 @@
     .t-caption { --fs: 12px; --lh: 1.3333; }
     .t-footer { --fs: 11px; --lh: 1.4545; }
 
-    .spacing-scale {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: var(--space-md);
-    }
     .space-token {
       min-height: 132px;
       padding: var(--space-lg);
@@ -532,7 +537,6 @@
     .space-64 { width: 64px; }
     .space-token code { font: 12px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; }
 
-    .writing-layout { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: var(--space-3xl); }
     .statement {
       padding: clamp(32px, 5vw, 64px);
       border-radius: var(--radius-card);
@@ -583,8 +587,11 @@
 
     .site-footer { padding: var(--space-2xl) 0 var(--space-3xl); }
     .footer-inner {
-      width: min(var(--page), calc(100% - 48px));
+      box-sizing: border-box;
+      width: 100%;
+      max-width: var(--grid-max);
       margin: 0 auto;
+      padding-inline: var(--grid-margin);
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -594,11 +601,6 @@
     }
     .footer-inner img { width: 140px; }
 
-    .logo-matrix {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: var(--space-lg);
-    }
     .logo-tile { margin: 0; min-width: 0; display: grid; gap: var(--space-sm); }
     .logo-tile figcaption { font-size: 13px; font-weight: 500; line-height: 1.4; }
     .logo-tile figcaption code {
@@ -638,20 +640,25 @@
     .logo-usage-card .mark-hug { height: 56px; }
     .logo-usage-card .lockup { height: 72px; }
 
-    @media (max-width: 1020px) {
-      .principles-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .token-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .logo-matrix { grid-template-columns: 1fr; }
-      .spacing-scale { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .writing-layout { gap: var(--space-xl); }
+    /* Grid spans per Anatomy breakpoint: Desktop 768-959px (12 columns), Tablet 480-767px (8), Mobile 280-479px (4). */
+    @media (max-width: 959px) {
+      .principles-grid > *, .spacing-scale > *, .token-grid > * { grid-column: span 6; }
+      .logo-matrix > * { grid-column: 1 / -1; }
+    }
+    @media (max-width: 767px) {
+      .section-intro > :first-child, .section-intro > :last-child, .writing-layout > :first-child, .writing-layout > :last-child { grid-column: 1 / -1; }
+      .principles-grid > *, .spacing-scale > *, .token-grid > * { grid-column: span 4; }
+    }
+    @media (max-width: 479px) {
+      .principles-grid > *, .spacing-scale > *, .token-grid > * { grid-column: 1 / -1; }
     }
     @media (max-width: 820px) {
       .desktop-nav { display: none; }
       .menu-button { display: grid; }
       .cover { grid-template-columns: 1fr; }
-      .cover-copy { min-height: 480px; padding-inline: max(32px, calc((100vw - var(--page)) / 2)); }
+      .cover-copy { min-height: 480px; }
       .cover-art { min-height: 340px; }
-      .section-intro, .writing-layout, .a11y-card { grid-template-columns: 1fr; }
+      .a11y-card { grid-template-columns: 1fr; }
       .type-gallery { grid-template-columns: 1fr; gap: var(--space-lg); }
     }
     /* Below this width the five-column specimen table would wrap its samples, so each style becomes a stacked record. */
@@ -688,13 +695,11 @@
       .type-table tbody .col-flag { align-items: center; }
     }
     @media (max-width: 560px) {
-      .header-inner, .container, .section-nav-inner, .footer-inner { width: min(100% - 32px, var(--page)); }
       .brand-lockup img { width: 112px; }
       .brand-divider, .brand-label { display: none; }
-      .cover-copy { min-height: 430px; padding: var(--space-3xl) var(--space-lg); }
+      .cover-copy { min-height: 430px; padding: var(--space-3xl) var(--grid-margin); }
       .cover-mark { margin-bottom: var(--space-2xl); }
       .cover-art { min-height: 290px; }
-      .principles-grid, .token-grid, .spacing-scale { grid-template-columns: 1fr; }
       .principle-card { min-height: 240px; }
       .type-gallery { padding: var(--space-lg); }
       .type-table tbody td::before { min-width: 92px; }

@@ -4,7 +4,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Included Health Anatomy component library reference.">
   <title>Badges — Anatomy Components</title>
-  <link rel="stylesheet" href="css/components.css?v=20261228">
+  <link rel="stylesheet" href="css/grid.css?v=20261246">
+  <link rel="stylesheet" href="css/components.css?v=20261246">
 </head>
 <body data-page="badges">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -12,7 +13,7 @@
 
   <div class="shell">
     <div id="site-sidebar"></div>
-    <script src="js/site-shell.js?v=20261228"></script>
+    <script src="js/site-shell.js?v=20261246"></script>
     <main id="main">
       <section class="component-section" id="badges" data-od-id="badges-section">
         <div class="section-head">
@@ -92,7 +93,7 @@
             </div>
           </div>
           <div class="guide" data-od-id="badge-verified-guidance">
-            <section class="guide-card use"><h5>Use for</h5><ul><li>Provider avatars on profile pages, cards, care team lists, and search results</li><li>IH or DOD to mark a provider in the Included Health / Doctor On Demand network</li><li>Custom when the member needs to know something unique about the provider</li><li>XS, S, M, or L on an avatar (16 / 22 / 28 / 46 on 48 / 64 / 80 / 160)</li></ul></section>
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Marking a provider in the Included Health or Doctor On Demand network</li><li>Calling out something unique about a provider on their avatar</li></ul></section>
             <section class="guide-card avoid"><h5>Not for</h5><ul><li>Standalone use without an avatar</li><li>A general-purpose status indicator</li></ul></section>
             <section class="guide-card wide"><h5>Accessibility</h5><dl>
               <dt>Badge</dt><dd><p>Announce "Included Health provider" or "Doctor On Demand provider" when the avatar is not decorative. When the avatar is decorative (the name is in adjacent text), include the IH/DOD designation in the parent component's accessible label instead. Make sure any custom label can be announced.</p></dd>
@@ -121,8 +122,8 @@
             </div>
           </div>
           <div class="guide" data-od-id="badge-notification-guidance">
-            <section class="guide-card use"><h5>Use for</h5><ul><li>Emphasized (count): the unread or incomplete count on navigation tabs; cap at "99+" above 99</li><li>Minimized (dot): an unread or new indicator on individual list items</li><li>Incomplete action items</li><li>The count goes down as the member views or completes items, and the badge disappears at zero</li></ul></section>
-            <section class="guide-card avoid"><h5>Not for</h5><ul><li>Communicating severity or status (use semantic banner styles)</li><li>Decorative emphasis or visual weight</li><li>A tap target; the badge is non-interactive and the parent tab or list item owns the tap</li></ul></section>
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Showing how many unread or incomplete items are waiting</li><li>Marking a new or unread item in a list</li><li>Drawing attention to incomplete action items</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>Communicating severity or status (use a Banner)</li><li>Decorative emphasis or visual weight</li><li>A tap target; the parent tab or list item owns the tap</li></ul></section>
             <section class="guide-card wide"><h5>Accessibility</h5><dl>
               <dt>Count badge</dt><dd><p>Include the count in the parent element's accessible label (for example, "My To Dos, 3 incomplete"). Don't announce the badge separately from its parent.</p></dd>
               <dt>Count badge (99+)</dt><dd><p>Announce as "99 or more", not "99 plus".</p></dd>
@@ -136,5 +137,5 @@
   </div>
   <div id="site-footer"></div>
 
-  <script src="js/components.js?v=20261228"></script>
+  <script src="js/components.js?v=20261246"></script>
 </body></html>

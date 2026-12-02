@@ -4,7 +4,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Included Health Anatomy component library reference.">
   <title>Buttons — Anatomy Components</title>
-  <link rel="stylesheet" href="css/components.css?v=20261228">
+  <link rel="stylesheet" href="css/grid.css?v=20261246">
+  <link rel="stylesheet" href="css/components.css?v=20261246">
 </head>
 <body data-page="buttons">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -12,7 +13,7 @@
 
   <div class="shell">
     <div id="site-sidebar"></div>
-    <script src="js/site-shell.js?v=20261228"></script>
+    <script src="js/site-shell.js?v=20261246"></script>
     <main id="main">
       <section class="component-section" id="buttons" data-od-id="buttons-section">
         <div class="section-head">
@@ -108,8 +109,8 @@
             </div>
           </div>
           <div class="guide" data-od-id="button-guidance">
-            <section class="guide-card use"><h5>Use for</h5><ul><li>Taking an action: submitting a form, navigating a process, changing data, or deleting something</li><li>Primary: the most important action in a series, or the one that completes a task; one per section of a screen</li><li>Secondary: the default style</li><li>Tertiary: low-importance and dismissive actions, such as cancel, dismiss, or skip</li><li>Destructive: actions that cause irreversible data loss, such as deleting an allergy</li><li>Medium as the default size; Small only in dense areas where space is limited</li><li>Fixed (192px Medium, 144px Small) or Hug; on a tablet-size parent or larger, hug the label instead of filling</li><li>Labels of 1 to 3 words (4 max) in sentence case, with short words such as "book" instead of "schedule"</li><li>A leading icon that conveys the meaning of the action; a trailing icon for the dropdown arrow only</li></ul></section>
-            <section class="guide-card avoid"><h5>Not for</h5><ul><li>A suggested action, filtering, multiple choice selection, or inputting data (use Chip)</li><li>A self-contained group of related content (use Card)</li><li>Two buttons with the same label on one screen</li><li>Truncating a label with an ellipsis; explain longer actions in the copy before or after the button</li><li>Title case, all caps, or punctuation such as periods, commas, and exclamation marks</li><li>A trailing &gt; icon</li><li>The disabled state without showing the member why; avoid it, or place the reason next to the button</li></ul></section>
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Taking an action: submitting a form, moving through a process, changing data, or deleting something</li><li>Showing the most important action in a section (Primary)</li><li>Offering low-importance or dismissive actions, such as cancel or skip (Tertiary)</li><li>Actions that cause irreversible data loss (Destructive)</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>A suggested action, filter, or selection (use Chip)</li><li>A self-contained group of related content (use Card)</li><li>Navigating to another page (use Text link)</li></ul></section>
             <section class="guide-card wide"><h5>Accessibility</h5><dl>
               <dt>Leading and trailing icons</dt><dd><p>Hide the icons from assistive technology. The label already names the action.</p></dd>
               <dt>Label text</dt><dd><p>The visible label must be the accessible name. Add a specific accessible name when the label is not descriptive or repeats on the screen, for example Remove Zoloft.</p></dd>
@@ -135,8 +136,8 @@
             </div>
           </div>
           <div class="guide" data-od-id="button-groups-guidance">
-            <section class="guide-card use"><h5>Use for</h5><ul><li>Primary and secondary actions on a preview card</li><li>Default: stacked vertically, Primary on top, for preview cards in portrait orientation</li><li>Horizontal: Secondary on the left and Primary on the right, for landscape or wider layouts, or to save vertical space</li><li>Appointment and CTA: bookable times in a two-column grid with an inline action button, such as Book</li><li>Appointments: selectable times stacked, with no button</li><li>One primary button per group; let the parent container set the width</li><li>Times written as 12:00 PM and dates as Thu, Nov 13, with both on every chip</li></ul></section>
-            <section class="guide-card avoid"><h5>Not for</h5><ul><li>A single action (use Button)</li><li>Icon-only actions (use Icon button)</li><li>Fixed action sets for modals and bottom sheets (use Button stack)</li><li>Unrelated actions or times in one group</li></ul></section>
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Primary and secondary actions that belong together, such as on a preview card</li><li>Offering bookable appointment times with an action</li><li>Keeping related actions in one place as layouts change size</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>A single action (use Button)</li><li>Fixed action sets for modals and bottom sheets (use Button stack)</li><li>Unrelated actions or times in one group</li></ul></section>
             <section class="guide-card wide"><h5>Accessibility</h5><dl>
               <dt>Anatomy Button</dt><dd><p>Each button must have a button role and an accessible name. Buttons with the same label must have distinct names.</p></dd>
               <dt>Anatomy Chip Appointment</dt><dd><p>The time and date must be announced together, for example 12:00 PM, Thu, Nov 13. The selected state must be announced.</p></dd>
@@ -160,8 +161,8 @@
             </div>
           </div>
           <div class="guide" data-od-id="button-stack-guidance">
-            <section class="guide-card use"><h5>Use for</h5><ul><li>Keeping the main actions of a native mobile flow, such as registration or clinical intake, in reach as content scrolls</li><li>Primary tertiary: the default pairing, such as Save above Cancel</li><li>Primary secondary: two real alternatives</li><li>Paginated: step-by-step content where the member moves back and forth, with a tertiary action below; Previous is disabled at the beginning</li><li>Confirming a selected time before booking, with the date label (4:30 PM • Thu, Jul 31)</li><li>Up to three buttons and one primary button per stack, fixed to the bottom of the screen</li><li>A top border only while content scrolls beneath it</li></ul></section>
-            <section class="guide-card avoid"><h5>Not for</h5><ul><li>Web layouts; Button stack is native mobile (iOS and Android) only</li><li>Actions that scroll with the page (use Button group)</li><li>A single inline action (use Button)</li><li>Showing the date label and the terms checkbox together</li><li>Showing the stack while the keyboard is open</li></ul></section>
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Keeping the main actions of a native mobile flow in reach as content scrolls</li><li>Moving back and forth through step-by-step content</li><li>Confirming a choice, such as a selected time, before booking</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>Web layouts; Button stack is native mobile only</li><li>Actions that scroll with the page (use Button group)</li><li>A single inline action (use Button)</li></ul></section>
             <section class="guide-card wide"><h5>Accessibility</h5><dl>
               <dt>Date label</dt><dd><p>The label must be announced when it appears, for example 4:30 PM, Thu, Jul 31.</p></dd>
               <dt>Anatomy Checkbox</dt><dd><p>The checkbox must have a visible label that states the agreement. Its checked state must be announced.</p></dd>
@@ -278,8 +279,8 @@
             </div>
           </div>
           <div class="guide" data-od-id="icon-buttons-guidance">
-            <section class="guide-card use"><h5>Use for</h5><ul><li>Opening or expanding a menu</li><li>Previous and next arrows in a carousel or pagination</li><li>Compact edit, delete, or toggle actions in lists, cards, and toolbars</li><li>An icon the member already recognizes for that action, with no visible text</li><li>Small where space is limited, otherwise Medium</li><li>Brand for most actions, Neutral for quiet actions, Destructive for irreversible data loss</li><li>Border = true when the button needs a visible edge, such as against an image or color</li></ul></section>
-            <section class="guide-card avoid"><h5>Not for</h5><ul><li>An action that needs a text label to be understood (use Button)</li><li>A link to another page (use Text link)</li><li>A symbol that is not tappable (use Icon)</li><li>An unfamiliar action; use Button with a label instead</li><li>Neighboring icon buttons with no space between them</li><li>The disabled state unless it is necessary</li></ul></section>
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Opening a menu or expanding content</li><li>Moving between items, such as carousel or pagination arrows</li><li>Compact edit, delete, or toggle actions in lists, cards, and toolbars</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>An action that needs a text label to be understood (use Button)</li><li>A link to another page (use Text link)</li><li>A symbol that isn’t tappable (use Icon)</li></ul></section>
             <section class="guide-card wide"><h5>Accessibility</h5><dl>
               <dt>Icon</dt><dd><p>The button has no visible text, so it must have an accessible name in sentence case that states the action, for example Delete allergy. The icon must have at least 3:1 contrast against its container.</p></dd>
               <dt>Border</dt><dd><p>A border or background is not required for conformance, but it is a best practice for members with cognitive disabilities.</p></dd>
@@ -369,8 +370,8 @@
             </div>
           </div>
           <div class="guide" data-od-id="text-links-guidance">
-            <section class="guide-card use"><h5>Use for</h5><ul><li>Vendor guides or help articles on other sites</li><li>Privacy policy, terms of service, or affiliated sites in a footer</li><li>Supplementary reading inside body text, and deep links to another part of the app</li><li>Re-doing an action, such as Tap to retry</li><li>Standalone style when the link stands alone or is tertiary to the other actions on the page</li><li>Inline style for links embedded in a sentence or paragraph</li><li>A short label that names the destination, matching its capitalization, such as Terms of Service</li></ul></section>
-            <section class="guide-card avoid"><h5>Not for</h5><ul><li>An action that starts a process or submits a form (use Button)</li><li>An icon-only action (use Icon button)</li><li>Generic phrases such as click here or read more</li><li>Punctuation in the label</li><li>Placing it next to other tappable items without space</li></ul></section>
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Navigating to another page, site, or part of the app</li><li>Supplementary reading inside body text</li><li>Legal and policy links, such as terms of service</li><li>Lightweight actions, such as Tap to retry</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>An action that starts a process or submits a form (use Button)</li><li>An icon-only action (use Icon button)</li></ul></section>
             <section class="guide-card wide"><h5>Accessibility</h5><dl>
               <dt>Link text</dt><dd><p>The text must describe the destination, not a generic phrase such as click here. The link must not rely on color alone, so the underline stays (Caption is bold instead).</p></dd>
               <dt>Focus indicator</dt><dd><p>The focus indicator must be visible on keyboard focus, at least 3:1 against the background.</p></dd>
@@ -407,8 +408,8 @@
             </div>
           </div>
           <div class="guide" data-od-id="menu-button-guidance">
-            <section class="guide-card use"><h5>Use for</h5><ul><li>Switching members or account views, such as Change member</li><li>Overflow actions in lists, cards, and headers, such as Edit, Share, and Delete</li><li>Opening the main navigation menu</li><li>Trailing icon (default): a chevron for a dropdown menu</li><li>Leading icon: an icon that says what the menu does, such as a pencil for Edit</li><li>A short sentence-case label that describes the context or current selection</li><li>Headers, lists, and cards where the pop-over can open beside or below it, anchored to the button</li></ul></section>
-            <section class="guide-card avoid"><h5>Not for</h5><ul><li>A single action that runs right away (use Button)</li><li>An icon-only action with no menu (use Icon button)</li><li>A link to another page (use Text link)</li><li>Two icons on one menu button; use leading or trailing, never both</li><li>Punctuation in the label</li></ul></section>
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Taking an action that affects the content on the page, or that needs the page’s content as context</li><li>Switching members or account views</li><li>Opening the main navigation menu</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>A single action that runs right away (use Button)</li><li>An icon-only action with no menu (use Icon button)</li><li>A link to another page (use Text link)</li></ul></section>
             <section class="guide-card wide"><h5>Accessibility</h5><dl>
               <dt>Icon</dt><dd><p>Hide the icon from assistive technology when the label states the purpose. An icon-only menu button must have an accessible name that states the menu's purpose, for example Open navigation menu.</p></dd>
               <dt>Focus indicator</dt><dd><p>The focus indicator must be visible on keyboard focus, at least 3:1 against the background.</p></dd>
@@ -431,8 +432,8 @@
             </div>
           </div>
           <div class="guide" data-od-id="segmented-control-guidance">
-            <section class="guide-card use"><h5>Use for</h5><ul><li>Switching between related views of the same content, such as the front and back of an insurance card, or list and map view</li><li>Filtering a single dataset without navigating away</li><li>2 to 4 segments with short, parallel labels, such as Front / Back</li><li>One segment selected by default, usually the first; segments split the width evenly</li></ul></section>
-            <section class="guide-card avoid"><h5>Not for</h5><ul><li>Navigation between unrelated pages (use Tabs)</li><li>Selecting a value to submit (use Radio buttons or Chips)</li><li>More than 4 options (use a Dropdown or tab bar)</li><li>Labels that aren't parallel, such as Front / See the back</li></ul></section>
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Switching between related views of the same content, such as list and map</li><li>Filtering a single dataset without leaving the page</li><li>A small set of parallel options</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>Navigation between unrelated pages (use Tabs)</li><li>Selecting a value to submit (use Radio buttons or Chips)</li><li>Many options (use a Dropdown)</li></ul></section>
             <section class="guide-card wide"><h5>Accessibility</h5><dl>
               <dt>Segmented control</dt><dd><p>Use the platform-native segmented control role (iOS UISegmentedControl, Android MaterialButtonToggleGroup). Announce it as a group with the total count, for example Front, 1 of 2.</p></dd>
               <dt>Segment</dt><dd><p>Each segment announces its label and selected state. Keyboard users move between segments with the arrow keys and select with Enter or Space.</p></dd>
@@ -445,5 +446,5 @@
   </div>
   <div id="site-footer"></div>
 
-  <script src="js/components.js?v=20261228"></script>
+  <script src="js/components.js?v=20261246"></script>
 </body></html>

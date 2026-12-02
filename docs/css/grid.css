@@ -1,0 +1,22 @@
+/*
+ * Anatomy layout grid (Figma: Layouts › Layout Grids, node 44991:3202).
+ * Shared by components.css and foundations.css; load it before either one.
+ *
+ *   Large desktop  960px+       12 columns · 24px gutters · 48px margins · 1280px max width
+ *   Desktop        768–959px    12 columns · 16px gutters · 32px margins
+ *   Tablet         480–767px     8 columns ·  8px gutters · 16px margins
+ *   Mobile         280–479px     4 columns ·  8px gutters · 16px margins
+ */
+:root {
+  --grid-max: 1280px;
+  --grid-cols: 12;
+  --grid-gutter: 24px;
+  --grid-margin: 48px;
+}
+@media (max-width: 959px) { :root { --grid-gutter: 16px; --grid-margin: 32px; } }
+@media (max-width: 767px) { :root { --grid-cols: 8; --grid-gutter: 8px; --grid-margin: 16px; } }
+@media (max-width: 479px) { :root { --grid-cols: 4; } }
+
+/* The frame (header, page body, footer) uses --grid-max and --grid-margin; see .shell / .container in each stylesheet. */
+/* Left edge of the frame's content, for full-bleed bands (such as the cover) whose text must line up with it. */
+:root { --grid-inset: max(var(--grid-margin), calc((100vw - var(--grid-max)) / 2 + var(--grid-margin))); }

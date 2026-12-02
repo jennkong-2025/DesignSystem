@@ -4,7 +4,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Included Health Anatomy component library reference.">
   <title>Banners — Anatomy Components</title>
-  <link rel="stylesheet" href="css/components.css?v=20261228">
+  <link rel="stylesheet" href="css/grid.css?v=20261246">
+  <link rel="stylesheet" href="css/components.css?v=20261246">
 </head>
 <body data-page="feedback">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -12,7 +13,7 @@
 
   <div class="shell">
     <div id="site-sidebar"></div>
-    <script src="js/site-shell.js?v=20261228"></script>
+    <script src="js/site-shell.js?v=20261246"></script>
     <main id="main">
       <section class="component-section" id="feedback" data-od-id="feedback-section">
         <div class="section-head">
@@ -29,8 +30,8 @@
             </div>
           </div>
           <div class="guide" data-od-id="page-banners-guidance">
-            <section class="guide-card use"><h5>Use for</h5><ul><li>Service status, such as offline or reconnecting</li><li>Time-bound availability, such as care team hours or enrollment windows</li><li>Usage limits, such as conversation caps</li><li>Account prompts, such as notification settings</li><li>Page load failures, when the member stays on the previous or current page</li><li>One page banner per page, at the top of the content area below the nav</li><li>A title of 3 to 5 words (7 max) with no punctuation, leading with the status the member cares about, not We or Our system; for example Chat limit reached</li><li>A body of 2 sentences at most, only when it says what's still possible or what happens next</li><li>One text link of 1 to 3 words that names the destination, such as Book visit</li><li>Default for neutral information; success, warning, or danger when the message carries that tone</li><li>Dismiss for advisory information; auto-dismiss after 3 seconds when appropriate, such as Reconnected</li></ul></section>
-            <section class="guide-card avoid"><h5>Not for</h5><ul><li>Confirming or responding to a member action (use Toast)</li><li>Something about one section of content (use Inline banner)</li><li>Promotional or feature-awareness messaging</li><li>A dismiss button on an ongoing condition the member can't ignore, such as Messaging is unavailable</li><li>A filled button, or links such as Click here or Learn more</li><li>Placing it inside a section of content or at the bottom of the screen</li><li>Apology filler or vague timing such as soon or later</li><li>Replacing a page that can't load at all; use a full page error only when going back also fails</li></ul></section>
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Service status, such as offline or reconnecting</li><li>Time-bound availability or usage limits that affect the whole page</li><li>Account prompts, such as notification settings</li><li>Page load failures when the member stays on the page</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>Confirming or responding to a member action (use Toast)</li><li>Something about one section of content (use Inline banner)</li><li>Promotional or feature-awareness messaging</li><li>Replacing a page that can’t load at all (use a full page error)</li></ul></section>
             <section class="guide-card wide"><h5>Accessibility</h5><dl>
               <dt>Banner</dt><dd><p>Use a complementary landmark or role="banner" so screen readers can navigate to it directly. If it appears after page load, such as when the connection drops, announce it in a live region.</p></dd>
               <dt>Text</dt><dd><p>The title and body must be distinguishable to screen readers, with the title as a heading or strong element.</p></dd>
@@ -49,8 +50,8 @@
             </div>
           </div>
           <div class="guide" data-od-id="inline-banners-guidance">
-            <section class="guide-card use"><h5>Use for</h5><ul><li>Fee or cost notices, such as a late cancellation fee</li><li>Compliance disclosures and disclaimers</li><li>Validation errors that say what's wrong and show the expected format</li><li>Clinical guidance that names and defines an unfamiliar term, such as a biosimilar</li><li>Optional tips that lead with the value to the member</li><li>Placing it next to the content it explains; more than one per page when each points to different content</li><li>A title of 3 to 5 words (7 max) with no punctuation, and a body of 1 sentence (2 max) with the exact amount, date, or condition</li><li>A 1 to 3 word text link, only when the member can act</li><li>Dismiss for tips and optional guidance only</li></ul></section>
-            <section class="guide-card avoid"><h5>Not for</h5><ul><li>Page-level or service-state information (use Page banner)</li><li>Confirming or responding to a member action (use Toast)</li><li>Educational or promotional content</li><li>Stacking banners directly on top of each other</li><li>Vague lines such as A fee may apply</li><li>Dismiss on compliance disclosures, fee notices, or anything the member must see</li><li>A filled button, or Got it as an action (that's what dismiss is for)</li></ul></section>
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Fee or cost notices, such as a late cancellation fee</li><li>Compliance disclosures and disclaimers</li><li>Errors or guidance tied to specific content</li><li>Optional tips that add value for the member</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>Page-level or service-state information (use Page banner)</li><li>Confirming or responding to a member action (use Toast)</li><li>Educational or promotional content</li></ul></section>
             <section class="guide-card wide"><h5>Accessibility</h5><dl>
               <dt>Banner</dt><dd><p>Associate it programmatically with the content it relates to. Use role="note" or equivalent, not role="alert", because inline banners are passive, not urgent.</p></dd>
               <dt>Text</dt><dd><p>Read in document flow, not announced separately, so it feels like part of the content.</p></dd>
@@ -75,8 +76,8 @@
             </div>
           </div>
           <div class="guide" data-od-id="toasts-guidance">
-            <section class="guide-card use"><h5>Use for</h5><ul><li>Confirming an action the member just took, in the past tense, such as Feedback sent</li><li>Reporting an action that failed: say what failed and what to do</li><li>Showing an action in progress with an -ing verb and a spinner, such as Uploading your document, then updating to a new message when it finishes</li><li>A title of 3 to 5 words (7 max) that names the object or action, such as Member ID copied, because the member may not remember what triggered it</li><li>An optional body only when the title isn't enough, and a rare 1-word action such as Undo</li><li>Placing it at the bottom of the viewport, above the bottom tab bar, always centered horizontally in the viewport or container at every screen size (248 to 480px wide, with 16px side margins on narrow screens)</li><li>Dismiss by X, swipe, or the member's next action; auto-dismiss after 3 seconds when appropriate, such as Upload successful</li><li>Up to 2 or 3 at once; the newest appears at the bottom and the oldest dismisses first</li></ul></section>
-            <section class="guide-card avoid"><h5>Not for</h5><ul><li>System-initiated information the member didn't trigger (use Page banner or Inline banner)</li><li>A message that needs more than one step or more input (use a modal)</li><li>A filled button or a general call to action</li><li>A dismiss button on an in-progress toast</li><li>Vague copy such as Copied or Something went wrong when the cause is known</li><li>Critical recovery steps that must stay on screen</li><li>Left- or right-aligned placement; a toast is never anchored to a corner</li></ul></section>
+            <section class="guide-card use"><h5>Use for</h5><ul><li>Confirming an action the member just took</li><li>Reporting an action that failed and what to do</li><li>Showing an action in progress, such as an upload</li></ul></section>
+            <section class="guide-card avoid"><h5>Not for</h5><ul><li>Information the member didn’t trigger (use Page banner or Inline banner)</li><li>A message that needs more steps or input (use a modal)</li><li>Critical recovery steps that must stay on screen</li></ul></section>
             <section class="guide-card wide"><h5>Accessibility</h5><dl>
               <dt>Toast</dt><dd><p>Use role="status" for confirmations, role="alert" for failures, and role="status" with aria-busy while in progress. Always announce it in a live region, because it may be outside the member's visual focus.</p></dd>
               <dt>Text</dt><dd><p>Copy must be self-contained: "Copy" alone is not enough, "Member ID is copied" is. Let it wrap to as many lines as needed, and never truncate, clip, or hide it.</p></dd>
@@ -126,5 +127,5 @@
   <div class="toast" id="toast" role="status" hidden="">
     <div class="banner toast-banner success"><div class="banner-content"><div class="banner-left"><img class="banner-icon" src="assets/images/banner-icon-success.svg" alt=""><div class="banner-text"><div class="banner-copy"><p class="banner-title"><strong>Your toast is ready</strong></p></div></div></div><button class="dismiss" id="close-toast" type="button" aria-label="Dismiss notification"></button></div></div>
 
-  <script src="js/components.js?v=20261228"></script>
+  <script src="js/components.js?v=20261246"></script>
 </body></html>

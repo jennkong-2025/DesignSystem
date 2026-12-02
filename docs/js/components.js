@@ -35,26 +35,41 @@
       });
     });
 
-    const bottomIcons = {
-      Home: { on: "assets/icons/house-filled.svg", off: "assets/icons/house.svg" },
-      Messages: { on: "assets/icons/comment-right.svg", off: "assets/icons/comment-right.svg" },
-      Activity: { on: "assets/icons/list.svg", off: "assets/icons/list.svg" },
-      Me: { on: "assets/icons/person-circle.svg", off: "assets/icons/person-circle.svg" }
-    };
-    document.querySelectorAll(".bottom-tab-bar").forEach(bar => {
+    // Bottom tab bar: the selected tab becomes the current page; CSS swaps in its filled icon.
+    document.querySelectorAll("nav.bottom-tab-bar").forEach(bar => {
       const items = [...bar.querySelectorAll(".bottom-tab")];
-      items.forEach(item => {
-        item.addEventListener("click", () => {
-          items.forEach(tab => {
-            const current = tab === item;
-            if (current) tab.setAttribute("aria-current", "page");
-            else tab.removeAttribute("aria-current");
-            const label = tab.querySelector("span:last-child").textContent.trim();
-            const img = tab.querySelector("img");
-            const icons = bottomIcons[label];
-            if (img && icons) img.src = current ? icons.on : icons.off;
-          });
-        });
+      items.forEach(item => item.addEventListener("click", () => {
+        items.forEach(tab => tab === item ? tab.setAttribute("aria-current", "page") : tab.removeAttribute("aria-current"));
+      }));
+    });
+
+    // Secondary nav Try it: pick a Title Bar Button Type and Format for each side.
+    document.querySelectorAll("[data-sn-demo]").forEach(demo => {
+      const GLYPH = { Back: "chevron-left", Close: "x", Cancel: "x", Done: "check", Custom: "info" };
+      const GLYPH_WITH_TEXT = { Close: "clear", Cancel: "clear" }; // Figma uses the circled x beside text
+      const LABEL = { Custom: "Help" };
+      const render = side => {
+        const box = demo.querySelector('[data-sn-side="' + side + '"]');
+        const type = box.querySelector('[data-sn-type][aria-pressed="true"]').dataset.snType;
+        const format = box.querySelector('[data-sn-format][aria-pressed="true"]').dataset.snFormat;
+        box.querySelectorAll("[data-sn-format]").forEach(b => { b.disabled = type === "None"; });
+        const slot = demo.querySelector('[data-sn-slot="' + side + '"]');
+        if (type === "None") { slot.innerHTML = ""; return; }
+        const label = LABEL[type] || type;
+        const glyph = format === "Icon + text" ? (GLYPH_WITH_TEXT[type] || GLYPH[type]) : GLYPH[type];
+        const icon = '<span class="glyph glyph-' + glyph + '" aria-hidden="true"></span>';
+        slot.innerHTML = format === "Icon only"
+          ? '<button class="tb-btn icon-only" type="button" aria-label="' + label + '">' + icon + "</button>"
+          : '<button class="tb-btn" type="button">' + (format === "Icon + text" ? icon : "") + label + "</button>";
+      };
+      demo.querySelectorAll("[data-sn-side]").forEach(box => {
+        const side = box.dataset.snSide;
+        box.querySelectorAll("[data-sn-type], [data-sn-format]").forEach(btn => btn.addEventListener("click", () => {
+          const attr = btn.hasAttribute("data-sn-type") ? "[data-sn-type]" : "[data-sn-format]";
+          box.querySelectorAll(attr).forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
+          render(side);
+        }));
+        render(side);
       });
     });
 
@@ -593,6 +608,47 @@
         toggle.setAttribute("aria-label", "+ " + more.length + ", " + (open ? "hide " : "show ") + more.length + " more tags");
         more.forEach(m => { m.hidden = !open; });
       });
+    });
+
+    // List Group: switch which List item type the group's items use (Icon is the default).
+    document.querySelectorAll("[data-lg-demo]").forEach(demo => {
+      const ARROW = '<span class="ls-trail"><img src="assets/images/arrow-right-16.svg" alt=""></span>';
+      const items = [...demo.querySelectorAll(".ls-gitem")].map(el => ({
+        el, title: el.querySelector(".ls-title").textContent, sub: el.querySelector(".ls-sub").textContent,
+        icon: el.querySelector(".ls-lead-circle img").getAttribute("src"),
+        illus: el.dataset.illus || "pill-bottle"
+      }));
+      const LEAD = {
+        "Checkbox": () => '<span class="ls-box" aria-hidden="true"></span>',
+        "Radio Button": () => '<span class="ls-radio" aria-hidden="true"></span>',
+        "Icon": it => '<span class="ls-lead-circle"><img src="' + it.icon + '" alt=""></span>',
+        "with button": it => '<span class="ls-lead-circle"><img src="' + it.icon + '" alt=""></span>',
+        "Bulleted": () => '<span class="ls-check" aria-hidden="true"></span>',
+        // Illustration container, Size=M (56px), holding any Anatomy illustration
+        "Illustration": it => '<span class="illus-container m"><img src="assets/images/illustrations/' + it.illus + '.svg" alt=""></span>'
+      };
+      const TRAIL = {
+        "default": ARROW, "Icon": ARROW, "Illustration": ARROW,
+        "with button": '<span class="ls-trail"><button class="btn small secondary" type="button">View</button></span>',
+        "Icon Button": '<span class="ls-trail"><button class="cc-icon-btn" type="button" aria-label="More options"><span class="cc-dots" aria-hidden="true"></span></button></span>'
+      };
+      const LINK = ["default", "Icon", "Illustration"];
+      const render = type => items.forEach(it => {
+        const tag = LINK.includes(type) ? "a" : "div";
+        const html = "<" + tag + ' class="ls-gitem" data-illus="' + it.illus + '"' + (tag === "a" ? ' href="#list-group"' : "") + ">" + (LEAD[type] ? LEAD[type](it) : "") +
+          '<span class="ls-content"><span class="ls-text"><span class="ls-title">' + it.title + '</span><span class="ls-sub">' + it.sub + "</span></span></span>" +
+          (TRAIL[type] || "") + "</" + tag + ">";
+        const tpl = document.createElement("template");
+        tpl.innerHTML = html;
+        const next = tpl.content.firstElementChild;
+        it.el.replaceWith(next);
+        it.el = next;
+      });
+      const buttons = [...demo.querySelectorAll("[data-lg-type]")];
+      buttons.forEach(btn => btn.addEventListener("click", () => {
+        buttons.forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
+        render(btn.dataset.lgType);
+      }));
     });
 
     // Save (bookmark) buttons announce their state and action (Figma Preview Card accessibility).
