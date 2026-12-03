@@ -71,6 +71,9 @@
         }));
         render(side);
       });
+      const subtitleBox = demo.querySelector("[data-sn-show-subtitle]");
+      const subtitle = demo.querySelector("[data-sn-subtitle]");
+      if (subtitleBox && subtitle) subtitleBox.addEventListener("change", () => { subtitle.hidden = !subtitleBox.checked; });
     });
 
     document.querySelectorAll(".top-nav-web").forEach(nav => {

@@ -3082,9 +3082,19 @@
     .illus-container.l { width: 80px; height: 80px; }
     .illus-container > img { display: block; width: 100%; height: 100%; }
 
-    /* Secondary nav Try it: Title Bar Button controls */
-    .sn-controls { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s6) var(--s10); margin-top: var(--s6); }
-    .sn-side { min-width: 0; margin: 0; padding: 0; border: 0; display: grid; gap: var(--s4); }
+    /* Secondary nav Try it: a controls panel above the title bar, which sits centered below */
+    .sn-controls { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s6) var(--s8); padding: var(--s5); border: 1px solid var(--border-weakest); border-radius: var(--r-card, 16px); background: var(--surface-secondary); }
+    .sn-side { min-width: 0; margin: 0; padding: 0; border: 0; display: grid; align-content: start; gap: var(--s4); }
     .sn-side legend { padding: 0; margin-bottom: var(--s3); font-size: var(--body-1-size); line-height: var(--body-1-line); font-weight: var(--weight-bold); }
     .sn-control .variant-label { margin: 0 0 var(--s2); }
-    @media (max-width: 767px) { .sn-controls { grid-template-columns: minmax(0, 1fr); } }
+    .sn-side .choice { min-height: 0; }
+    .sn-preview { display: flex; justify-content: center; padding: var(--s10) 0 var(--s4); }
+    .sn-preview .secondary-nav { flex: none; }
+    .secondary-nav .title small[hidden] { display: none; }
+    @media (max-width: 959px) { .sn-controls { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+    @media (max-width: 600px) { .sn-controls { grid-template-columns: minmax(0, 1fr); } }
+
+    /* Profile Header: three layouts in even columns */
+    .cc-row.ph-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s8); align-items: start; }
+    .cc-row.ph-cols > .variant { justify-items: start; min-width: 0; }
+    @media (max-width: 767px) { .cc-row.ph-cols { grid-template-columns: minmax(0, 1fr); } }
