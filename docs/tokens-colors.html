@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Included Health Anatomy design tokens: Colors.">
+  <title>Colors — Anatomy Tokens</title>
+  <link rel="stylesheet" href="css/grid.css?v=20261261">
+  <link rel="stylesheet" href="css/components.css?v=20261261">
+</head>
+<body data-page="tokens-colors">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <div class="shell">
+    <div id="site-sidebar"></div>
+    <script src="js/site-shell.js?v=20261261"></script>
+    <main id="main">
+      <section class="component-section" id="tokens-colors" data-od-id="tokens-colors-section">
+        <div class="section-head">
+          <div><h3>Colors</h3><p>Anatomy colors are a purposeful set of styles: core primitives, semantic roles that give them meaning, and a few gradients. Components bind to semantic roles, not raw hex values.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=7950-110279" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a></div></div>
+        </div>
+
+        <section class="card-subsection" id="color-structure" data-od-id="color-structure-subsection"><div class="sub-head"><h4>Three-layered structure</h4><p>The color system has three tiers.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=11435-126816" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a></div></div><div class="tk-structure two"><ol class="tk-tiers"><li><strong>Core tokens</strong> are the &ldquo;atoms&rdquo; of the palette: every tint and tone of the brand colors. They are never used directly in design or code, and aren&rsquo;t published from the IH Library. When no semantic token fits a new need, create a new semantic token.</li><li><strong>Semantic tokens</strong> are the colors used in the product. Each name carries a meaning, such as brand or success, and a prominence. Every semantic token points at a core token, which keeps the door open for themes and modes: a banner set to success looks right in light mode, dark mode, or another theme.</li><li><strong>Component tokens</strong> mark intentional exceptions to the semantic meanings. They are used only in foundational components.</li></ol><div><ol class="tk-chain" aria-label="Example token chain (demonstration only)"><li><code>#value</code></li><li><span class="tk-dot" aria-hidden="true"></span><code>blue/30</code></li><li><span class="tk-dot" aria-hidden="true"></span><code>bg/brand/base</code></li><li><span class="tk-dot" aria-hidden="true"></span><code>component/progress-bar/completion/color/bg</code></li></ol><p class="tk-note">Demonstration only. Not an actual token.</p></div></div></section>
+
+        <section class="card-subsection" id="color-primitives" data-od-id="color-primitives-subsection"><div class="sub-head"><h4>Primitives</h4><p>Core scales from the Anatomy Colors page. Reference only: design and code use semantic roles.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=11438-140845" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a></div></div><div class="demo" data-od-id="color-primitives">
+          <div class="demo-label">Primitive scales</div>
+          <div class="stage">
+            <div class="token-family" data-od-id="scale-blue"><h4>Blue</h4><div class="token-row">
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-blue-100)"></span></div><p>blue/100<code>#f6fafe</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-blue-200)"></span></div><p>blue/200<code>#e6effe</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-blue-300)"></span></div><p>blue/300<code>#d0e2ff</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-blue-400)"></span></div><p>blue/400<code>#a6c8ff</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-blue-500)"></span></div><p>blue/500<code>#81adf6</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-blue-600)"></span></div><p>blue/600<code>#578ee8</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-blue-700)"></span></div><p>blue/700 base<code>#0012e7</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-blue-800)"></span></div><p>blue/800<code>#002380</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-blue-900)"></span></div><p>blue/900<code>#001048</code></p></div>
+            </div></div>
+            <div class="token-family" data-od-id="scale-purple"><h4>Purple</h4><div class="token-row">
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-purple-100)"></span></div><p>purple/100<code>#faf9ff</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-purple-200)"></span></div><p>purple/200<code>#f1f0ff</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-purple-300)"></span></div><p>purple/300<code>#e0dcfd</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-purple-400)"></span></div><p>purple/400<code>#c6bdfb</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-purple-500)"></span></div><p>purple/500<code>#ad9ff0</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-purple-600)"></span></div><p>purple/600<code>#917ce1</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-purple-700)"></span></div><p>purple/700 base<code>#6a4cde</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-purple-800)"></span></div><p>purple/800<code>#3c1b8f</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-purple-900)"></span></div><p>purple/900<code>#190745</code></p></div>
+            </div></div>
+            <div class="token-family" data-od-id="scale-orange"><h4>Orange</h4><div class="token-row">
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-orange-100)"></span></div><p>orange/100<code>#fef9f7</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-orange-200)"></span></div><p>orange/200<code>#fcf3f0</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-orange-300)"></span></div><p>orange/300<code>#fdd7cd</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-orange-400)"></span></div><p>orange/400<code>#f8b3a0</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-orange-500)"></span></div><p>orange/500<code>#ec9179</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-orange-600)"></span></div><p>orange/600<code>#da694c</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-orange-700)"></span></div><p>orange/700 base<code>#b54325</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-orange-800)"></span></div><p>orange/800<code>#711100</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-orange-900)"></span></div><p>orange/900<code>#3b0000</code></p></div>
+            </div></div>
+            <div class="token-family" data-od-id="scale-teal"><h4>Teal</h4><div class="token-row">
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-teal-100)"></span></div><p>teal/100<code>#f7fbfb</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-teal-200)"></span></div><p>teal/200<code>#edf8f8</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-teal-300)"></span></div><p>teal/300<code>#cce8e8</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-teal-400)"></span></div><p>teal/400<code>#91d6d6</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-teal-500)"></span></div><p>teal/500<code>#60bfbf</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-teal-600)"></span></div><p>teal/600<code>#00abab</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-teal-700)"></span></div><p>teal/700 base<code>#0b7e7e</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-teal-800)"></span></div><p>teal/800<code>#005353</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-teal-900)"></span></div><p>teal/900<code>#002525</code></p></div>
+            </div></div>
+            <div class="token-family" data-od-id="scale-green"><h4>Green</h4><div class="token-row">
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-green-100)"></span></div><p>green/100<code>#f8fbf8</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-green-200)"></span></div><p>green/200<code>#edf9ed</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-green-300)"></span></div><p>green/300<code>#d0e9d0</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-green-400)"></span></div><p>green/400<code>#a4d6a4</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-green-500)"></span></div><p>green/500<code>#7dc07d</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-green-600)"></span></div><p>green/600<code>#4ea64e</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-green-700)"></span></div><p>green/700 base<code>#008200</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-green-800)"></span></div><p>green/800<code>#004f00</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-green-900)"></span></div><p>green/900<code>#002c00</code></p></div>
+            </div></div>
+            <div class="token-family" data-od-id="scale-yellow"><h4>Yellow</h4><div class="token-row">
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-yellow-100)"></span></div><p>yellow/100<code>#fffbf5</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-yellow-200)"></span></div><p>yellow/200<code>#fcf4e6</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-yellow-300)"></span></div><p>yellow/300<code>#f5dcc3</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-yellow-400)"></span></div><p>yellow/400<code>#ecbc8a</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-yellow-500)"></span></div><p>yellow/500<code>#dd9e56</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-yellow-600)"></span></div><p>yellow/600<code>#c97a00</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-yellow-700)"></span></div><p>yellow/700 base<code>#a55600</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-yellow-800)"></span></div><p>yellow/800<code>#662600</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-yellow-900)"></span></div><p>yellow/900<code>#350500</code></p></div>
+            </div></div>
+            <div class="token-family" data-od-id="scale-red"><h4>Red</h4><div class="token-row">
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-red-100)"></span></div><p>red/100<code>#fef9f8</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-red-200)"></span></div><p>red/200<code>#fdf2f1</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-red-300)"></span></div><p>red/300<code>#fdd6d4</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-red-400)"></span></div><p>red/400<code>#fab1ae</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-red-500)"></span></div><p>red/500<code>#ed8e8c</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-red-600)"></span></div><p>red/600<code>#db6566</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-red-700)"></span></div><p>red/700 base<code>#cb0c31</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-red-800)"></span></div><p>red/800<code>#7f0009</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-red-900)"></span></div><p>red/900<code>#3c0002</code></p></div>
+            </div></div>
+            <div class="token-family" data-od-id="scale-neutral"><h4>Neutral</h4><div class="token-row">
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-white)"></span></div><p>white<code>#ffffff</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-neutral-100)"></span></div><p>neutral/100<code>#fafafa</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-neutral-200)"></span></div><p>neutral/200<code>#f2f2f2</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-neutral-300)"></span></div><p>neutral/300<code>#e1e1e1</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-neutral-400)"></span></div><p>neutral/400<code>#c6c6c6</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-neutral-500)"></span></div><p>neutral/500<code>#acacac</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-neutral-600)"></span></div><p>neutral/600<code>#8f8f8f</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-neutral-700)"></span></div><p>neutral/700 base<code>#6d6d6d</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-neutral-800)"></span></div><p>neutral/800<code>#3b3b3b</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-neutral-900)"></span></div><p>neutral/900<code>#181818</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-black)"></span></div><p>black<code>#000000</code></p></div>
+            </div></div>
+            <div class="token-family" data-od-id="scale-overlay"><h4>Transparent overlays</h4><div class="token-row">
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-black-transparent-10)"></span></div><p>black/10<code>#0000001a</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-black-transparent-30)"></span></div><p>black/30<code>#0000004d</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-black-transparent-50)"></span></div><p>black/50<code>#00000080</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-black-transparent-80)"></span></div><p>black/80<code>#000000cc</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-white-transparent-10)"></span></div><p>white/10<code>#ffffff1a</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-white-transparent-50)"></span></div><p>white/50<code>#ffffff80</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--color-white-transparent-80)"></span></div><p>white/80<code>#ffffffcc</code></p></div>
+            </div></div>
+          </div>
+        </div></section>
+
+        <section class="card-subsection" id="color-semantic" data-od-id="color-semantic-subsection"><div class="sub-head"><h4>Semantic</h4><p>The roles that components bind to.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=11435-125592" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a></div></div><div class="demo" data-od-id="color-semantic">
+          <div class="demo-label">Semantic roles</div>
+          <div class="stage">
+            <div class="token-family"><h4>Surface</h4><div class="token-row">
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--surface-primary)"></span></div><p>surface/primary<code>#ffffff</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--surface-secondary)"></span></div><p>surface/secondary<code>#fafafa</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--surface-disabled)"></span></div><p>surface/disabled<code>#f2f2f2</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--surface-brand-weak)"></span></div><p>surface/brand/weak<code>#e6effe</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--surface-brand-base)"></span></div><p>surface/brand/base<code>#0012e7</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--surface-brand-strong)"></span></div><p>surface/brand/strong<code>#002380</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--surface-success-weak)"></span></div><p>surface/success/weak<code>#edf9ed</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--surface-warning-weak)"></span></div><p>surface/warning/weak<code>#fcf4e6</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--surface-danger-weak)"></span></div><p>surface/danger/weak<code>#fdf2f1</code></p></div>
+            </div></div>
+            <div class="token-family"><h4>Text</h4><div class="token-row">
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--text-primary)"></span></div><p>text/primary<code>#181818</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--text-secondary)"></span></div><p>text/secondary<code>#3b3b3b</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--text-placeholder)"></span></div><p>text/placeholder<code>#6d6d6d</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--text-disabled)"></span></div><p>text/disabled<code>#8f8f8f</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--text-brand-base)"></span></div><p>text/brand/base<code>#0012e7</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--text-success-base)"></span></div><p>text/success/base<code>#008200</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--text-warning-base)"></span></div><p>text/warning/base<code>#a55600</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--text-danger-base)"></span></div><p>text/danger/base<code>#cb0c31</code></p></div>
+            </div></div>
+            <div class="token-family"><h4>Border</h4><div class="token-row">
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--border-weakest)"></span></div><p>border/weakest<code>#e1e1e1</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--border-weak)"></span></div><p>border/weak<code>#c6c6c6</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--border-base)"></span></div><p>border/base<code>#8f8f8f</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--border-strong)"></span></div><p>border/strong<code>#6d6d6d</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--border-brand-weak)"></span></div><p>border/brand/weak<code>#578ee8</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--border-brand-base)"></span></div><p>border/brand/base<code>#0012e7</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--border-success-base)"></span></div><p>border/success/base<code>#008200</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--border-warning-base)"></span></div><p>border/warning/base<code>#a55600</code></p></div>
+              <div class="swatch"><div class="swatch-color"><span style="background:var(--border-danger-base)"></span></div><p>border/danger/base<code>#cb0c31</code></p></div>
+            </div></div>
+          </div>
+        </div></section>
+
+        <section class="card-subsection" id="color-combinations" data-od-id="color-combinations-subsection"><div class="sub-head"><h4>Accessible color combinations</h4><p>Color pairs must meet WCAG AA contrast or better. Vet combinations when you create designs; the pairs below are guaranteed to pass. Pairs not shown don&rsquo;t pass. *Disabled text is exempt from contrast requirements.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=11435-126816" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a></div></div><div class="demo"><div class="demo-label">Neutral</div><div class="stage"><div class="aa-grid n"><span></span><p class="col-label">fg/primary</p><p class="col-label">fg/secondary</p><p class="col-label">fg/placeholder</p><p class="col-label">fg/disabled*</p><p class="row-label">bg/primary</p><figure class="aa-cell"><div class="aa-swatch bordered" style="background:var(--surface-primary);color:var(--text-primary)"><span>Aa</span></div><figcaption>fg/primary on bg/primary</figcaption></figure><figure class="aa-cell"><div class="aa-swatch bordered" style="background:var(--surface-primary);color:var(--text-secondary)"><span>Aa</span></div><figcaption>fg/secondary on bg/primary</figcaption></figure><figure class="aa-cell"><div class="aa-swatch bordered" style="background:var(--surface-primary);color:var(--text-placeholder)"><span>Aa</span></div><figcaption>fg/placeholder on bg/primary</figcaption></figure><figure class="aa-cell"><div class="aa-swatch bordered" style="background:var(--surface-primary);color:var(--text-disabled)"><span>Aa</span></div><figcaption>fg/disabled* on bg/primary</figcaption></figure><p class="row-label">bg/secondary</p><figure class="aa-cell"><div class="aa-swatch bordered" style="background:var(--surface-secondary);color:var(--text-primary)"><span>Aa</span></div><figcaption>fg/primary on bg/secondary</figcaption></figure><figure class="aa-cell"><div class="aa-swatch bordered" style="background:var(--surface-secondary);color:var(--text-secondary)"><span>Aa</span></div><figcaption>fg/secondary on bg/secondary</figcaption></figure><span aria-hidden="true"></span><span aria-hidden="true"></span></div></div></div><div class="demo"><div class="demo-label">Brand and status</div><div class="stage"><div class="aa-grid s"><span></span><p class="col-label">bg/type/base<br>fg/contrast</p><p class="col-label">bg/type/strong<br>fg/contrast</p><p class="col-label">bg/type/weak<br>fg/primary</p><p class="col-label">bg/type/weak<br>fg/type/strong</p><p class="col-label">bg/primary<br>fg/type/base</p><p class="row-label">brand</p><figure class="aa-cell"><div class="aa-swatch" style="background:var(--surface-brand-base);color:var(--text-contrast)"><span>Aa</span></div><figcaption>bg/brand/base with fg/contrast</figcaption></figure><figure class="aa-cell"><div class="aa-swatch" style="background:var(--surface-brand-strong);color:var(--text-contrast)"><span>Aa</span></div><figcaption>bg/brand/strong with fg/contrast</figcaption></figure><figure class="aa-cell"><div class="aa-swatch bordered" style="background:var(--surface-brand-weak);color:var(--text-primary)"><span>Aa</span></div><figcaption>bg/brand/weak with fg/primary</figcaption></figure><figure class="aa-cell"><div class="aa-swatch bordered" style="background:var(--surface-brand-weak);color:var(--text-brand-strong)"><span>Aa</span></div><figcaption>bg/brand/weak with fg/brand/strong</figcaption></figure><figure class="aa-cell"><div class="aa-swatch bordered" style="background:var(--surface-primary);color:var(--text-brand-base)"><span>Aa</span></div><figcaption>bg/primary with fg/brand/base</figcaption></figure><p class="row-label">success</p><figure class="aa-cell"><div class="aa-swatch" style="background:var(--surface-success-base);color:var(--text-contrast)"><span>Aa</span></div><figcaption>bg/success/base with fg/contrast</figcaption></figure><figure class="aa-cell"><div class="aa-swatch" style="background:var(--surface-success-strong);color:var(--text-contrast)"><span>Aa</span></div><figcaption>bg/success/strong with fg/contrast</figcaption></figure><figure class="aa-cell"><div class="aa-swatch bordered" style="background:var(--surface-success-weak);color:var(--text-primary)"><span>Aa</span></div><figcaption>bg/success/weak with fg/primary</figcaption></figure><figure class="aa-cell"><div class="aa-swatch bordered" style="background:var(--surface-success-weak);color:var(--text-success-strong)"><span>Aa</span></div><figcaption>bg/success/weak with fg/success/strong</figcaption></figure><figure class="aa-cell"><div class="aa-swatch bordered" style="background:var(--surface-primary);color:var(--text-success-base)"><span>Aa</span></div><figcaption>bg/primary with fg/success/base</figcaption></figure><p class="row-label">warning</p><figure class="aa-cell"><div class="aa-swatch" style="background:var(--surface-warning-base);color:var(--text-contrast)"><span>Aa</span></div><figcaption>bg/warning/base with fg/contrast</figcaption></figure><figure class="aa-cell"><div class="aa-swatch" style="background:var(--surface-warning-strong);color:var(--text-contrast)"><span>Aa</span></div><figcaption>bg/warning/strong with fg/contrast</figcaption></figure><figure class="aa-cell"><div class="aa-swatch bordered" style="background:var(--surface-warning-weak);color:var(--text-primary)"><span>Aa</span></div><figcaption>bg/warning/weak with fg/primary</figcaption></figure><figure class="aa-cell"><div class="aa-swatch bordered" style="background:var(--surface-warning-weak);color:var(--text-warning-strong)"><span>Aa</span></div><figcaption>bg/warning/weak with fg/warning/strong</figcaption></figure><figure class="aa-cell"><div class="aa-swatch bordered" style="background:var(--surface-primary);color:var(--text-warning-base)"><span>Aa</span></div><figcaption>bg/primary with fg/warning/base</figcaption></figure><p class="row-label">danger</p><figure class="aa-cell"><div class="aa-swatch" style="background:var(--surface-danger-base);color:var(--text-contrast)"><span>Aa</span></div><figcaption>bg/danger/base with fg/contrast</figcaption></figure><figure class="aa-cell"><div class="aa-swatch" style="background:var(--surface-danger-strong);color:var(--text-contrast)"><span>Aa</span></div><figcaption>bg/danger/strong with fg/contrast</figcaption></figure><figure class="aa-cell"><div class="aa-swatch bordered" style="background:var(--surface-danger-weak);color:var(--text-primary)"><span>Aa</span></div><figcaption>bg/danger/weak with fg/primary</figcaption></figure><figure class="aa-cell"><div class="aa-swatch bordered" style="background:var(--surface-danger-weak);color:var(--text-danger-strong)"><span>Aa</span></div><figcaption>bg/danger/weak with fg/danger/strong</figcaption></figure><figure class="aa-cell"><div class="aa-swatch bordered" style="background:var(--surface-primary);color:var(--text-danger-base)"><span>Aa</span></div><figcaption>bg/primary with fg/danger/base</figcaption></figure></div></div></div></section>
+
+        <section class="card-subsection" id="color-gradients" data-od-id="color-gradients-subsection"><div class="sub-head"><h4>Gradients</h4><p>Gradients are Paint Styles, not primitives or semantic tokens. In design, pick the Light gradient, Dark gradient, or Border gradient style. In code, treat the style name as the token (for example <code>color.border.gradient</code>) and build the CSS from its color stops.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=49128-13368" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a></div></div><div class="grad-row"><figure class="grad-card"><div class="grad-swatch" style="background:linear-gradient(270deg, #e0dcfd 0%, #d0e2ff 100%)"></div><figcaption><strong>Light gradient</strong><span>purple/300 → blue/300</span><code>linear-gradient(270deg, #e0dcfd 0%, #d0e2ff 100%)</code></figcaption></figure><figure class="grad-card"><div class="grad-swatch" style="background:linear-gradient(110deg, #0012e7 0%, #6a4cde 100%)"></div><figcaption><strong>Dark gradient</strong><span>blue/700 → purple/700</span><code>linear-gradient(110deg, #0012e7 0%, #6a4cde 100%)</code></figcaption></figure><figure class="grad-card"><div class="grad-swatch" style="background:linear-gradient(110deg, #6a4cde 16%, #0012e7 52%, #6a4cde 88%)"></div><figcaption><strong>Border gradient</strong><span>purple/700 → blue/700 → purple/700</span><code>linear-gradient(110deg, #6a4cde 16%, #0012e7 52%, #6a4cde 88%)</code></figcaption></figure><figure class="grad-card"><div class="grad-swatch" style="background:linear-gradient(90deg, #00abab 0%, #0012e7 100%)"></div><figcaption><strong>Border gradient – Teal</strong><span>teal/600 → blue/700</span><code>linear-gradient(90deg, #00abab 0%, #0012e7 100%)</code></figcaption></figure></div></section>
+      </section>
+    </main>
+  </div>
+  <div id="site-footer"></div>
+
+  <script src="js/components.js?v=20261261"></script>
+  <script src="js/tokens.js?v=20261261"></script>
+</body></html>

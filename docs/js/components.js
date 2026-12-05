@@ -117,6 +117,28 @@
       messageCompose.addEventListener("input", syncComposer);
       syncComposer();
     }
+    // Demo switch: one demo box with tabs that swap which view (states, sizes, ...) is shown.
+    document.querySelectorAll("[data-demo-switch]").forEach(demo => {
+      const tabs = [...demo.querySelectorAll('[role="tab"]')];
+      const show = (tab, focus) => {
+        tabs.forEach(t => {
+          const on = t === tab;
+          t.setAttribute("aria-selected", String(on));
+          t.tabIndex = on ? 0 : -1;
+          document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+        });
+        if (focus) tab.focus();
+      };
+      tabs.forEach((tab, i) => {
+        tab.addEventListener("click", () => show(tab));
+        tab.addEventListener("keydown", e => {
+          const to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+          if (to === undefined) return;
+          e.preventDefault();
+          show(tabs[(to + tabs.length) % tabs.length], true);
+        });
+      });
+    });
     document.querySelectorAll('.segmented[role="radiogroup"]').forEach(group => {
       const segments = [...group.querySelectorAll('[role="radio"]')];
       const select = segment => {

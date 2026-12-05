@@ -4,8 +4,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Included Health Anatomy component library reference.">
   <title>Buttons — Anatomy Components</title>
-  <link rel="stylesheet" href="css/grid.css?v=20261247">
-  <link rel="stylesheet" href="css/components.css?v=20261247">
+  <link rel="stylesheet" href="css/grid.css?v=20261261">
+  <link rel="stylesheet" href="css/components.css?v=20261261">
 </head>
 <body data-page="buttons">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -13,7 +13,7 @@
 
   <div class="shell">
     <div id="site-sidebar"></div>
-    <script src="js/site-shell.js?v=20261247"></script>
+    <script src="js/site-shell.js?v=20261261"></script>
     <main id="main">
       <section class="component-section" id="buttons" data-od-id="buttons-section">
         <div class="section-head">
@@ -23,8 +23,9 @@
 
         <section class="card-subsection" id="button" data-od-id="button-subsection">
           <div class="sub-head"><h4>Button</h4><p>Takes an action: starts a process, submits a form, changes the view of some data, or deletes something. Three hierarchies (Primary, Secondary, Tertiary), each with a Destructive version; two sizes, Medium (48px, Body 1) and Small (36px, Body 2, with a 48px touch target); and Fixed or Hug width. The focus ring sits outside the button edge, and Loading replaces the label with a spinner.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=38061-12501" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
-          <div class="demo">
-            <div class="demo-label">Hierarchy × state</div>
+          <div class="demo demo-switch" data-demo-switch data-od-id="button-demo-switch">
+            <div class="demo-label demo-tabs-bar"><div class="demo-tabs" role="tablist" aria-label="View"><button type="button" role="tab" id="button-tab-states" aria-controls="button-panel-states" aria-selected="true">Hierarchy × state</button><button type="button" role="tab" id="button-tab-sizes" aria-controls="button-panel-sizes" aria-selected="false" tabindex="-1">Size × width type</button></div></div>
+            <div class="demo-panel" role="tabpanel" id="button-panel-states" aria-labelledby="button-tab-states">
             <div class="stage avatar-scroll">
               <div class="variant-stack" data-od-id="button-state-matrix">
                 <div class="variant"><p class="variant-label">Destructive=False</p>
@@ -91,9 +92,8 @@
                 </div></div>
               </div>
             </div>
-          </div>
-          <div class="demo" style="margin-top: var(--s4)">
-            <div class="demo-label">Size × width type</div>
+            </div>
+            <div class="demo-panel" role="tabpanel" id="button-panel-sizes" aria-labelledby="button-tab-sizes" hidden>
             <div class="stage">
               <div class="atom-matrix btn-matrix size-matrix" data-od-id="button-size-matrix">
                   <span></span>
@@ -106,6 +106,7 @@
                   <button class="btn small fixed" type="button">Find care</button>
                   <button class="btn small" type="button">Find care</button>
               </div>
+            </div>
             </div>
           </div>
           <div class="guide" data-od-id="button-guidance">
@@ -293,8 +294,9 @@
 
         <section class="card-subsection" id="text-links" data-od-id="text-links-subsection">
           <div class="sub-head"><h4>Text link</h4><p>Takes the member to a different destination: an external page, a bottom sheet or third-party resource, or another part of the app. Standalone links are text/brand/strong; inline links are text/brand/base. Medium and Small are underlined in every state; Caption is bold with no underline.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-40429" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
-          <div class="demo">
-            <div class="demo-label">Size × style × state</div>
+          <div class="demo demo-switch" data-demo-switch data-od-id="text-link-demo-switch">
+            <div class="demo-label demo-tabs-bar"><div class="demo-tabs" role="tablist" aria-label="View"><button type="button" role="tab" id="text-link-tab-states" aria-controls="text-link-panel-states" aria-selected="true">Size × style × state</button><button type="button" role="tab" id="text-link-tab-inline" aria-controls="text-link-panel-inline" aria-selected="false" tabindex="-1">Inline in a sentence</button></div></div>
+            <div class="demo-panel" role="tabpanel" id="text-link-panel-states" aria-labelledby="text-link-tab-states">
             <div class="stage avatar-scroll">
               <div class="variant-stack" data-od-id="text-link-matrix">
                 <div class="variant"><p class="variant-label">Size=Medium</p>
@@ -362,11 +364,11 @@
                 </div></div>
               </div>
             </div>
-          </div>
-          <div class="demo" style="margin-top: var(--s4)">
-            <div class="demo-label">Inline in a sentence</div>
+            </div>
+            <div class="demo-panel" role="tabpanel" id="text-link-panel-inline" aria-labelledby="text-link-tab-inline" hidden>
             <div class="stage">
               <p class="tl-sentence">Your plan covers two virtual visits a year. See the <a class="text-link inline" href="#text-links">Summary of Benefits</a> for details.</p>
+            </div>
             </div>
           </div>
           <div class="guide" data-od-id="text-links-guidance">
@@ -446,5 +448,5 @@
   </div>
   <div id="site-footer"></div>
 
-  <script src="js/components.js?v=20261247"></script>
+  <script src="js/components.js?v=20261261"></script>
 </body></html>

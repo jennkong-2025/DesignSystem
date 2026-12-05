@@ -4,8 +4,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Included Health Anatomy component library reference.">
   <title>Avatar — Anatomy Components</title>
-  <link rel="stylesheet" href="css/grid.css?v=20261247">
-  <link rel="stylesheet" href="css/components.css?v=20261247">
+  <link rel="stylesheet" href="css/grid.css?v=20261261">
+  <link rel="stylesheet" href="css/components.css?v=20261261">
 </head>
 <body data-page="avatar">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -13,7 +13,7 @@
 
   <div class="shell">
     <div id="site-sidebar"></div>
-    <script src="js/site-shell.js?v=20261247"></script>
+    <script src="js/site-shell.js?v=20261261"></script>
     <main id="main">
       <section class="component-section" id="avatar" data-od-id="avatar-section">
         <div class="section-head">
@@ -23,9 +23,9 @@
 
         <section class="card-subsection" id="avatar-types" data-od-id="avatar-types-subsection">
           <div class="sub-head"><h4>Avatar</h4><p>Five types: a photo, initials when no photo is available, a location pin for clinics, the Dot mark for the AI assistant, and a person-medical glyph for a provider with no photo or initials. Sizes run from XXS (24px) to XL (160px); clinic fallback starts at XS (32px). From S (48px) up, photo, initials, and provider fallback can show the IH verified badge.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=51166-22250" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
-          <div class="demo">
-            <div class="demo-label">Type × size</div>
-            <div class="stage avatar-scroll">
+          <div class="demo demo-switch" data-demo-switch data-od-id="avatar-types-demo-switch">
+            <div class="demo-label demo-tabs-bar"><div class="demo-tabs" role="tablist" aria-label="View"><button type="button" role="tab" id="avatar-types-tab-types" aria-controls="avatar-types-panel-types" aria-selected="true">Type × size</button><button type="button" role="tab" id="avatar-types-tab-badge" aria-controls="avatar-types-panel-badge" aria-selected="false" tabindex="-1">Badge</button></div></div>
+            <div class="demo-panel" role="tabpanel" id="avatar-types-panel-types" aria-labelledby="avatar-types-tab-types"><div class="stage avatar-scroll">
               <div class="avatar-matrix" data-od-id="avatar-matrix">
                 <span></span>
                 <p class="col-label">XXS (24px)</p>
@@ -71,14 +71,13 @@
                 <span class="avatar fallback av-160" aria-hidden="true"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-l-border.svg" alt=""></span>
               </div>
             </div>
-          </div>
-          <div class="demo" style="margin-top: var(--s4)">
-            <div class="demo-label">Badge</div>
-            <div class="stage">
+            </div>
+            <div class="demo-panel" role="tabpanel" id="avatar-types-panel-badge" aria-labelledby="avatar-types-tab-badge" hidden><div class="stage">
               <div class="variant-stack" data-od-id="avatar-badge-toggle">
                 <div class="variant"><p class="variant-label">showBadge=True</p><div class="badge-row"><span class="avatar photo av-48" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-xs-border.svg" alt=""></span><span class="avatar initials av-48" aria-hidden="true">AL<img class="avatar-badge" src="assets/images/badges/ih-xs-border.svg" alt=""></span><span class="avatar fallback av-48" aria-hidden="true"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span><img class="avatar-badge" src="assets/images/badges/ih-xs-border.svg" alt=""></span></div></div>
                 <div class="variant"><p class="variant-label">showBadge=False</p><div class="badge-row"><span class="avatar photo av-48" aria-hidden="true"><span class="avatar-media"><img src="assets/images/d9ade7fcec.png" alt=""></span></span><span class="avatar initials av-48" aria-hidden="true">AL</span><span class="avatar fallback av-48" aria-hidden="true"><span class="avatar-media"><img src="assets/images/e304045968.svg" alt=""></span></span></div></div>
               </div>
+            </div>
             </div>
           </div>
           <div class="guide" data-od-id="avatar-guidance">
@@ -115,5 +114,5 @@
   </div>
   <div id="site-footer"></div>
 
-  <script src="js/components.js?v=20261247"></script>
+  <script src="js/components.js?v=20261261"></script>
 </body></html>

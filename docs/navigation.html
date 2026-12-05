@@ -4,8 +4,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Included Health Anatomy component library reference.">
   <title>Navigation — Anatomy Components</title>
-  <link rel="stylesheet" href="css/grid.css?v=20261247">
-  <link rel="stylesheet" href="css/components.css?v=20261247">
+  <link rel="stylesheet" href="css/grid.css?v=20261261">
+  <link rel="stylesheet" href="css/components.css?v=20261261">
 </head>
 <body data-page="navigation">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -13,7 +13,7 @@
 
   <div class="shell">
     <div id="site-sidebar"></div>
-    <script src="js/site-shell.js?v=20261247"></script>
+    <script src="js/site-shell.js?v=20261261"></script>
     <main id="main">
       <section class="component-section" id="navigation" data-od-id="navigation-section">
         <div class="section-head">
@@ -26,8 +26,9 @@
 
         <section class="card-subsection" id="top-nav" data-od-id="top-nav-subsection">
           <div class="sub-head"><h4>Top Nav</h4><p>64px bar. Mobile shows the brand mark plus 24px icons; desktop 768px and up switches to Body 1 labels. Active is Included blue with a 4px brand underline. A danger-red 8px badge marks unread messages.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-29579" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
-          <div class="demo"><div class="demo-label">Screen width=Mobile (280–479px)</div>
-            <div class="stage">
+          <div class="demo demo-switch" data-demo-switch data-od-id="top-nav-demo-switch">
+            <div class="demo-label demo-tabs-bar"><div class="demo-tabs" role="tablist" aria-label="View"><button type="button" role="tab" id="top-nav-tab-mobile" aria-controls="top-nav-panel-mobile" aria-selected="true">Mobile</button><button type="button" role="tab" id="top-nav-tab-desktop" aria-controls="top-nav-panel-desktop" aria-selected="false" tabindex="-1">Desktop</button><button type="button" role="tab" id="top-nav-tab-native" aria-controls="top-nav-panel-native" aria-selected="false" tabindex="-1">Native</button></div></div>
+            <div class="demo-panel" role="tabpanel" id="top-nav-panel-mobile" aria-labelledby="top-nav-tab-mobile"><p class="demo-panel-caption">Screen width=Mobile (280–479px)</p><div class="stage">
               <nav class="top-nav-web" aria-label="Member destinations" data-od-id="top-nav-mobile">
                 <img class="brand-mark" src="assets/images/ce8e5770b8.svg" alt="Included Health">
                 <div class="nav-items">
@@ -37,8 +38,9 @@
                   <button class="top-nav-item" type="button" aria-label="Me"><img src="assets/images/17275a7df6.svg" alt=""></button>
                 </div>
               </nav>
-            </div></div><div class="demo"><div class="demo-label">Screen width=Desktop (768px and up)</div>
-            <div class="stage" style="overflow-x:auto">
+            </div>
+            </div>
+            <div class="demo-panel" role="tabpanel" id="top-nav-panel-desktop" aria-labelledby="top-nav-tab-desktop" hidden><p class="demo-panel-caption">Screen width=Desktop (768px and up)</p><div class="stage" style="overflow-x:auto">
               <nav class="top-nav-web desktop" aria-label="Member destinations on desktop" data-od-id="top-nav-desktop">
                 <img class="brand-mark" src="assets/images/ce8e5770b8.svg" alt="Included Health">
                 <div class="nav-items">
@@ -48,8 +50,11 @@
                   <button class="top-nav-item" type="button">Me</button>
                 </div>
               </nav>
-            </div></div>
-        <div class="demo"><div class="demo-label">Top Nav - Native: Screen width × Border</div><div class="stage"><div class="variant-stack"><div class="variant"><p class="variant-label">Screen width=Phone (0-575px), Border=True</p><div class="top-nav-native border"><img src="assets/images/ce8e5770b8.svg" alt="Included Health"></div></div><div class="variant"><p class="variant-label">Screen width=Phone (0-575px), Border=False</p><div class="top-nav-native"><img src="assets/images/ce8e5770b8.svg" alt="Included Health"></div></div><div class="variant"><p class="variant-label">Screen width=Tablet (576-767px), Border=True</p><div class="top-nav-native tablet border"><img src="assets/images/02da3584e4.svg" alt="Included Health"></div></div><div class="variant"><p class="variant-label">Screen width=Tablet (576-767px), Border=False</p><div class="top-nav-native tablet"><img src="assets/images/02da3584e4.svg" alt="Included Health"></div></div></div></div></div><div class="guide" data-od-id="top-nav-guidance"><section class="guide-card use"><h5>Use for</h5><ul><li>The primary navigation on web, to move between the app’s main functions</li><li>Showing the brand, and the employer’s logo when there is one</li><li>Helping members orient themselves on every top-level screen</li></ul></section><section class="guide-card avoid"><h5>Not for</h5><ul><li>Native app navigation (use Bottom tab bar)</li><li>Screen titles and screen-level actions (use Secondary Navigation)</li><li>Switching between related views on one screen (use Page Tab)</li><li>Inside a function, such as a message thread</li></ul></section><section class="guide-card wide"><h5>Accessibility</h5><dl><dt>Logo</dt><dd><p>The logo is announced as a link to Home, using an &lt;a&gt; tag with descriptive alt text, such as “Included Health Home”. If an &lt;img&gt; loads the logo, the alt attribute is on that tag; if CSS loads it, a title or aria-label is on the &lt;a&gt; tag.</p></dd><dt>Employer Logo</dt><dd><p>The optional client logo has alternative text that includes the words in the logo, even if it doesn’t link anywhere.</p></dd><dt>Skip link</dt><dd><p>A “Skip to main content” link comes before the navigation bar so keyboard users can bypass it.</p></dd><dt>Web Navigation Item</dt><dd><p>Every navigation button has a target of at least 48×48px.</p></dd><dt>Badge</dt><dd><p>Notification badges have accessible labels: “There are unread messages” for Messages, and “Your action is required” for Activity and any other tab.</p></dd><dt>Focus</dt><dd><p>The logo, icon items, and text items show a focus ring with an 8px corner radius and 8px between the ring and the element.</p></dd><dt>Zoom</dt><dd><p>At 200% zoom, single nav items wrap if needed on Phone (0-575px), and all nav items wrap if needed on Desktop (992-1199px).</p></dd></dl></section></div></section>
+            </div>
+            </div>
+            <div class="demo-panel" role="tabpanel" id="top-nav-panel-native" aria-labelledby="top-nav-tab-native" hidden><p class="demo-panel-caption">Top Nav - Native: Screen width × Border</p><div class="stage"><div class="variant-stack"><div class="variant"><p class="variant-label">Screen width=Phone (0-575px), Border=True</p><div class="top-nav-native border"><img src="assets/images/ce8e5770b8.svg" alt="Included Health"></div></div><div class="variant"><p class="variant-label">Screen width=Phone (0-575px), Border=False</p><div class="top-nav-native"><img src="assets/images/ce8e5770b8.svg" alt="Included Health"></div></div><div class="variant"><p class="variant-label">Screen width=Tablet (576-767px), Border=True</p><div class="top-nav-native tablet border"><img src="assets/images/02da3584e4.svg" alt="Included Health"></div></div><div class="variant"><p class="variant-label">Screen width=Tablet (576-767px), Border=False</p><div class="top-nav-native tablet"><img src="assets/images/02da3584e4.svg" alt="Included Health"></div></div></div></div>
+            </div>
+          </div><div class="guide" data-od-id="top-nav-guidance"><section class="guide-card use"><h5>Use for</h5><ul><li>The primary navigation on web, to move between the app’s main functions</li><li>Showing the brand, and the employer’s logo when there is one</li><li>Helping members orient themselves on every top-level screen</li></ul></section><section class="guide-card avoid"><h5>Not for</h5><ul><li>Native app navigation (use Bottom tab bar)</li><li>Screen titles and screen-level actions (use Secondary Navigation)</li><li>Switching between related views on one screen (use Page Tab)</li><li>Inside a function, such as a message thread</li></ul></section><section class="guide-card wide"><h5>Accessibility</h5><dl><dt>Logo</dt><dd><p>The logo is announced as a link to Home, using an &lt;a&gt; tag with descriptive alt text, such as “Included Health Home”. If an &lt;img&gt; loads the logo, the alt attribute is on that tag; if CSS loads it, a title or aria-label is on the &lt;a&gt; tag.</p></dd><dt>Employer Logo</dt><dd><p>The optional client logo has alternative text that includes the words in the logo, even if it doesn’t link anywhere.</p></dd><dt>Skip link</dt><dd><p>A “Skip to main content” link comes before the navigation bar so keyboard users can bypass it.</p></dd><dt>Web Navigation Item</dt><dd><p>Every navigation button has a target of at least 48×48px.</p></dd><dt>Badge</dt><dd><p>Notification badges have accessible labels: “There are unread messages” for Messages, and “Your action is required” for Activity and any other tab.</p></dd><dt>Focus</dt><dd><p>The logo, icon items, and text items show a focus ring with an 8px corner radius and 8px between the ring and the element.</p></dd><dt>Zoom</dt><dd><p>At 200% zoom, single nav items wrap if needed on Phone (0-575px), and all nav items wrap if needed on Desktop (992-1199px).</p></dd></dl></section></div></section>
 
         <section class="card-subsection" id="secondary-nav" data-od-id="secondary-nav-subsection">
           <div class="sub-head"><h4>Secondary nav</h4><p>A 64px title bar with a Title 4 Bold title in the center and an optional Title Bar Button on each side. Each button has a Type (Back, Close, Cancel, Done, or Custom) and a Format (Icon only, Text only, or Icon + text), in Body 1 Bold Included blue with a 48px minimum hit area.</p><div class="source-links"><a class="source-link" href="https://www.figma.com/design/VT79VSlhYlpl0g2JS9vLKt/Anatomy--IH-Design-System?node-id=43307-36155" target="_blank" rel="noopener"><img src="assets/images/figma-logo.webp" alt="">Figma</a><span class="source-link pending" title="Storybook link coming soon"><img src="assets/images/storybook-logo.webp" alt="">Storybook · coming soon</span></div></div>
@@ -108,5 +113,5 @@
   </div>
   <div id="site-footer"></div>
 
-  <script src="js/components.js?v=20261247"></script>
+  <script src="js/components.js?v=20261261"></script>
 </body></html>
